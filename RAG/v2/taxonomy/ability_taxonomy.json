@@ -1,0 +1,122 @@
+{
+  "displacement": {
+    "counter_items": [
+      "item:ethereal-shift",
+      "item:unstoppable"
+    ],
+    "definition": "Forced movement applied to target: knockback, pull, knockup, throw. Brief loss of control.",
+    "differs_from": {
+      "immobilize": "displacement moves the target; immobilize locks them in place",
+      "stun": "displacement repositions then releases; stun keeps target locked in place"
+    },
+    "examples": [],
+    "needs_manual_review": true,
+    "seed_quality": "medium_no_examples"
+  },
+  "immobilize": {
+    "counter_items": [
+      "item:debuff-reducer",
+      "item:debuff-remover",
+      "item:unstoppable"
+    ],
+    "definition": "Target cannot move from current position but can still attack, cast abilities, and aim freely.",
+    "differs_from": {
+      "root": "immobilize and root are often used interchangeably; root usually implies positional lock",
+      "slow": "immobilize is 100% movement lock, slow reduces speed only",
+      "stun": "immobilize allows casting and attacking, stun does not"
+    },
+    "examples": [],
+    "needs_manual_review": true,
+    "seed_quality": "medium_no_examples"
+  },
+  "root": {
+    "counter_items": [
+      "item:debuff-reducer",
+      "item:debuff-remover",
+      "item:unstoppable"
+    ],
+    "definition": "Positional lock; target cannot reposition but can shoot and cast in place. Often interchangeable with immobilize in Deadlock.",
+    "differs_from": {
+      "slow": "root is hard movement lock vs partial speed reduction",
+      "stun": "root does not lock casting/shooting"
+    },
+    "examples": [
+      {
+        "ability_name": "Spirit Snare",
+        "hero": "grey-talon",
+        "note": "auto-tagged from spell name keyword; review for accuracy",
+        "spell_id": "spell:grey-talon-spirit-snare"
+      }
+    ],
+    "needs_manual_review": true,
+    "seed_quality": "high"
+  },
+  "silence": {
+    "counter_items": [
+      "item:debuff-remover",
+      "item:debuff-reducer",
+      "item:unstoppable"
+    ],
+    "definition": "Target cannot cast abilities or items. Movement and basic attacks unaffected.",
+    "differs_from": {
+      "immobilize": "silence affects abilities, immobilize affects movement",
+      "stun": "silence allows movement and shooting"
+    },
+    "examples": [],
+    "needs_manual_review": true,
+    "seed_quality": "medium_no_examples"
+  },
+  "sleep": {
+    "counter_items": [
+      "item:debuff-reducer",
+      "item:debuff-remover",
+      "item:unstoppable"
+    ],
+    "definition": "Target rendered unconscious; cannot act. Breaks on receiving damage.",
+    "differs_from": {
+      "silence": "sleep prevents all actions, silence only prevents abilities",
+      "stun": "sleep breaks on damage; stun is fixed duration"
+    },
+    "examples": [
+      {
+        "ability_name": "Sleep Dagger",
+        "hero": "haze",
+        "note": "auto-tagged from spell name keyword; review for accuracy",
+        "spell_id": "spell:haze-sleep-dagger"
+      }
+    ],
+    "needs_manual_review": true,
+    "seed_quality": "high"
+  },
+  "slow": {
+    "counter_items": [
+      "item:debuff-reducer",
+      "item:enduring-speed",
+      "item:debuff-remover"
+    ],
+    "definition": "Reduces target movement speed by a percentage. Target can still act normally.",
+    "differs_from": {
+      "immobilize": "slow allows movement, just slower",
+      "stun": "slow leaves all actions available"
+    },
+    "examples": [],
+    "needs_manual_review": true,
+    "seed_quality": "medium_no_examples"
+  },
+  "stun": {
+    "counter_items": [
+      "item:debuff-reducer",
+      "item:debuff-remover",
+      "item:unstoppable"
+    ],
+    "definition": "Target cannot act, move, attack, or cast abilities. Camera/aim locked. Hard CC.",
+    "differs_from": {
+      "immobilize": "stun fully locks the target, immobilize allows casting and shooting",
+      "silence": "silence only blocks ability casting, stun blocks everything",
+      "sleep": "sleep breaks on damage, stun does not"
+    },
+    "examples": [],
+    "needs_manual_review": true,
+    "seed_quality": "medium_no_examples"
+  }
+}

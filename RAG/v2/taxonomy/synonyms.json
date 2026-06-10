@@ -1,0 +1,69 @@
+{
+  "ability_haste": [
+    "cooldown reduction",
+    "cdr",
+    "cooldown",
+    "ability haste"
+  ],
+  "bullet_resist": [
+    "armor",
+    "bullet resistance",
+    "physical resist",
+    "bullet armor"
+  ],
+  "crowd_control": [
+    "cc",
+    "crowd control",
+    "lockdown",
+    "disable"
+  ],
+  "early_game": [
+    "lane phase",
+    "laning",
+    "early game",
+    "early"
+  ],
+  "fire_rate": [
+    "attack speed",
+    "fire rate",
+    "rof",
+    "rate of fire",
+    "shooting speed",
+    "as"
+  ],
+  "immobilize": [
+    "root",
+    "snare",
+    "tether",
+    "binding",
+    "immobilize"
+  ],
+  "late_game": [
+    "late game",
+    "endgame",
+    "scaling"
+  ],
+  "lifesteal": [
+    "lifesteal",
+    "life steal",
+    "vampirism",
+    "drain",
+    "leech"
+  ],
+  "mid_game": [
+    "mid game",
+    "midgame",
+    "grouping phase"
+  ],
+  "spirit_resist": [
+    "magic resist",
+    "mr",
+    "spirit armor",
+    "ability resist"
+  ],
+  "stun": [
+    "stun",
+    "stunned",
+    "stunlock"
+  ]
+}

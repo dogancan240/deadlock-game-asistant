@@ -1,0 +1,8 @@
+{
+  "min_final_score": 0.12,
+  "require_sources": true,
+  "unsupported_answerability_blocks_llm": true,
+  "empty_results_block_llm": true,
+  "weak_evidence_status_warns": true
+}
+

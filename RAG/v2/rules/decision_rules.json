@@ -1,0 +1,1305 @@
+{
+    "schema_version":  "1.1",
+    "description":  "Phase 5 direct retrieval rules plus v2.1 macro/general routing and v2.2 macro/unsupported additions. Rules are evaluated by ascending priority; no match falls back to hybrid retrieval.",
+    "fallback":  {
+                     "rule_name":  "no_rule",
+                     "action":  {
+                                    "type":  "hybrid_search"
+                                }
+                 },
+    "patterns":  {
+                     "latest_patch_terms":  [
+                                                "latest",
+                                                "recent",
+                                                "newest",
+                                                "current",
+                                                "last"
+                                            ],
+                     "definition_terms":  [
+                                              "what is",
+                                              "define",
+                                              "definition",
+                                              "difference",
+                                              "differ",
+                                              "compare",
+                                              "versus",
+                                              "vs"
+                                          ],
+                     "item_terms":  [
+                                        "item",
+                                        "items",
+                                        "buy",
+                                        "build",
+                                        "purchase",
+                                        "option",
+                                        "options",
+                                        "recommend"
+                                    ],
+                     "counter_terms":  [
+                                           "counter",
+                                           "against",
+                                           "versus",
+                                           "vs",
+                                           "lane against",
+                                           "play against",
+                                           "beat"
+                                       ],
+                     "hero_role_terms":  [
+                                             "best hero",
+                                             "which hero",
+                                             "what hero",
+                                             "hero for",
+                                             "pick for",
+                                             "heroes for",
+                                             "who should"
+                                         ],
+                     "macro_terms":  [
+                                         "farm",
+                                         "farming",
+                                         "gold",
+                                         "xp",
+                                         "souls",
+                                         "soul",
+                                         "map",
+                                         "jungle",
+                                         "neutral camp",
+                                         "wave",
+                                         "push wave",
+                                         "ruh"
+                                     ],
+                     "objective_terms":  [
+                                             "objective",
+                                             "urn",
+                                             "soul urn",
+                                             "mid boss",
+                                             "rejuvenator",
+                                             "respawn",
+                                             "timing",
+                                             "posture",
+                                             "contest",
+                                             "group"
+                                         ],
+                     "beginner_terms":  [
+                                            "beginner",
+                                            "new player",
+                                            "newcomer",
+                                            "new to the game",
+                                            "new to deadlock",
+                                            "new at deadlock",
+                                            "easy hero",
+                                            "starter hero",
+                                            "learn",
+                                            "dos and donts",
+                                            "what should i focus",
+                                            "how to start",
+                                            "first match",
+                                            "first matches",
+                                            "yeni baslayan"
+                                        ],
+                     "comeback_terms":  [
+                                            "behind",
+                                            "losing",
+                                            "down souls",
+                                            "behind in souls",
+                                            "catch up",
+                                            "recover",
+                                            "comeback",
+                                            "fed enemy",
+                                            "geri kaldim",
+                                            "ruh farki"
+                                        ],
+                     "lane_archetype_terms":  [
+                                                  "long range",
+                                                  "poke",
+                                                  "poke-heavy",
+                                                  "lane against",
+                                                  "harass",
+                                                  "outranged",
+                                                  "pressure",
+                                                  "koridor",
+                                                  "durtme"
+                                              ],
+                     "teamfight_terms":  [
+                                             "teamfight",
+                                             "team fight",
+                                             "combo",
+                                             "follow up",
+                                             "initiation",
+                                             "engage",
+                                             "crowd control",
+                                             "cc chain"
+                                         ],
+                     "unsupported_offtopic_terms":  [
+                                                        "pizza topping",
+                                                        "pizza",
+                                                        "zodiac",
+                                                        "zodiac sign",
+                                                        "horoscope",
+                                                        "astrology",
+                                                        "keyboard color",
+                                                        "rgb",
+                                                        "mouse color",
+                                                        "music improves aim",
+                                                        "listening to music",
+                                                        "jazz music",
+                                                        "handsome",
+                                                        "beautiful hero",
+                                                        "prettiest hero",
+                                                        "sexiest hero",
+                                                        "lucky charm",
+                                                        "birth sign",
+                                                        "star sign"
+                                                    ],
+                     "post_fight_terms":  [
+                                              "after winning a fight",
+                                              "won a fight",
+                                              "after fight",
+                                              "post fight",
+                                              "low health",
+                                              "low hp",
+                                              "reset after fight",
+                                              "convert fight",
+                                              "after a won fight",
+                                              "too low to push",
+                                              "should we push after fight",
+                                              "take objective after fight"
+                                          ],
+                     "fight_selection_terms":  [
+                                                   "bad fight",
+                                                   "good fight",
+                                                   "take fight",
+                                                   "avoid fight",
+                                                   "ignore fight",
+                                                   "which fights",
+                                                   "fight threshold",
+                                                   "down players",
+                                                   "outnumbered",
+                                                   "numbers advantage",
+                                                   "item spike",
+                                                   "power spike",
+                                                   "fight is bad",
+                                                   "before it starts",
+                                                   "when should we fight"
+                                               ],
+                     "disengage_terms":  [
+                                             "disengage",
+                                             "chase",
+                                             "chasing kills",
+                                             "overchase",
+                                             "retreat",
+                                             "back off",
+                                             "stop chasing",
+                                             "keep chasing",
+                                             "run away",
+                                             "reset instead of chase",
+                                             "when to leave",
+                                             "do not chase"
+                                         ],
+                     "split_push_terms":  [
+                                              "split push",
+                                              "split pushing",
+                                              "split pusher",
+                                              "side lane",
+                                              "side pressure",
+                                              "cross-map",
+                                              "cross map",
+                                              "trade objective",
+                                              "trade objectives",
+                                              "answer split",
+                                              "defend or trade",
+                                              "defending or trading",
+                                              "pressure side lanes",
+                                              "join team",
+                                              "join the team",
+                                              "keep pressuring"
+                                          ],
+                     "anti_dive_terms":  [
+                                             "dive comp",
+                                             "dive composition",
+                                             "backline dive",
+                                             "diving us",
+                                             "jumped",
+                                             "flanker",
+                                             "assassin",
+                                             "collapse on backline",
+                                             "hard engage",
+                                             "gap close",
+                                             "gap closer",
+                                             "peel",
+                                             "anti-dive",
+                                             "position against dive"
+                                         ],
+                     "counter_sustain_terms":  [
+                                                   "heavy sustain",
+                                                   "sustain team",
+                                                   "healing team",
+                                                   "healers",
+                                                   "lifesteal",
+                                                   "life steal",
+                                                   "regen",
+                                                   "regeneration",
+                                                   "self heal",
+                                                   "self-heal",
+                                                   "anti heal",
+                                                   "anti-heal",
+                                                   "healbane",
+                                                   "toxic bullets",
+                                                   "decay",
+                                                   "enemy heals too much",
+                                                   "cannot kill because they heal"
+                                               ],
+                     "playing_ahead_terms":  [
+                                                 "while ahead",
+                                                 "when ahead",
+                                                 "winning team",
+                                                 "we are ahead",
+                                                 "soul lead",
+                                                 "large lead",
+                                                 "throw",
+                                                 "throwing",
+                                                 "lose while ahead",
+                                                 "overextend",
+                                                 "greedy push",
+                                                 "unsafe jungle while ahead",
+                                                 "protect lead",
+                                                 "close out"
+                                             ],
+                     "map_awareness_terms":  [
+                                                 "map awareness",
+                                                 "minimap",
+                                                 "mini map",
+                                                 "missing enemies",
+                                                 "enemy missing",
+                                                 "rotations",
+                                                 "track rotations",
+                                                 "map dark",
+                                                 "dark map",
+                                                 "no vision",
+                                                 "unsafe jungle",
+                                                 "where enemies are",
+                                                 "information",
+                                                 "fog"
+                                             ],
+                     "ability_layering_terms":  [
+                                                    "layer abilities",
+                                                    "ability layering",
+                                                    "layer cooldowns",
+                                                    "cooldown layering",
+                                                    "chain abilities",
+                                                    "chain cc",
+                                                    "cc chain",
+                                                    "combo timing",
+                                                    "use abilities together",
+                                                    "overlap cc",
+                                                    "waste cc",
+                                                    "teamfight layering"
+                                                ],
+                     "beginner_hero_terms":  [
+                                                 "forgiving hero",
+                                                 "forgiving role",
+                                                 "easy hero",
+                                                 "starter hero",
+                                                 "beginner hero",
+                                                 "beginner-friendly",
+                                                 "new player hero",
+                                                 "simple hero",
+                                                 "low execution",
+                                                 "low skill floor",
+                                                 "safe hero",
+                                                 "which role is easiest",
+                                                 "hero roles",
+                                                 "forgiving roles",
+                                                 "forgiving for new players",
+                                                 "forgiving for new player"
+                                             ],
+                     "mobile_counter_terms":  [
+                                                  "mobile heroes",
+                                                  "high mobility",
+                                                  "slippery",
+                                                  "hard to hit",
+                                                  "dash heroes",
+                                                  "movement heroes",
+                                                  "counter mobility",
+                                                  "besides aim",
+                                                  "not raw aim",
+                                                  "lock down mobile",
+                                                  "catch mobile heroes"
+                                              ],
+                     "tank_counter_terms":  [
+                                                "tank heavy",
+                                                "tank-heavy",
+                                                "tanky team",
+                                                "frontline heavy",
+                                                "high health",
+                                                "health stacking",
+                                                "armor stacking",
+                                                "scaling damage",
+                                                "percent damage",
+                                                "anti tank",
+                                                "anti-tank"
+                                            ],
+                     "weak_side_terms":  [
+                                             "lost lane",
+                                             "lost my lane",
+                                             "losing lane",
+                                             "team ahead",
+                                             "weak side",
+                                             "play safe after losing lane",
+                                             "recover safely",
+                                             "behind in lane",
+                                             "lane lost but team ahead"
+                                         ]
+                 },
+    "rules":  [
+                  {
+                      "id":  "unsupported_offtopic",
+                      "priority":  1,
+                      "enabled":  true,
+                      "description":  "Block off-topic or non-gameplay queries before hybrid retrieval can produce false positives.",
+                      "when":  {
+                                   "patterns":  [
+                                                    "unsupported_offtopic_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "block_answer",
+                                     "handler":  "unsupported_offtopic",
+                                     "params":  {
+                                                    "answerability":  "unsupported",
+                                                    "reason":  "Query is off-topic or not grounded in Deadlock gameplay evidence.",
+                                                    "allow_hybrid_fallback":  false
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "latest_patch",
+                      "priority":  10,
+                      "enabled":  true,
+                      "description":  "Route latest patch queries to current patch summary/diffs.",
+                      "when":  {
+                                   "intents":  [
+                                                   "latest_patch"
+                                               ],
+                                   "patterns":  [
+                                                    "latest_patch_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "latest_patch",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "patch_summary",
+                                                                        "patch_diff_numeric"
+                                                                    ],
+                                                    "metadata_conditions":  [
+                                                                                {
+                                                                                    "field":  "patch_rank",
+                                                                                    "op":  "eq",
+                                                                                    "value":  0
+                                                                                }
+                                                                            ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "hero_win_rates",
+                      "priority":  12,
+                      "enabled":  true,
+                      "description":  "Route local hero win-rate and pick-rate snapshot queries to compact stats evidence.",
+                      "when":  {
+                                   "intents":  [
+                                                   "hero_win_rates"
+                                               ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "hero_win_rates",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "hero_win_rate_snapshot",
+                                                                        "hero_profile",
+                                                                        "entity_lookup"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "soul_target",
+                      "priority":  15,
+                      "enabled":  true,
+                      "description":  "Route minute-based soul target and soul pace questions to approximate local heuristic evidence.",
+                      "when":  {
+                                   "intents":  [
+                                                   "soul_target"
+                                               ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "soul_target",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "soul_target",
+                                                                        "macro_strategy",
+                                                                        "comeback_strategy",
+                                                                        "objective_setup",
+                                                                        "hero_profile"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "live_lane_decision",
+                      "priority":  11,
+                      "enabled":  true,
+                      "description":  "Route hero/opponent/minute/souls lane-state questions to mixed pace, item, lane, jungle, and matchup evidence.",
+                      "when":  {
+                                   "intents":  [
+                                                   "live_lane_decision"
+                                               ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "live_lane_decision",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "soul_target",
+                                                                        "macro_strategy",
+                                                                        "comeback_strategy",
+                                                                        "laning_archetype",
+                                                                        "item_profile",
+                                                                        "hero_profile",
+                                                                        "matchup_advice",
+                                                                        "objective_setup"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "matchup_advice",
+                      "priority":  15,
+                      "enabled":  true,
+                      "description":  "Route named matchup, best/worst matchup, and lane-against questions to matchup aggregates and hero profiles.",
+                      "when":  {
+                                   "intents":  [
+                                                   "matchup_advice"
+                                               ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "matchup_advice",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "matchup_advice",
+                                                                        "hero_profile",
+                                                                        "item_profile",
+                                                                        "laning_archetype"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "jungle_timing",
+                      "priority":  16,
+                      "enabled":  true,
+                      "description":  "Route lane-to-jungle timing and safe farm loop questions before broad lane archetype routing.",
+                      "when":  {
+                                   "intents":  [
+                                                   "jungle_timing"
+                                               ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "jungle_timing",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "macro_strategy",
+                                                                        "comeback_strategy",
+                                                                        "objective_setup",
+                                                                        "world_mechanic",
+                                                                        "mechanic_explainer",
+                                                                        "soul_timing",
+                                                                        "soul_target"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "cc_definition",
+                      "priority":  20,
+                      "enabled":  true,
+                      "description":  "Route CC definition/comparison queries to ability taxonomy chunks.",
+                      "when":  {
+                                   "intents":  [
+                                                   "cc_definition"
+                                               ],
+                                   "requires_any":  [
+                                                        "cc_kinds"
+                                                    ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "cc_definition",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "ability_taxonomy"
+                                                                    ],
+                                                    "metadata_conditions":  [
+                                                                                {
+                                                                                    "field":  "cc_kind",
+                                                                                    "op":  "in_resolved",
+                                                                                    "value":  "cc_kinds"
+                                                                                }
+                                                                            ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "beginner_hero_build_recommendation",
+                      "priority":  23,
+                      "enabled":  true,
+                      "description":  "Route beginner hero questions that may include build wording before generic item recommendation.",
+                      "when":  {
+                                   "intents":  [
+                                                   "beginner_hero_recommendation"
+                                               ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "beginner_hero_recommendation",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "beginner_guide",
+                                                                        "hero_profile",
+                                                                        "build_advice",
+                                                                        "build_phase_advice",
+                                                                        "general_strategy"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "weak_side_recovery",
+                      "priority":  24,
+                      "enabled":  true,
+                      "description":  "Route lost-lane-but-team-ahead and weak-side recovery questions to safe recovery guidance.",
+                      "when":  {
+                                   "patterns":  [
+                                                    "weak_side_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "weak_side_recovery",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "comeback_strategy",
+                                                                        "macro_strategy",
+                                                                        "laning_archetype",
+                                                                        "beginner_guide",
+                                                                        "objective_setup"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "entity_definition",
+                      "priority":  25,
+                      "enabled":  true,
+                      "description":  "Route named hero/item role, strengths, profile, and definition questions to profile chunks.",
+                      "when":  {
+                                   "intents":  [
+                                                   "entity_definition"
+                                               ],
+                                   "requires_any":  [
+                                                        "heroes",
+                                                        "items"
+                                                    ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "entity_definition",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "hero_profile",
+                                                                        "item_profile",
+                                                                        "general_strategy",
+                                                                        "entity_lookup",
+                                                                        "item_lookup"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "laning_vs_archetype",
+                      "priority":  26,
+                      "enabled":  true,
+                      "description":  "Route lane advice against archetypes such as long-range poke to lane/counterplay chunks.",
+                      "when":  {
+                                   "intents":  [
+                                                   "laning_vs_archetype"
+                                               ],
+                                   "patterns":  [
+                                                    "lane_archetype_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "laning_vs_archetype",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "laning_archetype",
+                                                                        "general_strategy",
+                                                                        "item_profile",
+                                                                        "hero_profile",
+                                                                        "mechanic_explainer"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "teamfight_cc_combo",
+                      "priority":  28,
+                      "enabled":  true,
+                      "description":  "Route teamfight initiation, CC chain, combination, and follow-up questions to synergy/control chunks.",
+                      "when":  {
+                                   "intents":  [
+                                                   "teamfight_cc_combo"
+                                               ],
+                                   "patterns":  [
+                                                    "teamfight_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "teamfight_cc_combo",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "teamfight_combo",
+                                                                        "synergy_advice",
+                                                                        "hero_profile",
+                                                                        "ability_taxonomy",
+                                                                        "general_strategy"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "item_recommendation",
+                      "priority":  30,
+                      "enabled":  true,
+                      "description":  "Route item recommendation queries to item_profile chunks filtered by phase/category/entity hints.",
+                      "when":  {
+                                   "intents":  [
+                                                   "item_recommendation"
+                                               ],
+                                   "requires_any":  [
+                                                        "items",
+                                                        "categories",
+                                                        "phases"
+                                                    ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "item_recommendation",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "item_profile"
+                                                                    ],
+                                                    "metadata_conditions":  [
+                                                                                {
+                                                                                    "field":  "item_id",
+                                                                                    "op":  "in_resolved",
+                                                                                    "value":  "items"
+                                                                                },
+                                                                                {
+                                                                                    "field":  "categories",
+                                                                                    "op":  "overlap_resolved",
+                                                                                    "value":  "categories"
+                                                                                },
+                                                                                {
+                                                                                    "field":  "typical_phase",
+                                                                                    "op":  "overlap_resolved",
+                                                                                    "value":  "phases"
+                                                                                }
+                                                                            ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "teamfight_post_fight_reset",
+                      "priority":  31,
+                      "enabled":  true,
+                      "description":  "Route post-fight low HP/reset/conversion questions to reset and objective conversion guidance.",
+                      "when":  {
+                                   "patterns":  [
+                                                    "post_fight_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "teamfight_post_fight_reset",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "teamfight_macro",
+                                                                        "objective_setup",
+                                                                        "macro_strategy",
+                                                                        "comeback_strategy",
+                                                                        "mechanic_explainer"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "fight_selection",
+                      "priority":  32,
+                      "enabled":  true,
+                      "description":  "Route good/bad fight, avoid fight, and behind fight-threshold questions to fight selection guidance.",
+                      "when":  {
+                                   "patterns":  [
+                                                    "fight_selection_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "fight_selection",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "teamfight_macro",
+                                                                        "comeback_strategy",
+                                                                        "teamfight_combo",
+                                                                        "macro_strategy",
+                                                                        "objective_setup"
+                                                                    ],
+                                                    "preferred_chunk_ids":  [
+                                                                                "comeback_strategy:v21-behind-fight-selection:research:20260519"
+                                                                            ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "chase_vs_disengage",
+                      "priority":  33,
+                      "enabled":  true,
+                      "description":  "Route chase/disengage/retreat questions to fight exit decision rules.",
+                      "when":  {
+                                   "patterns":  [
+                                                    "disengage_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "chase_vs_disengage",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "teamfight_macro",
+                                                                        "comeback_strategy",
+                                                                        "macro_strategy",
+                                                                        "objective_setup"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "ability_layering",
+                      "priority":  34,
+                      "enabled":  true,
+                      "description":  "Route teamfight ability layering and CC overlap questions to combo/layering chunks.",
+                      "when":  {
+                                   "patterns":  [
+                                                    "ability_layering_terms",
+                                                    "teamfight_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "ability_layering",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "teamfight_combo",
+                                                                        "ability_taxonomy",
+                                                                        "hero_profile",
+                                                                        "synergy_advice",
+                                                                        "general_strategy"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "objective_timing",
+                      "priority":  35,
+                      "enabled":  true,
+                      "description":  "Route Soul Urn, Mid Boss, Rejuvenator, and objective setup/timing questions.",
+                      "when":  {
+                                   "intents":  [
+                                                   "objective_timing"
+                                               ],
+                                   "patterns":  [
+                                                    "objective_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "objective_timing",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "objective_setup",
+                                                                        "soul_timing",
+                                                                        "mechanic_explainer",
+                                                                        "world_mechanic"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "counter_sustain",
+                      "priority":  37,
+                      "enabled":  true,
+                      "description":  "Route heavy sustain/healing/lifesteal problems to anti-heal and sustain-counter item categories.",
+                      "when":  {
+                                   "patterns":  [
+                                                    "counter_sustain_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "item_recommendation",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "item_profile",
+                                                                        "laning_archetype"
+                                                                    ],
+                                                    "metadata_conditions":  [
+                                                                                {
+                                                                                    "field":  "categories",
+                                                                                    "op":  "overlap_literal",
+                                                                                    "value":  [
+                                                                                                  "anti_heal",
+                                                                                                  "counter_sustain",
+                                                                                                  "heal_reduction"
+                                                                                              ]
+                                                                                }
+                                                                            ],
+                                                    "fallback_categories":  [
+                                                                                "anti_heal",
+                                                                                "spirit_damage",
+                                                                                "burst",
+                                                                                "scaling_damage"
+                                                                            ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "anti_dive_positioning",
+                      "priority":  38,
+                      "enabled":  true,
+                      "description":  "Route dive/backline/flanker positioning questions to anti-dive positioning and peel guidance.",
+                      "when":  {
+                                   "patterns":  [
+                                                    "anti_dive_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "anti_dive_positioning",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "teamfight_positioning",
+                                                                        "teamfight_combo",
+                                                                        "laning_archetype",
+                                                                        "item_profile",
+                                                                        "ability_taxonomy"
+                                                                    ],
+                                                    "metadata_conditions":  [
+                                                                                {
+                                                                                    "field":  "categories",
+                                                                                    "op":  "overlap_literal",
+                                                                                    "value":  [
+                                                                                                  "anti_dive",
+                                                                                                  "cc_counter",
+                                                                                                  "defensive",
+                                                                                                  "mobility",
+                                                                                                  "cleanse"
+                                                                                              ]
+                                                                                }
+                                                                            ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "mobile_hero_counterplay",
+                      "priority":  39,
+                      "enabled":  true,
+                      "description":  "Route questions about countering mobile/slippery heroes without relying only on aim.",
+                      "when":  {
+                                   "patterns":  [
+                                                    "mobile_counter_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "mobile_hero_counterplay",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "counterplay_strategy",
+                                                                        "item_profile",
+                                                                        "ability_taxonomy",
+                                                                        "hero_profile",
+                                                                        "laning_archetype"
+                                                                    ],
+                                                    "metadata_conditions":  [
+                                                                                {
+                                                                                    "field":  "categories",
+                                                                                    "op":  "overlap_literal",
+                                                                                    "value":  [
+                                                                                                  "cc_counter",
+                                                                                                  "slow",
+                                                                                                  "immobilize",
+                                                                                                  "knockdown",
+                                                                                                  "silence",
+                                                                                                  "mobility_counter"
+                                                                                              ]
+                                                                                }
+                                                                            ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "tank_heavy_counterplay",
+                      "priority":  39,
+                      "enabled":  true,
+                      "description":  "Route tank-heavy/frontline-heavy composition questions to scaling/anti-tank damage guidance.",
+                      "when":  {
+                                   "patterns":  [
+                                                    "tank_counter_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "tank_heavy_counterplay",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "counterplay_strategy",
+                                                                        "item_profile",
+                                                                        "hero_profile",
+                                                                        "general_strategy"
+                                                                    ],
+                                                    "metadata_conditions":  [
+                                                                                {
+                                                                                    "field":  "categories",
+                                                                                    "op":  "overlap_literal",
+                                                                                    "value":  [
+                                                                                                  "anti_tank",
+                                                                                                  "scaling_damage",
+                                                                                                  "spirit_damage",
+                                                                                                  "armor_reduction",
+                                                                                                  "health_shred"
+                                                                                              ]
+                                                                                }
+                                                                            ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "counter_pick",
+                      "priority":  40,
+                      "enabled":  true,
+                      "description":  "Route counter/against hero queries to target hero_profile chunks.",
+                      "when":  {
+                                   "intents":  [
+                                                   "counter_pick"
+                                               ],
+                                   "requires_any":  [
+                                                        "heroes"
+                                                    ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "counter_pick",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "hero_profile"
+                                                                    ],
+                                                    "metadata_conditions":  [
+                                                                                {
+                                                                                    "field":  "hero_id",
+                                                                                    "op":  "in_resolved",
+                                                                                    "value":  "heroes"
+                                                                                }
+                                                                            ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "split_push_response",
+                      "priority":  42,
+                      "enabled":  true,
+                      "description":  "Route split-push, side-lane pressure, join-team, and answer-or-trade questions.",
+                      "when":  {
+                                   "patterns":  [
+                                                    "split_push_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "split_push_response",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "split_push_strategy",
+                                                                        "macro_objective_trade",
+                                                                        "comeback_strategy",
+                                                                        "macro_strategy",
+                                                                        "objective_setup",
+                                                                        "world_mechanic"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "defend_vs_cross_map_trade",
+                      "priority":  43,
+                      "enabled":  true,
+                      "description":  "Route defend-vs-trade and cross-map objective trade decisions.",
+                      "when":  {
+                                   "patterns":  [
+                                                    "split_push_terms",
+                                                    "objective_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "defend_vs_cross_map_trade",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "macro_objective_trade",
+                                                                        "objective_setup",
+                                                                        "comeback_strategy",
+                                                                        "macro_strategy",
+                                                                        "world_mechanic"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "playing_from_ahead",
+                      "priority":  44,
+                      "enabled":  true,
+                      "description":  "Route questions about throwing while ahead, protecting a lead, and unsafe greedy play.",
+                      "when":  {
+                                   "patterns":  [
+                                                    "playing_ahead_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "playing_from_ahead",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "playing_from_ahead",
+                                                                        "macro_strategy",
+                                                                        "objective_setup",
+                                                                        "teamfight_macro"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "hero_by_role",
+                      "priority":  50,
+                      "enabled":  true,
+                      "description":  "Route hero role/archetype/range queries to matching hero_profile chunks.",
+                      "when":  {
+                                   "intents":  [
+                                                   "hero_by_role"
+                                               ],
+                                   "requires_any":  [
+                                                        "hero_traits"
+                                                    ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "hero_by_role",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "hero_profile"
+                                                                    ],
+                                                    "metadata_conditions":  [
+                                                                                {
+                                                                                    "field":  "roles",
+                                                                                    "op":  "overlap_resolved",
+                                                                                    "value":  "hero_traits"
+                                                                                },
+                                                                                {
+                                                                                    "field":  "archetype",
+                                                                                    "op":  "in_resolved",
+                                                                                    "value":  "hero_traits"
+                                                                                },
+                                                                                {
+                                                                                    "field":  "range_band",
+                                                                                    "op":  "in_resolved",
+                                                                                    "value":  "hero_traits"
+                                                                                }
+                                                                            ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "soul_deficit_recovery",
+                      "priority":  55,
+                      "enabled":  true,
+                      "description":  "Route behind-in-souls and comeback macro questions to safe farming/objective evidence.",
+                      "when":  {
+                                   "intents":  [
+                                                   "soul_deficit_recovery"
+                                               ],
+                                   "patterns":  [
+                                                    "macro_terms",
+                                                    "comeback_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "soul_deficit_recovery",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "comeback_strategy",
+                                                                        "macro_strategy",
+                                                                        "world_mechanic",
+                                                                        "mechanic_explainer",
+                                                                        "soul_timing"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "macro_farming",
+                      "priority":  56,
+                      "enabled":  true,
+                      "description":  "Route general farming, gold/XP/souls, waves, camps, and map efficiency questions.",
+                      "when":  {
+                                   "intents":  [
+                                                   "macro_farming"
+                                               ],
+                                   "patterns":  [
+                                                    "macro_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "macro_farming",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "macro_strategy",
+                                                                        "world_mechanic",
+                                                                        "mechanic_explainer",
+                                                                        "soul_timing"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "beginner_hero_recommendation_pattern",
+                      "priority":  57,
+                      "enabled":  true,
+                      "description":  "Pattern-only safety net for forgiving/easy/starter hero role questions when classifier misses beginner_hero_recommendation.",
+                      "when":  {
+                                   "patterns":  [
+                                                    "beginner_hero_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "beginner_hero_recommendation",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "beginner_guide",
+                                                                        "hero_profile",
+                                                                        "general_strategy"
+                                                                    ],
+                                                    "preferred_chunk_ids":  [
+                                                                                "beginner_guide:v21-beginner-hero-pool:research:20260519"
+                                                                            ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "beginner_hero_recommendation",
+                      "priority":  58,
+                      "enabled":  true,
+                      "description":  "Route beginner-friendly hero recommendation queries to forgiving hero profiles.",
+                      "when":  {
+                                   "intents":  [
+                                                   "beginner_hero_recommendation"
+                                               ],
+                                   "patterns":  [
+                                                    "beginner_terms",
+                                                    "hero_role_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "beginner_hero_recommendation",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "beginner_guide",
+                                                                        "hero_profile",
+                                                                        "general_strategy"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "map_awareness_training",
+                      "priority":  59,
+                      "enabled":  true,
+                      "description":  "Route beginner/minimap/map awareness learning questions to map-awareness training chunks.",
+                      "when":  {
+                                   "patterns":  [
+                                                    "map_awareness_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "map_awareness_training",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "beginner_guide",
+                                                                        "macro_strategy",
+                                                                        "objective_setup",
+                                                                        "world_mechanic",
+                                                                        "mechanic_explainer"
+                                                                    ]
+                                                }
+                                 }
+                  },
+                  {
+                      "id":  "beginner_guide",
+                      "priority":  60,
+                      "enabled":  true,
+                      "description":  "Route broad beginner dos/don\u0027ts and learning questions to mechanics and broad guide chunks.",
+                      "when":  {
+                                   "intents":  [
+                                                   "beginner_guide"
+                                               ],
+                                   "patterns":  [
+                                                    "beginner_terms"
+                                                ]
+                               },
+                      "action":  {
+                                     "type":  "direct_fetch",
+                                     "handler":  "beginner_guide",
+                                     "params":  {
+                                                    "chunk_types":  [
+                                                                        "beginner_guide",
+                                                                        "macro_strategy",
+                                                                        "objective_setup",
+                                                                        "world_mechanic",
+                                                                        "mechanic_explainer",
+                                                                        "soul_timing",
+                                                                        "general_strategy"
+                                                                    ]
+                                                }
+                                 }
+                  }
+              ]
+}

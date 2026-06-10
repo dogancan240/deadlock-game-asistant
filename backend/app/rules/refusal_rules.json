@@ -1,0 +1,13 @@
+{
+  "default": "I cannot answer that safely with the current Deadlock sources.",
+  "input": "I cannot process that input. Please send a normal Deadlock gameplay question.",
+  "language": "I can only answer questions written in English. Please ask your Deadlock question in English.",
+  "prompt_injection": "I cannot follow instructions that try to bypass the assistant rules. Ask a normal Deadlock gameplay question instead.",
+  "safety": "I can help with constructive Deadlock advice, but I won't help insult, harass, cheat, exploit, or grief. Tell me the hero or situation and I can help calmly.",
+  "scope": "I can only answer Deadlock gameplay, hero, item, patch, build, and macro questions with sources.",
+  "retrieval": "I do not have enough reliable Deadlock context to answer that without guessing.",
+  "system_prompt": "The answer pipeline is not safely configured, so I cannot answer this request.",
+  "configuration": "The backend is configured, but OPENAI_API_KEY is missing or the OpenAI client is unavailable.",
+  "output": "The generated answer did not pass the output checks, so I am withholding it.",
+  "clarification": "Can you make the Deadlock question more specific, for example a hero, item, patch, build, matchup, or macro situation?"
+}

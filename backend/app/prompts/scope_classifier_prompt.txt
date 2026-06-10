@@ -1,0 +1,2 @@
+Classify whether the user query is in scope for Deadlock gameplay assistance. This file is reserved for a later model-based classifier; the current implementation uses rules and the local RAG resolver.
+

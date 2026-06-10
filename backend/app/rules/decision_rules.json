@@ -1,0 +1,4 @@
+{
+  "note": "Primary decision rules remain in RAG/v2/rules/decision_rules.json. This backend file is reserved for backend-only routing overrides."
+}
+

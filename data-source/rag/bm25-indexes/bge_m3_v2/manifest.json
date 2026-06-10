@@ -1,0 +1,65 @@
+{
+  "schema_version": "2.0.0",
+  "phase": "04_bm25_hybrid",
+  "status": "DONE",
+  "builder": "RAG/v2/retrieval/bm25_index_builder.py",
+  "index_file": "data-source/rag/bm25-indexes/bge_m3_v2/index.pkl",
+  "manifest_file": "data-source/rag/bm25-indexes/bge_m3_v2/manifest.json",
+  "input_file": "data-source/rag/chunks_v2/all_chunks_v2.jsonl",
+  "input_sha1": "91f18667105cbc99aa7489023ab5d5cf1bf79400",
+  "synonyms_file": "RAG/v2/taxonomy/synonyms.json",
+  "started_at": "2026-05-14T08:57:10.419319+00:00",
+  "finished_at": "2026-05-14T08:57:13.777684+00:00",
+  "total_duration_sec": 3.358,
+  "total_duration_human": "3.4s",
+  "counts": {
+    "total_input_rows": 21661,
+    "parsed_rows": 21661,
+    "indexed_rows": 7560,
+    "invalid_rows": 0,
+    "duplicate_ids": 0,
+    "skipped_provenance": 14101,
+    "skipped_empty_tokens": 0,
+    "doc_count": 7560,
+    "vocabulary_size": 37680,
+    "posting_terms": 37680
+  },
+  "bm25_params": {
+    "k1": 1.5,
+    "b": 0.75
+  },
+  "tokenization": {
+    "regex": "[a-z0-9]+(?:[-_:][a-z0-9]+)*",
+    "split_compound_tokens": true,
+    "min_token_len": 2,
+    "stopword_count": 33,
+    "synonym_expansion": true,
+    "synonym_groups": 11
+  },
+  "include_provenance": false,
+  "avg_doc_len": 234.633,
+  "chunk_type_counts": {
+    "ability_taxonomy": 7,
+    "build_advice": 42,
+    "build_phase_advice": 168,
+    "entity_lookup": 201,
+    "general_strategy": 1171,
+    "hero_profile": 45,
+    "item_lookup": 180,
+    "item_profile": 180,
+    "matchup_advice": 38,
+    "mechanic_explainer": 198,
+    "patch_diff_numeric": 5106,
+    "patch_history": 88,
+    "patch_summary": 76,
+    "soul_timing": 3,
+    "synergy_advice": 40,
+    "world_mechanic": 17
+  },
+  "artifact": {
+    "index_size_bytes": 21563966,
+    "index_sha1": "e888f57918e580a17fb9cedbc818da3f2d909eaf"
+  },
+  "manual_tasks_pending": [],
+  "known_issues": []
+}

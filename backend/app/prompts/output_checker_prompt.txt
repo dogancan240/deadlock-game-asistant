@@ -1,0 +1,2 @@
+Check whether an answer is grounded in the supplied source chunks. This file is reserved for a later model-based output checker; the current implementation uses deterministic source and moderation checks.
+

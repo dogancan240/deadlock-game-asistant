@@ -1,0 +1,42 @@
+Question:
+{question}
+
+Retrieval and answerability metadata:
+{route_context}
+
+Retrieved Deadlock context:
+{context}
+
+Write a concise answer grounded only in the retrieved context.
+
+Respect the answerability metadata:
+- If route.answerability is "partial", do not present the answer as complete. Use:
+  What I can answer:
+  What is missing:
+  Safe default:
+- If route.answerability is "unsupported", refuse briefly using the retrieved/status reason.
+- If structured_results are present, use those deterministic values for soul pace, sorting, counts, patch scope, or matchup perspective instead of recalculating them.
+
+Use this presentation-friendly structure when the question asks for lane state, item advice, jungle timing, soul targets, matchup advice, patch summaries, beginner recommendations, or win rates:
+
+Verdict:
+- Give the direct answer first.
+- For minute + souls questions, compare only against retrieved approximate soul target evidence. Say "approximate" or "local heuristic" and do not claim exact per-hero averages unless the context provides them.
+- For patch or win-rate questions, say "local snapshot" when the context is snapshot-based or not live.
+- If the question asks whether patch notes, win rates, stats, or tier lists are current today/live/current, do not answer yes. Say the retrieved context cannot confirm live current data; it can only report the latest in the local snapshot.
+
+Why:
+- Give 2-4 short reasons from the retrieved context.
+
+Items or Build:
+- Include item names only when retrieved. Otherwise use item categories from the context.
+- For beginner hero requests with build context, include the retrieved starter/early build path if available.
+
+Lane, Jungle, or Macro Action:
+- For lane/jungle decisions, state whether to hold lane, push wave first, take nearby camps, shop/reset, group, or avoid dark-map paths.
+
+Sources:
+- Mention the most relevant source chunk titles or ids.
+- Do not repeat the same source list twice.
+
+If the retrieved context is insufficient, say what is missing instead of inventing stats, patch facts, item effects, or exact timers.

@@ -1,0 +1,3750 @@
+{
+  "hero:abrams": {
+    "archetype": "tank",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 55.6
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 55.3
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 55.0
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 55.0
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 54.2
+      }
+    ],
+    "cc_kinds": [
+      "stun",
+      "slow",
+      "displacement"
+    ],
+    "counter_advice": "Try to keep your distance and burst him down from afar. If he's low, it will deter him from engaging.\nIf he's already on close to you, be ready to Parry and/or use your Movement options to stay away from walls.\nLook to build anti-heal items as that will decrease his overall tankiness.",
+    "display_name": "Abrams",
+    "hero_id": "hero:abrams",
+    "mobalytics_overall_win_rate_pct": 50.8,
+    "mobalytics_tier_label": "A",
+    "mobalytics_tier_rank": 12,
+    "mobility_tier": "high",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "hybrid",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "short",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/abrams-guide",
+      "tracklock": "https://tracklock.gg/heroes/abrams/overview"
+    },
+    "roles": [
+      "frontline",
+      "ganker",
+      "initiator"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Healing and damage mitigation",
+      "High Mobility",
+      "Strong Ganker and CC"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 30.5,
+    "tracklock_tier_label": "A",
+    "tracklock_win_rate": 50.93,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Weak versus long range",
+      "Struggles vs anti-healing",
+      "Struggles in open spaces"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 44.3
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 46.1
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 46.9
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 47.2
+      },
+      {
+        "opponent_hero_id": "hero:vyper",
+        "win_rate_pct": 48.5
+      }
+    ]
+  },
+  "hero:apollo": {
+    "archetype": "assassin",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 55.1
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 55.0
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 54.9
+      },
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 54.6
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 54.0
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "stun"
+    ],
+    "counter_advice": "Apollo struggles in large teamfights, so force objectives often, such as the Urn or Mid-Boss.\nApollo has a fairly low range as well, so long range trades like Grey Talon 's Charged Shot or attacking from high ground is a great idea as well!\nSince Apollo relies on his Cooldowns for most of his damage, an early Silence Wave is a great idea to stop any retaliation from his Disengaging Sigil or Riposte .",
+    "display_name": "Apollo",
+    "hero_id": "hero:apollo",
+    "mobalytics_overall_win_rate_pct": 50.8,
+    "mobalytics_tier_label": "A",
+    "mobalytics_tier_rank": 13,
+    "mobility_tier": "high",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "spirit",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "short",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/apollo-guide",
+      "tracklock": "https://tracklock.gg/heroes/apollo/overview"
+    },
+    "roles": [
+      "duelist",
+      "ganker"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "High spirit damage",
+      "High skill ceiling",
+      "Unique defences"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 32.04,
+    "tracklock_tier_label": "A",
+    "tracklock_win_rate": 50.91,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Reliant on Riposte",
+      "Cooldowns",
+      "Low range"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 45.3
+      },
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 45.5
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 47.0
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 47.2
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 48.1
+      }
+    ]
+  },
+  "hero:bebop": {
+    "archetype": "specialist",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 50.6
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 50.0
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 49.7
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 49.6
+      },
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 49.5
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "displacement"
+    ],
+    "counter_advice": "Always track Bebop on the map, if he is MIA, have your Stamina and movement options ready to avoid a Hook .\nDuring laning phase, do your best to avoid giving him Sticky Bomb stacks. If he's behind, he won't be able to scale well. If his bombs are scaling, plan to build items to counter it.\nHis ult lasts a long time, so use the map for cover or itemize into items that can cancel it.",
+    "display_name": "Bebop",
+    "hero_id": "hero:bebop",
+    "mobalytics_overall_win_rate_pct": 45.9,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 36,
+    "mobility_tier": "medium",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "hybrid",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "medium",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/bebop-guide",
+      "tracklock": "https://tracklock.gg/heroes/bebop/overview"
+    },
+    "roles": [
+      "ganker",
+      "initiator",
+      "peeler"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Great at getting picks",
+      "Oppressive in lane",
+      "Great at ganking"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 52.57,
+    "tracklock_tier_label": "C",
+    "tracklock_win_rate": 46.49,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Vulnerable when Hook is down",
+      "Bad versus high mobility characters",
+      "Bad in the open"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 40.6
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 41.2
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 42.2
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 43.2
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 43.9
+      }
+    ]
+  },
+  "hero:billy": {
+    "archetype": "bruiser",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 54.1
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 53.2
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 52.5
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 52.1
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 51.9
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "displacement"
+    ],
+    "counter_advice": "",
+    "display_name": "Billy",
+    "hero_id": "hero:billy",
+    "mobalytics_overall_win_rate_pct": 48.5,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 28,
+    "mobility_tier": "medium",
+    "needs_manual_review": false,
+    "power_curve": "late_scaling",
+    "primary_damage_type": "bullet",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "short",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/billy-guide",
+      "tracklock": "https://tracklock.gg/heroes/billy/overview"
+    },
+    "roles": [
+      "frontline",
+      "initiator"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Lots of CC",
+      "Great Scaling",
+      "Durable"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 23.08,
+    "tracklock_tier_label": "C",
+    "tracklock_win_rate": 48.78,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Easily kited when he has cooldowns",
+      "Struggles against silence",
+      "Skill cap is very high"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 41.6
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 43.6
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 44.2
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 45.2
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 46.2
+      }
+    ]
+  },
+  "hero:calico": {
+    "archetype": "assassin",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 54.5
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 54.1
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 54.1
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 53.3
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 53.3
+      }
+    ],
+    "cc_kinds": [],
+    "counter_advice": "Slowing Hex and Billy 's Chain Gang disables the use of Leaping Slash .\nSimilarly, Silence Wave and Focus Lens are fantastic to disable the use of Leaping Slash and Return to Shadows .\nKeeping verticality with items like Warp Stone and the use of jumppads around the map drastically reduce the danger of Calicos being able to close the gap.",
+    "display_name": "Calico",
+    "hero_id": "hero:calico",
+    "mobalytics_overall_win_rate_pct": 49.4,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 22,
+    "mobility_tier": "high",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "unspecified",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "short",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/calico-guide",
+      "tracklock": "https://tracklock.gg/heroes/calico/overview"
+    },
+    "roles": [
+      "ganker",
+      "splitpush",
+      "duelist"
+    ],
+    "seed_quality": "medium",
+    "strengths": [],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 19.13,
+    "tracklock_tier_label": "B",
+    "tracklock_win_rate": 49.61,
+    "vitality_stats": null,
+    "weaknesses": [],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 44.0
+      },
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 44.0
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 45.9
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 46.0
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 46.7
+      }
+    ]
+  },
+  "hero:celeste": {
+    "archetype": "mage",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 51.3
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 50.9
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 50.7
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 50.3
+      },
+      {
+        "opponent_hero_id": "hero:shiv",
+        "win_rate_pct": 50.2
+      }
+    ],
+    "cc_kinds": [
+      "silence",
+      "slow"
+    ],
+    "counter_advice": "Light Eater is actually a debuff, so Dispel Magic is fantastic for mitigating her damage and sustain.\nCounterspell is also a fantastic idea to stop Shining Wonder or Dazzling Trick .\nCeleste is also very weak so other strong burst characters like Mina or Pocket can focus and kill her swiftly. Similar to this, strong DoT’s like Infernus’s Afterburn or Pocket 's Affliction will be fantastic as well.\nDisplacement like Bebop 's Hook or Knock-ups like Dynamo 's Kinetic Pulse is also very ideal to stop Celeste in her tracks.",
+    "display_name": "Celeste",
+    "hero_id": "hero:celeste",
+    "mobalytics_overall_win_rate_pct": 46.8,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 32,
+    "mobility_tier": "high",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "spirit",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "medium",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/celeste-guide",
+      "tracklock": "https://tracklock.gg/heroes/celeste/overview"
+    },
+    "roles": [
+      "initiator",
+      "backline"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Very with near infinite sliding,  super high stamina, and faster dash speeds,",
+      "High Spirit Damage as well as having a strong secular kit.",
+      "Super Stylish with many options to play and thrive."
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 21.04,
+    "tracklock_tier_label": "C",
+    "tracklock_win_rate": 46.62,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Awkward laning phase, as well as a clunky weapon.",
+      "Very low health, dies just as quickly as she can kill.",
+      "Knockups or displacement are her biggest weaknesses and pain points."
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 41.5
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 41.6
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 43.1
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 43.5
+      },
+      {
+        "opponent_hero_id": "hero:vyper",
+        "win_rate_pct": 44.0
+      }
+    ]
+  },
+  "hero:doorman": {
+    "archetype": "specialist",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 54.8
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 54.4
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 54.3
+      },
+      {
+        "opponent_hero_id": "hero:shiv",
+        "win_rate_pct": 54.3
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 54.2
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "stun",
+      "displacement"
+    ],
+    "counter_advice": "",
+    "display_name": "Doorman",
+    "hero_id": "hero:doorman",
+    "mobalytics_overall_win_rate_pct": 50.7,
+    "mobalytics_tier_label": "A",
+    "mobalytics_tier_rank": 15,
+    "mobility_tier": "low",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "spirit",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes"
+    ],
+    "range_band": "medium",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/doorman-guide",
+      "tracklock": "https://tracklock.gg/heroes/the-doorman/overview"
+    },
+    "roles": [
+      "backline",
+      "counter-initiator",
+      "peeler"
+    ],
+    "seed_quality": "medium",
+    "strengths": [
+      "Lots of damage",
+      "Versatile champion",
+      "Kit has good utility for teammates"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": null,
+    "tracklock_tier_label": null,
+    "tracklock_win_rate": null,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Immobile",
+      "Squishy",
+      "Doorway is hard to utilise"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 45.4
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 45.4
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 46.8
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 47.5
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 48.6
+      }
+    ]
+  },
+  "hero:drifter": {
+    "archetype": "assassin",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 55.4
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 55.3
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 54.9
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 54.7
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 54.6
+      }
+    ],
+    "cc_kinds": [
+      "silence"
+    ],
+    "counter_advice": "Dodging Drifter 's Stalker's Mark will completely leave him without movement options so keep that in mind if Drifter uses it on someone else.\nDrifter has a very hard time being engaged on as he has very limited teamfighting ability and ways of defending himself.\nIdeally, sticking together during pushes and during his Eternal Night will drastically reduce his damage.",
+    "display_name": "Drifter",
+    "hero_id": "hero:drifter",
+    "mobalytics_overall_win_rate_pct": 50.7,
+    "mobalytics_tier_label": "A",
+    "mobalytics_tier_rank": 14,
+    "mobility_tier": "medium",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "bullet",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "short",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/drifter-guide",
+      "tracklock": "https://tracklock.gg/heroes/drifter/overview"
+    },
+    "roles": [
+      "ganker",
+      "duelist"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Simple",
+      "High-damage",
+      "Solo kill potential"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 38.79,
+    "tracklock_tier_label": "A",
+    "tracklock_win_rate": 50.78,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Need to start strong",
+      "Landing Stalker's Mark is hard",
+      "Weak when behind"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 45.1
+      },
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 45.3
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 47.0
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 47.2
+      },
+      {
+        "opponent_hero_id": "hero:vyper",
+        "win_rate_pct": 48.2
+      }
+    ]
+  },
+  "hero:dynamo": {
+    "archetype": "support",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 58.8
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 58.8
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 58.7
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 58.6
+      },
+      {
+        "opponent_hero_id": "hero:venator",
+        "win_rate_pct": 58.5
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "displacement"
+    ],
+    "counter_advice": "Dynamo 's Kinetic Pulse goes further than you think, hop into Sandbox to get a feel for its range so you aren't caught off guard.\nRemember that Quantum Entanglement reloads Dynamo 's gun, so he can bait you into losing a 1v1 with his superior ammo uptime.\nAvoid being bunched up with allies to prevent a massive Singularity engage.",
+    "display_name": "Dynamo",
+    "hero_id": "hero:dynamo",
+    "mobalytics_overall_win_rate_pct": 55.4,
+    "mobalytics_tier_label": "S",
+    "mobalytics_tier_rank": 2,
+    "mobility_tier": "low",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "spirit",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "medium",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/dynamo-guide",
+      "tracklock": "https://tracklock.gg/heroes/dynamo/overview"
+    },
+    "roles": [
+      "initiator",
+      "peeler",
+      "support"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Ult is good for engaging",
+      "AOE heal",
+      "Versatility in his kit"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 51.43,
+    "tracklock_tier_label": "S+",
+    "tracklock_win_rate": 55.15,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Weak early game",
+      "Vulnerable to CC",
+      "Lacks mobility"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 49.7
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 51.3
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 51.8
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 52.0
+      },
+      {
+        "opponent_hero_id": "hero:victor",
+        "win_rate_pct": 53.2
+      }
+    ]
+  },
+  "hero:fathom": {
+    "archetype": null,
+    "best_vs": [],
+    "cc_kinds": [],
+    "counter_advice": "",
+    "display_name": "Fathom",
+    "hero_id": "hero:fathom",
+    "mobalytics_overall_win_rate_pct": null,
+    "mobalytics_tier_label": null,
+    "mobalytics_tier_rank": null,
+    "mobility_tier": null,
+    "needs_manual_review": true,
+    "power_curve": null,
+    "primary_damage_type": null,
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "range_band": null,
+    "roles": [],
+    "seed_quality": "low_no_auto_signals",
+    "strengths": [],
+    "tracklock_pick_rate": null,
+    "tracklock_tier_label": null,
+    "tracklock_win_rate": null,
+    "vitality_stats": null,
+    "weaknesses": [],
+    "weapon_stats": null,
+    "worst_vs": []
+  },
+  "hero:graves": {
+    "archetype": "mage",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 54.5
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 53.8
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 53.7
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 53.7
+      },
+      {
+        "opponent_hero_id": "hero:celeste",
+        "win_rate_pct": 53.7
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "immobilize"
+    ],
+    "counter_advice": "Graves has a very hard time getting engaged upon as they require time and set-up to truly get value. Make sure to focus Graves in teamfights!\nWith a very limited gun range and low stats, make sure to zone the Graves in lane and play long ranges. Characters like Haze and Vindicta or Grey Talon especially excel against her.\nMake sure to start fights away from important zones such as the Mid-Boss Pit or the Urn Deposit to force her cooldowns. The tombstone cannot move!running away is a viable and smart option.",
+    "display_name": "Graves",
+    "hero_id": "hero:graves",
+    "mobalytics_overall_win_rate_pct": 49.7,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 18,
+    "mobility_tier": "low",
+    "needs_manual_review": false,
+    "power_curve": "mid_peak",
+    "primary_damage_type": "spirit",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "medium",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/graves-guide",
+      "tracklock": "https://tracklock.gg/heroes/graves/overview"
+    },
+    "roles": [
+      "backline",
+      "area_denial"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Super easy to pick-up and play, her auto-aim gun is very forgiving with securing souls and fighting other players.",
+      "Amazing Objective and teamfight character, such as the Mid-Boss or Urn. Being able to place buildings and summons makes having impact very accessible and easy.",
+      "Very good synergy with multi-hitting items such as Split Shot and Toxic Bullets ."
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 29.83,
+    "tracklock_tier_label": "B",
+    "tracklock_win_rate": 49.48,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Very weak in the laning phase and low stats in general, so can be punishing when behind.",
+      "Low mobility, so has a much harder time when behind in map control and souls.",
+      "Very Limited Window of opportunity as Graves is best during the Mid Game but has a very awkward laning phase and gets outscaled to more traditional carries in the Late Game."
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 43.3
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 43.8
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 45.0
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 45.8
+      },
+      {
+        "opponent_hero_id": "hero:haze",
+        "win_rate_pct": 46.7
+      }
+    ]
+  },
+  "hero:grey-talon": {
+    "archetype": "marksman",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 50.9
+      },
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 50.8
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 50.3
+      },
+      {
+        "opponent_hero_id": "hero:celeste",
+        "win_rate_pct": 50.0
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 49.5
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "immobilize",
+      "stun"
+    ],
+    "counter_advice": "Grey Talon lacks horizontal movement abilities, so you can catch him with mobile heroes. Just watch out for traps.\nGuided Owl grants permanent stacks so respect it during the Early Game. Stay healthy and don't be greedy by overstaying and it'll help keep Grey Talon 's scaling in check.\nUse items to keep Grey Talon out of the skies if your team lacks verticality.",
+    "display_name": "Grey Talon",
+    "hero_id": "hero:grey-talon",
+    "mobalytics_overall_win_rate_pct": 46.2,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 35,
+    "mobility_tier": "low",
+    "needs_manual_review": false,
+    "power_curve": "late_scaling",
+    "primary_damage_type": "hybrid",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "long",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/grey-talon-guide",
+      "tracklock": "https://tracklock.gg/heroes/grey-talon/overview"
+    },
+    "roles": [
+      "backline",
+      "area_denial"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Good snowball potential",
+      "Long range poke",
+      "Easy to layer CC"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 22.92,
+    "tracklock_tier_label": "D",
+    "tracklock_win_rate": 46.06,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Weak when behind",
+      "Lacks mobility",
+      "Relies on teammates"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 41.1
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 41.4
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 41.6
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 43.0
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 43.2
+      }
+    ]
+  },
+  "hero:haze": {
+    "archetype": "assassin",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 55.9
+      },
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 55.7
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 55.6
+      },
+      {
+        "opponent_hero_id": "hero:celeste",
+        "win_rate_pct": 55.6
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 55.2
+      }
+    ],
+    "cc_kinds": [
+      "sleep",
+      "slow"
+    ],
+    "counter_advice": "Haze has a weak laning phase, so look to bully her in the early game.\nBe careful pushing your lane hard if she hasn't shown on the map, have an exit plan or proceed with an ally nearby.\nKeep an eye on her itemization and change your gameplan accordingly.",
+    "display_name": "Haze",
+    "hero_id": "hero:haze",
+    "mobalytics_overall_win_rate_pct": 51.7,
+    "mobalytics_tier_label": "A",
+    "mobalytics_tier_rank": 8,
+    "mobility_tier": "low",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "bullet",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "medium",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/haze-guide",
+      "tracklock": "https://tracklock.gg/heroes/haze/overview"
+    },
+    "roles": [
+      "ganker",
+      "backline"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Strong when ahead",
+      "Invisibility",
+      "Easy to execute combos"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 43.5,
+    "tracklock_tier_label": "A",
+    "tracklock_win_rate": 50.28,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Bad when behind",
+      "Ultimate can easily be interrupted",
+      "Lacks mobility"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 46.0
+      },
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 46.3
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 48.0
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 48.4
+      },
+      {
+        "opponent_hero_id": "hero:vyper",
+        "win_rate_pct": 48.4
+      }
+    ]
+  },
+  "hero:holliday": {
+    "archetype": "marksman",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 51.2
+      },
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 50.9
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 50.5
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 50.4
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 49.9
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "stun",
+      "displacement"
+    ],
+    "counter_advice": "Knockdown is a fantastic item that will quickly stop Holliday from jumping around on her Bounce Pad . Silence Wave is also a great alternative to stop her from casting Powder Keg and Bounce Pad .\nCounterspell to stop her Spirit Lasso and to counter-engage on Holliday .\nOutside of items, maintaining a strong positional advantage such as being on High Ground like being on top of buildings or being near the jumppads around the map will help immensely.",
+    "display_name": "Holliday",
+    "hero_id": "hero:holliday",
+    "mobalytics_overall_win_rate_pct": 46.5,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 34,
+    "mobility_tier": "high",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "bullet",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "medium",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/holliday-guide",
+      "tracklock": "https://tracklock.gg/heroes/holliday/overview"
+    },
+    "roles": [
+      "ganker",
+      "initiator"
+    ],
+    "seed_quality": "medium",
+    "strengths": [],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 22.37,
+    "tracklock_tier_label": "D",
+    "tracklock_win_rate": 46.48,
+    "vitality_stats": null,
+    "weaknesses": [],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 41.4
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 41.9
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 42.4
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 42.7
+      },
+      {
+        "opponent_hero_id": "hero:vyper",
+        "win_rate_pct": 44.5
+      }
+    ]
+  },
+  "hero:infernus": {
+    "aliases": [
+      "fire man",
+      "fireman"
+    ],
+    "archetype": "mage",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 58.8
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 57.8
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 57.4
+      },
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 57.3
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 57.2
+      }
+    ],
+    "cc_kinds": [
+      "slow"
+    ],
+    "counter_advice": "Avoid extended trades during the laning phase as he'll win out with his DoT (damage over time).\nInfernus has a ton of horizontal mobility but lacks vertical options, try to keep the fight in your favor through positioning.\nWith one of the best neutral camp clears, you can sometimes set up an ambush with your teammates since he'll expend his Flame Dash to take camps.",
+    "display_name": "Infernus",
+    "hero_id": "hero:infernus",
+    "mobalytics_overall_win_rate_pct": 53.9,
+    "mobalytics_tier_label": "A",
+    "mobalytics_tier_rank": 3,
+    "mobility_tier": "high",
+    "needs_manual_review": false,
+    "power_curve": "early_strong",
+    "primary_damage_type": "hybrid",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "medium",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/infernus-guide",
+      "tracklock": "https://tracklock.gg/heroes/infernus/overview"
+    },
+    "roles": [
+      "initiator",
+      "ganker",
+      "area_denial"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Great AOE",
+      "Good chase potential",
+      "Wave clear"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 52.21,
+    "tracklock_tier_label": "S",
+    "tracklock_win_rate": 54.01,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Low-range",
+      "Squishy when behind",
+      "Lacks vertical mobility"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 48.3
+      },
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 49.0
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 50.8
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 51.4
+      },
+      {
+        "opponent_hero_id": "hero:vyper",
+        "win_rate_pct": 51.4
+      }
+    ]
+  },
+  "hero:ivy": {
+    "archetype": "support",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 57.0
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 56.9
+      },
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 56.6
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 56.1
+      },
+      {
+        "opponent_hero_id": "hero:celeste",
+        "win_rate_pct": 55.9
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "immobilize",
+      "stun"
+    ],
+    "counter_advice": "Ivy has a weak laning phase, so try to bully her in the early game.\nRemember that it's slower for her to ult herself than when she ults an ally, so you have a longer window to punish if she's alone.\nBe extra vigilant playing around Spirit Urn as Ivy can ult her ally who's carrying it.\nHer Watcher's Covenant grants healing to allies, so make sure your team has Healing Reduction.",
+    "display_name": "Ivy",
+    "hero_id": "hero:ivy",
+    "mobalytics_overall_win_rate_pct": 52.6,
+    "mobalytics_tier_label": "A",
+    "mobalytics_tier_rank": 5,
+    "mobility_tier": "high",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "hybrid",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "medium",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/ivy-guide",
+      "tracklock": "https://tracklock.gg/heroes/ivy/overview"
+    },
+    "roles": [
+      "splitpush",
+      "roamer",
+      "support",
+      "initiator"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Good mobility",
+      "Good solo and with allies",
+      "Hard to kill"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 34.4,
+    "tracklock_tier_label": "S",
+    "tracklock_win_rate": 52.78,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Anti-heal",
+      "Long cooldowns",
+      "Needs team coordination"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 46.8
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 48.1
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 48.7
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 48.7
+      },
+      {
+        "opponent_hero_id": "hero:vyper",
+        "win_rate_pct": 49.9
+      }
+    ]
+  },
+  "hero:kelvin": {
+    "archetype": "support",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 58.4
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 57.7
+      },
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 57.6
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 57.4
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 57.0
+      }
+    ],
+    "cc_kinds": [
+      "slow"
+    ],
+    "counter_advice": "If Kelvin is on top of you it's already too late. Try to keep your distance unless you have an advantage.\nHis Grenade has a 20s base CD and his Beam has a CD of 16s after rank 1. If these are down, you have a decent window to kill him, especially pre-ult.\nHealing Reduction helps keep his tankiness in check.",
+    "display_name": "Kelvin",
+    "hero_id": "hero:kelvin",
+    "mobalytics_overall_win_rate_pct": 53.7,
+    "mobalytics_tier_label": "A",
+    "mobalytics_tier_rank": 4,
+    "mobility_tier": "high",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "spirit",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "medium",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/kelvin-guide",
+      "tracklock": "https://tracklock.gg/heroes/kelvin/overview"
+    },
+    "roles": [
+      "frontline",
+      "splitpush",
+      "roamer",
+      "area_denial"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Hard to kill",
+      "Good mobility",
+      "AOE"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 27.94,
+    "tracklock_tier_label": "S",
+    "tracklock_win_rate": 53.3,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Vulnerable to poke",
+      "Slow rate of fire",
+      "Anti-heal"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 48.1
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 48.8
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 49.2
+      },
+      {
+        "opponent_hero_id": "hero:vyper",
+        "win_rate_pct": 51.4
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 51.4
+      }
+    ]
+  },
+  "hero:krill": {
+    "archetype": "tank",
+    "best_vs": [],
+    "cc_kinds": [
+      "slow",
+      "stun",
+      "displacement"
+    ],
+    "counter_advice": "",
+    "display_name": "Krill",
+    "hero_id": "hero:krill",
+    "mobalytics_overall_win_rate_pct": null,
+    "mobalytics_tier_label": null,
+    "mobalytics_tier_rank": null,
+    "mobility_tier": "high",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "hybrid",
+    "provenance_sources": [
+      "mobalytics"
+    ],
+    "range_band": "short",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/mo-and-krill-guide",
+      "tracklock": "https://tracklock.gg/heroes/mo-and-krill/overview"
+    },
+    "roles": [
+      "frontline",
+      "initiator",
+      "ganker"
+    ],
+    "seed_quality": "low_no_auto_signals",
+    "strengths": [],
+    "taxonomy_source": "manual_alias_of:hero:mo-and-krill",
+    "tracklock_pick_rate": null,
+    "tracklock_tier_label": null,
+    "tracklock_win_rate": null,
+    "vitality_stats": null,
+    "weaknesses": [],
+    "weapon_stats": null,
+    "worst_vs": []
+  },
+  "hero:lady-geist": {
+    "archetype": "mage",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 56.4
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 55.0
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 54.9
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 54.6
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 54.1
+      }
+    ],
+    "cc_kinds": [],
+    "counter_advice": "Lady Geist 's signature ultimate has short range, go into the Sandbox to get a feel for how close she needs to be to you.\nOnce she builds items that help her close a gap and ult more reliably, be careful engaging her 1v1.\nShe makes a good split pusher because of her dueling capability, but she's slower than other split pushers when it comes to actually killing objectives due to the nature of her left-click gun.",
+    "display_name": "Lady Geist",
+    "hero_id": "hero:lady-geist",
+    "mobalytics_overall_win_rate_pct": 50.7,
+    "mobalytics_tier_label": "A",
+    "mobalytics_tier_rank": 16,
+    "mobility_tier": "medium",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "spirit",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "medium",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/lady-geist-guide",
+      "tracklock": "https://tracklock.gg/heroes/lady-geist/overview"
+    },
+    "roles": [
+      "splitpush",
+      "duelist",
+      "backline"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Great duelist",
+      "Good turnaround potential",
+      "Low cooldowns"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 31.09,
+    "tracklock_tier_label": "B",
+    "tracklock_win_rate": 50.61,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Slow rate of fire",
+      "Ultimate issues in team fights",
+      "Struggles vs mobile matchups"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 45.1
+      },
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 45.2
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 46.8
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 47.2
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 48.1
+      }
+    ]
+  },
+  "hero:lash": {
+    "archetype": "assassin",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 54.1
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 53.9
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 53.8
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 53.8
+      },
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 53.7
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "stun",
+      "displacement"
+    ],
+    "counter_advice": "",
+    "display_name": "Lash",
+    "hero_id": "hero:lash",
+    "mobalytics_overall_win_rate_pct": 49.6,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 19,
+    "mobility_tier": "high",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "hybrid",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "short",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/lash-guide",
+      "tracklock": "https://tracklock.gg/heroes/lash/overview"
+    },
+    "roles": [
+      "initiator",
+      "ganker"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Great at closing the gap",
+      "Strong CC tools",
+      "Good burst"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 50.32,
+    "tracklock_tier_label": "A",
+    "tracklock_win_rate": 49.72,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Mechanically demanding",
+      "Vulnerable to CC",
+      "Easily poked and abused"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 44.3
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 44.7
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 46.0
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 46.4
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 46.9
+      }
+    ]
+  },
+  "hero:mcginnis": {
+    "archetype": "support",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 56.7
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 56.1
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 56.1
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 55.8
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 55.6
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "stun"
+    ],
+    "counter_advice": "McGinnis has a strong laning phase and will look to shove her waves to pressure your tower. Try to push back or coordinate with allies to gank when she overextends.\nBuy items to help destroy and clear her turrets.\nHer AoE healing can really add up, so be ready to grab anti-healing if it becomes problematic.",
+    "display_name": "Mcginnis",
+    "hero_id": "hero:mcginnis",
+    "mobalytics_overall_win_rate_pct": 51.9,
+    "mobalytics_tier_label": "A",
+    "mobalytics_tier_rank": 7,
+    "mobility_tier": "low",
+    "needs_manual_review": false,
+    "power_curve": "mid_peak",
+    "primary_damage_type": "hybrid",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "medium",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/mcginnis-guide",
+      "tracklock": "https://tracklock.gg/heroes/mcginnis/overview"
+    },
+    "roles": [
+      "area_denial",
+      "support",
+      "frontline"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Turrets",
+      "Sustain in team fights",
+      "Strong early and mid"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 16.98,
+    "tracklock_tier_label": "A",
+    "tracklock_win_rate": 52.23,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Lacks mobility",
+      "Falls of in the late game"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 45.0
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 46.9
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 47.4
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 47.9
+      },
+      {
+        "opponent_hero_id": "hero:vyper",
+        "win_rate_pct": 49.4
+      }
+    ]
+  },
+  "hero:mina": {
+    "archetype": "mage",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 54.0
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 53.7
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 53.1
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 52.8
+      },
+      {
+        "opponent_hero_id": "hero:shiv",
+        "win_rate_pct": 52.7
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "silence"
+    ],
+    "counter_advice": "As mentioned before, buying items such as Slowing Hex will shut off Sanguine Retreat and will make Mina easily susceptible to damage.\nMina has very low base health, meaning that large amounts of burst damage like Pocket 's Briefcase or Sinclair 's Vexing Bolt will easily kill her.\nMina 's low health also means that she also gets chipped out fairly quickly to fast attacking weapons like Infernus or Wraith .",
+    "display_name": "Mina",
+    "hero_id": "hero:mina",
+    "mobalytics_overall_win_rate_pct": 49.3,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 23,
+    "mobility_tier": "high",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "spirit",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "short",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/mina-guide",
+      "tracklock": "https://tracklock.gg/heroes/mina/overview"
+    },
+    "roles": [
+      "ganker",
+      "duelist"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "High mobility",
+      "Lots of burst damage",
+      "Strong sustain"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 40.56,
+    "tracklock_tier_label": "B",
+    "tracklock_win_rate": 49.85,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Glass cannon",
+      "Bad weapon scaling",
+      "Items hard counter her"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 44.0
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 44.3
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 44.8
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 45.8
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 47.0
+      }
+    ]
+  },
+  "hero:mirage": {
+    "archetype": "marksman",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 54.2
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 53.8
+      },
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 53.6
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 53.5
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 53.5
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "displacement"
+    ],
+    "counter_advice": "Mirage typically greatly benefits from Mystic Regeneration in lane, so buying items with strong sources of static damage such as Headshot Booster or Mystic Shot can help mitigate the healing.\nSince the majority of Mirage 's damage comes from Djinn's Mark , look for all-ins with items like Majestic Leap or look for large flanks from the side or from behind!\nAs always, Silence Wave is a great way to initiate and disallows Mirage to use Tornado .",
+    "display_name": "Mirage",
+    "hero_id": "hero:mirage",
+    "mobalytics_overall_win_rate_pct": 49.5,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 21,
+    "mobility_tier": "medium",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "hybrid",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "medium",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/mirage-guide",
+      "tracklock": "https://tracklock.gg/heroes/mirage/overview"
+    },
+    "roles": [
+      "roamer",
+      "anti-tank",
+      "ganker"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Great kit",
+      "Good in tanky team comps",
+      "Strong map presence"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 24.48,
+    "tracklock_tier_label": "C",
+    "tracklock_win_rate": 48.81,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Weak when behind",
+      "Need to land those skill shots",
+      "Map awareness"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 43.6
+      },
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 44.6
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 45.5
+      },
+      {
+        "opponent_hero_id": "hero:mcginnis",
+        "win_rate_pct": 46.5
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 46.7
+      }
+    ]
+  },
+  "hero:mo-and-krill": {
+    "archetype": "tank",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 54.4
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 53.6
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 53.4
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 53.3
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 53.2
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "stun",
+      "displacement"
+    ],
+    "counter_advice": "This hero has two heads, giving you two opportunities for headshots. You'll want to aim for the pig's head in most cases but the rider's head will sometimes poke out.\nA lot of new players think Mo And Krill are invincible when burrowed, you can still damage them (although they do have improved defenses).\nCombo has short range early on before they get items that help them close the gaps. Track their itemization and keep them behind.",
+    "display_name": "Mo And Krill",
+    "hero_id": "hero:mo-and-krill",
+    "mobalytics_overall_win_rate_pct": 49.5,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 20,
+    "mobility_tier": "high",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "hybrid",
+    "provenance_sources": [
+      "mobalytics",
+      "tracklock"
+    ],
+    "range_band": "short",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/mo-and-krill-guide",
+      "tracklock": "https://tracklock.gg/heroes/mo-and-krill/overview"
+    },
+    "roles": [
+      "frontline",
+      "initiator",
+      "ganker"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Good mobility",
+      "Strong heals",
+      "Good CC"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 27.57,
+    "tracklock_tier_label": "B",
+    "tracklock_win_rate": 49.32,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Needs to be close to the enemies",
+      "Anti-healing",
+      "Struggles vs CC"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 43.4
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 44.8
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 45.4
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 45.9
+      },
+      {
+        "opponent_hero_id": "hero:vyper",
+        "win_rate_pct": 46.3
+      }
+    ]
+  },
+  "hero:mo-krill": {
+    "archetype": "tank",
+    "best_vs": [],
+    "cc_kinds": [
+      "slow",
+      "stun",
+      "displacement"
+    ],
+    "counter_advice": "",
+    "display_name": "Mo & Krill",
+    "hero_id": "hero:mo-krill",
+    "mobalytics_overall_win_rate_pct": null,
+    "mobalytics_tier_label": null,
+    "mobalytics_tier_rank": null,
+    "mobility_tier": "high",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "hybrid",
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "range_band": "short",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/mo-and-krill-guide",
+      "tracklock": "https://tracklock.gg/heroes/mo-and-krill/overview"
+    },
+    "roles": [
+      "frontline",
+      "initiator",
+      "ganker"
+    ],
+    "seed_quality": "low_no_auto_signals",
+    "strengths": [],
+    "taxonomy_source": "manual_alias_of:hero:mo-and-krill",
+    "tracklock_pick_rate": null,
+    "tracklock_tier_label": null,
+    "tracklock_win_rate": null,
+    "vitality_stats": null,
+    "weaknesses": [],
+    "weapon_stats": null,
+    "worst_vs": []
+  },
+  "hero:paige": {
+    "archetype": "support",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:celeste",
+        "win_rate_pct": 54.0
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 54.0
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 53.9
+      },
+      {
+        "opponent_hero_id": "hero:shiv",
+        "win_rate_pct": 53.7
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 53.6
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "immobilize",
+      "stun"
+    ],
+    "counter_advice": "Paige is very vulnerable in a myriad of ways. Take advantage of her long cooldowns by engaging after she uses Captivating Read or Rallying Charge . Alternatively, assassinate her as she has very low HP and a low movespeed as well.\nPaige also has a very awkward laning due to her slow projectile weapon, so make sure to focus on denying souls during the laning phase.",
+    "display_name": "Paige",
+    "hero_id": "hero:paige",
+    "mobalytics_overall_win_rate_pct": 50.1,
+    "mobalytics_tier_label": "A",
+    "mobalytics_tier_rank": 17,
+    "mobility_tier": "low",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "spirit",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "long",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/paige-guide",
+      "tracklock": "https://tracklock.gg/heroes/paige/overview"
+    },
+    "roles": [
+      "backline",
+      "peeler",
+      "support"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Great backliner with peel",
+      "Good Support",
+      "Strong laning weapon"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 33.12,
+    "tracklock_tier_label": "B",
+    "tracklock_win_rate": 49.7,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Immobile",
+      "Long cooldowns",
+      "Awkward weaponry"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 45.3
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 45.7
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 46.4
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 46.9
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 47.3
+      }
+    ]
+  },
+  "hero:paradox": {
+    "archetype": "specialist",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 52.5
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 51.6
+      },
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 51.4
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 51.2
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 51.2
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "silence"
+    ],
+    "counter_advice": "Paradox has long cooldowns, especially in the early game. If she whiffs any of them, you'll likely have the advantage.\nIf you're a tank, try to block line of sights to your backline to deter or block the ult swap Paradoxical Swap . This might even help you set up a favorable counter engage.\nIf fighting in an area like a long hallway, it's okay to shoot at Paradox's Time Wall as it will eventually fly through. Some new players think they shouldn't shoot at the wall at all.",
+    "display_name": "Paradox",
+    "hero_id": "hero:paradox",
+    "mobalytics_overall_win_rate_pct": 47.5,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 29,
+    "mobility_tier": "low",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "hybrid",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "medium",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/paradox-guide",
+      "tracklock": "https://tracklock.gg/heroes/paradox/overview"
+    },
+    "roles": [
+      "initiator",
+      "counter-initiator",
+      "backline"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Versatile",
+      "Good at making plays",
+      "High skill"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 28.3,
+    "tracklock_tier_label": "C",
+    "tracklock_win_rate": 47.74,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Difficult to play",
+      "Lacks mobility",
+      "Needs team co-ordination"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 42.1
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 42.7
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 43.3
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 44.7
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 45.2
+      }
+    ]
+  },
+  "hero:pocket": {
+    "archetype": "assassin",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 53.3
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 53.3
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 53.1
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 52.7
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 52.5
+      }
+    ],
+    "cc_kinds": [
+      "slow"
+    ],
+    "counter_advice": "Pocket is one of the slipperiest heroes in the game, don't fall into a wild goose chase if you don't have the tools to lock them down.\nIf they use Flying Cloak to engage, you may have a window to punish them while its on cooldown.\nThe best way to deal with Pocket is through itemization, especially their ult Affliction . Make sure to budget around some of the options below.",
+    "display_name": "Pocket",
+    "hero_id": "hero:pocket",
+    "mobalytics_overall_win_rate_pct": 48.7,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 27,
+    "mobility_tier": "high",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "hybrid",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "short",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/pocket-guide",
+      "tracklock": "https://tracklock.gg/heroes/pocket/overview"
+    },
+    "roles": [
+      "splitpush",
+      "ganker"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Slippery character",
+      "High mobility",
+      "AOE"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 24.16,
+    "tracklock_tier_label": "B",
+    "tracklock_win_rate": 48.88,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Vulnerable to poke",
+      "Learning curve",
+      "Need to be in close-range"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 42.9
+      },
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 43.1
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 44.5
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 45.2
+      },
+      {
+        "opponent_hero_id": "hero:mcginnis",
+        "win_rate_pct": 45.4
+      }
+    ]
+  },
+  "hero:raven": {
+    "archetype": null,
+    "best_vs": [],
+    "cc_kinds": [],
+    "counter_advice": "",
+    "display_name": "Raven",
+    "hero_id": "hero:raven",
+    "mobalytics_overall_win_rate_pct": null,
+    "mobalytics_tier_label": null,
+    "mobalytics_tier_rank": null,
+    "mobility_tier": null,
+    "needs_manual_review": true,
+    "power_curve": null,
+    "primary_damage_type": null,
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "range_band": null,
+    "roles": [],
+    "seed_quality": "low_no_auto_signals",
+    "strengths": [],
+    "tracklock_pick_rate": null,
+    "tracklock_tier_label": null,
+    "tracklock_win_rate": null,
+    "vitality_stats": null,
+    "weaknesses": [],
+    "weapon_stats": null,
+    "worst_vs": []
+  },
+  "hero:rem": {
+    "archetype": "specialist",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 51.1
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 50.8
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 50.5
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 49.6
+      },
+      {
+        "opponent_hero_id": "hero:shiv",
+        "win_rate_pct": 49.3
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "sleep",
+      "displacement"
+    ],
+    "counter_advice": "Rem suffers 5% bonus Melee Damage, so punch items are more effective.\nUltimate Abilities that Stun can knock Rem off from Tag Along. Spells such as Dynamo's Singularity or Holliday's Lasso.\nPillow Toss is a long cooldown spell, so it is easy to engage Rem if they miss it.\nMake sure to be on time for the Buff spawns (5m) and the Sinner's spawns (8m), so that Rem can't steal them against you!",
+    "display_name": "Rem",
+    "hero_id": "hero:rem",
+    "mobalytics_overall_win_rate_pct": 45.8,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 37,
+    "mobility_tier": "medium",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "unspecified",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "short",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/rem-guide",
+      "tracklock": "https://tracklock.gg/heroes/rem/overview"
+    },
+    "roles": [
+      "support",
+      "splitpush",
+      "ganker"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Strong saboteur",
+      "Map presence from tunnels and Lil Helpers",
+      "High skill floor, easy to survive"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 40.21,
+    "tracklock_tier_label": "C",
+    "tracklock_win_rate": 45.59,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Low character agency, dependent on draft",
+      "Weak in direct combat",
+      "Lacks mobility outside of Tag Along"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 40.5
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 41.3
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 41.3
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 43.1
+      },
+      {
+        "opponent_hero_id": "hero:warden",
+        "win_rate_pct": 43.2
+      }
+    ]
+  },
+  "hero:seven": {
+    "archetype": "mage",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 60.6
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 59.6
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 59.5
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 59.0
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 58.6
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "stun"
+    ],
+    "counter_advice": "Seven has a wide range of builds, so try to track his itemization and adjust accordingly.\nRemember that line of sight blocks his ult, so stay calm and reposition when he's ulting. If you're having problems doing so, get an item like to interrupt it.\nKnockdown is a fantastic item against Seven . Knockdown Seven while they cast Storm Cloud to cancel it and be able to fight in the open!",
+    "display_name": "Seven",
+    "hero_id": "hero:seven",
+    "mobalytics_overall_win_rate_pct": 55.6,
+    "mobalytics_tier_label": "S",
+    "mobalytics_tier_rank": 1,
+    "mobility_tier": "low",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "spirit",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "long",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/seven-guide",
+      "tracklock": "https://tracklock.gg/heroes/seven/overview"
+    },
+    "roles": [
+      "backline",
+      "area_denial"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "AOE damage",
+      "Good wave clear",
+      "CC"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 42.0,
+    "tracklock_tier_label": "S+",
+    "tracklock_win_rate": 55.67,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Low mobility",
+      "Weak vs many characters",
+      "Vulnerable to CC"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 50.3
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 51.0
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 52.0
+      },
+      {
+        "opponent_hero_id": "hero:vyper",
+        "win_rate_pct": 52.9
+      },
+      {
+        "opponent_hero_id": "hero:wraith",
+        "win_rate_pct": 53.2
+      }
+    ]
+  },
+  "hero:shiv": {
+    "archetype": "assassin",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 51.1
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 50.9
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 50.8
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 50.7
+      },
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 50.7
+      }
+    ],
+    "cc_kinds": [
+      "slow"
+    ],
+    "counter_advice": "Shiv is deceptively tanky since he can defer some of his damage taken. Don't get baited and overextend.\nAlthough his ultimate Killing Blow is an execute, he will often use it as a gap closer, especially since he lacks vertical movement otherwise.\nHe glows red when he has max Rage - it's obvious in a vacuum but can be hard to track during hectic fights. Keep an eye out and adjust accordingly.",
+    "display_name": "Shiv",
+    "hero_id": "hero:shiv",
+    "mobalytics_overall_win_rate_pct": 46.9,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 31,
+    "mobility_tier": "high",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "hybrid",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "short",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/shiv-guide",
+      "tracklock": "https://tracklock.gg/heroes/shiv/overview"
+    },
+    "roles": [
+      "ganker",
+      "duelist"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Great poke",
+      "Mobile character",
+      "Wave clear"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 39.8,
+    "tracklock_tier_label": "C",
+    "tracklock_win_rate": 46.93,
+    "vitality_stats": null,
+    "weaknesses": [
+      "No hard CC",
+      "Squishy",
+      "Needs to be in range"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 42.0
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 42.2
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 43.5
+      },
+      {
+        "opponent_hero_id": "hero:vyper",
+        "win_rate_pct": 44.1
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 44.1
+      }
+    ]
+  },
+  "hero:silver": {
+    "archetype": "marksman",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 53.9
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 53.5
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 53.3
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 53.3
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 53.0
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "displacement"
+    ],
+    "counter_advice": "Silver has a very weak laning phase, so make sure to deny orbs and harass her out of lane.\nShe also has a very low range and can be kited relatively easily.\nSliver is also very dependent on her execution, so buying things such as Warp Stone can easily dodge Boot Kick or Bola.\nMake sure to Curse her while in human form as that is when Sliver is the most vulnerable.",
+    "display_name": "Silver",
+    "hero_id": "hero:silver",
+    "mobalytics_overall_win_rate_pct": 49.3,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 24,
+    "mobility_tier": "medium",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "bullet",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "medium",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/silver-guide",
+      "tracklock": "https://tracklock.gg/heroes/silver/overview"
+    },
+    "roles": [
+      "duelist",
+      "ganker"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Super skill expressive and very combo-heaby. Can do many unique things with both her human and werewolf forms.",
+      "Very high burst damage as well as extremely high recovery.",
+      "One of the best applicators of on-hit items such as Toxic Bullets and Inhibitor ."
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 29.28,
+    "tracklock_tier_label": "B",
+    "tracklock_win_rate": 49.47,
+    "vitality_stats": null,
+    "weaknesses": [
+      "High execution skill required, both in managing forms, as well as landing combos.",
+      "Low jungling speed.",
+      "Awkward and weak laning stage ."
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 43.7
+      },
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 43.7
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 45.8
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 45.9
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 46.6
+      }
+    ]
+  },
+  "hero:sinclair": {
+    "archetype": "mage",
+    "best_vs": [],
+    "cc_kinds": [
+      "silence"
+    ],
+    "counter_advice": "When Rabbit Hex 'd, make sure to jump and wall bounce to dodge spells and punches alike\nSinclair is very slow and can be easily targeted with items like Slowing Hex and Silence Wave .\nSince Vexing Bolt has a slow travel time, make sure to jump and dash when you see the bolts in the air.",
+    "display_name": "Sinclair",
+    "hero_id": "hero:sinclair",
+    "mobalytics_overall_win_rate_pct": null,
+    "mobalytics_tier_label": null,
+    "mobalytics_tier_rank": null,
+    "mobility_tier": "medium",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "spirit",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "long",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/sinclair-guide",
+      "tracklock": "https://tracklock.gg/heroes/sinclair/overview"
+    },
+    "roles": [
+      "backline",
+      "counter-initiator"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "High-damage",
+      "Great disengage",
+      "Strong poke"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 15.59,
+    "tracklock_tier_label": "D",
+    "tracklock_win_rate": 46.71,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Low health",
+      "High skill-ceiling",
+      "Awkward Gameplay"
+    ],
+    "weapon_stats": null,
+    "worst_vs": []
+  },
+  "hero:the-doorman": {
+    "archetype": "specialist",
+    "best_vs": [],
+    "cc_kinds": [
+      "slow",
+      "stun",
+      "displacement"
+    ],
+    "counter_advice": "",
+    "display_name": "The Doorman",
+    "hero_id": "hero:the-doorman",
+    "mobalytics_overall_win_rate_pct": null,
+    "mobalytics_tier_label": null,
+    "mobalytics_tier_rank": null,
+    "mobility_tier": "low",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "spirit",
+    "provenance_sources": [
+      "tracklock"
+    ],
+    "range_band": "medium",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/doorman-guide",
+      "tracklock": "https://tracklock.gg/heroes/the-doorman/overview"
+    },
+    "roles": [
+      "backline",
+      "counter-initiator",
+      "peeler"
+    ],
+    "seed_quality": "medium",
+    "strengths": [],
+    "taxonomy_source": "manual_alias_of:hero:doorman",
+    "tracklock_pick_rate": 30.89,
+    "tracklock_tier_label": "A",
+    "tracklock_win_rate": 50.8,
+    "vitality_stats": null,
+    "weaknesses": [],
+    "weapon_stats": null,
+    "worst_vs": []
+  },
+  "hero:the-magnificent-sinclair": {
+    "archetype": "mage",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 50.8
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 50.6
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 50.2
+      },
+      {
+        "opponent_hero_id": "hero:celeste",
+        "win_rate_pct": 50.0
+      },
+      {
+        "opponent_hero_id": "hero:shiv",
+        "win_rate_pct": 49.4
+      }
+    ],
+    "cc_kinds": [
+      "silence"
+    ],
+    "counter_advice": "",
+    "display_name": "Sinclair",
+    "hero_id": "hero:the-magnificent-sinclair",
+    "mobalytics_overall_win_rate_pct": 46.5,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 33,
+    "mobility_tier": "medium",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "spirit",
+    "provenance_sources": [
+      "mobalytics"
+    ],
+    "range_band": "long",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/sinclair-guide",
+      "tracklock": "https://tracklock.gg/heroes/sinclair/overview"
+    },
+    "roles": [
+      "backline",
+      "counter-initiator"
+    ],
+    "seed_quality": "medium",
+    "strengths": [],
+    "taxonomy_source": "manual_alias_of:hero:sinclair",
+    "tracklock_pick_rate": null,
+    "tracklock_tier_label": null,
+    "tracklock_win_rate": null,
+    "vitality_stats": null,
+    "weaknesses": [],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 42.5
+      },
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 42.6
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 42.6
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 42.8
+      },
+      {
+        "opponent_hero_id": "hero:vyper",
+        "win_rate_pct": 43.2
+      }
+    ]
+  },
+  "hero:trapper": {
+    "archetype": null,
+    "best_vs": [],
+    "cc_kinds": [],
+    "counter_advice": "",
+    "display_name": "Trapper",
+    "hero_id": "hero:trapper",
+    "mobalytics_overall_win_rate_pct": null,
+    "mobalytics_tier_label": null,
+    "mobalytics_tier_rank": null,
+    "mobility_tier": null,
+    "needs_manual_review": true,
+    "power_curve": null,
+    "primary_damage_type": null,
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "range_band": null,
+    "roles": [],
+    "seed_quality": "low_no_auto_signals",
+    "strengths": [],
+    "tracklock_pick_rate": null,
+    "tracklock_tier_label": null,
+    "tracklock_win_rate": null,
+    "vitality_stats": null,
+    "weaknesses": [],
+    "weapon_stats": null,
+    "worst_vs": []
+  },
+  "hero:venator": {
+    "archetype": "marksman",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 51.9
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 51.8
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 51.4
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 51.3
+      },
+      {
+        "opponent_hero_id": "hero:celeste",
+        "win_rate_pct": 51.2
+      }
+    ],
+    "cc_kinds": [
+      "stun",
+      "immobilize",
+      "displacement"
+    ],
+    "counter_advice": "Venator requires a lot of souls and time in order to truly become the damage powerhouse, and as such has a very modest laning phase. Poking out the Venator with short and quick trades is ideal as he cannot retaliate very well outside of Gutshot.\nCannot deal with getting engaged upon, Venator is also both slow and lacks mobility so he suffers immensely when getting engaged upon with items such as Majestic Leap or Warp Stone.\nDeals almost zero Spirit damage, which leads to him being very easy to mitigate with items with Bullet Resistance or Disarming Hex. Metal Skin also mitigates all of his weapon damage and his ability damage as well. (Outside of Blessed attacks)\nDisarming Hex also makes Venator unable to shoot Ira Domini as well.\nCharacters with great zoning tools such as Graves Tombstone or Wall as well as strong displacement tools like Bebop’s Hook or Lash’s Death Slam work exceedingly well against Venator.\nHex-Lined Snap Trap can be shot and destroyed.",
+    "display_name": "Venator",
+    "hero_id": "hero:venator",
+    "mobalytics_overall_win_rate_pct": 47.4,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 30,
+    "mobility_tier": "low",
+    "needs_manual_review": false,
+    "power_curve": "late_scaling",
+    "primary_damage_type": "bullet",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "medium",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/venator-guide",
+      "tracklock": "https://tracklock.gg/heroes/venator/overview"
+    },
+    "roles": [
+      "anti-tank",
+      "backline"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Unique scaling potential, Venator is the first hero to have skills to scale with Weapon Damage exclusively and therefore has unique ways to scale his damage.",
+      "Tools for every situation in the game, Ira Domini for long ranges, Gutshot for close ranges and Consecrating Grenade for heal-cut as well.",
+      "The Blessed modifier also allows Venator to deal the very rare form of “Pure” Damage, which also executes as well.(Pure Damage meaning it cannot be modified by any means, so no armor or amps)"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 44.73,
+    "tracklock_tier_label": "C",
+    "tracklock_win_rate": 47.36,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Very slow and lacks mobility tools, Venator players need to space and position correctly in order to survive in fights.",
+      "Super item dependent, his unique form of spell scaling is dependent on Weapon Damage and not Spirit, compared to most characters. This means Venator takes much longer to scale throughout the game as Weapon Damage is much more costly.",
+      "Since most of Venator’s damage is gun damage, items such as Bullet Resilience and Metal Skin mitigate Venator’s damage incredibly well.  This affects the impact damage of Consecrating Grenade , Gutshot and Ira Domini as well!"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 41.6
+      },
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 42.0
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 43.3
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 44.0
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 44.7
+      }
+    ]
+  },
+  "hero:victor": {
+    "archetype": "tank",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 55.6
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 55.1
+      },
+      {
+        "opponent_hero_id": "hero:celeste",
+        "win_rate_pct": 54.9
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 54.8
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 54.6
+      }
+    ],
+    "cc_kinds": [
+      "slow"
+    ],
+    "counter_advice": "Victor has a very short range, so kiting him will easily limit his threat and his options against you.\nShocking Reanimation is a very long cooldown so look to fight Victor while his ult is down for an easy kill.\nShiv and Grey Talon are natural killers of Victor as they have %HP executes to kill through Victor 's high HP twice.",
+    "display_name": "Victor",
+    "hero_id": "hero:victor",
+    "mobalytics_overall_win_rate_pct": 51.1,
+    "mobalytics_tier_label": "A",
+    "mobalytics_tier_rank": 11,
+    "mobility_tier": "high",
+    "needs_manual_review": false,
+    "power_curve": "late_scaling",
+    "primary_damage_type": "spirit",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "short",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/victor-guide",
+      "tracklock": "https://tracklock.gg/heroes/victor/overview"
+    },
+    "roles": [
+      "frontline"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Durable",
+      "Fast",
+      "Easy to play"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 20.4,
+    "tracklock_tier_label": "B",
+    "tracklock_win_rate": 50.88,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Takes a while to scale",
+      "Limited Range",
+      "Victor has a very weak early game"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 44.6
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 46.9
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 47.1
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 47.1
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 48.3
+      }
+    ]
+  },
+  "hero:vindicta": {
+    "archetype": "marksman",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 53.6
+      },
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 53.4
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 52.9
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 52.7
+      },
+      {
+        "opponent_hero_id": "hero:celeste",
+        "win_rate_pct": 52.3
+      }
+    ],
+    "cc_kinds": [
+      "slow"
+    ],
+    "counter_advice": "Vindicta is one of the two heroes that starts with only 2 Stamina (the other is McGinnis ). Look for opportunities to kill her in the early game so she can't snowball as easily.\nRespect her Assassinate and don't get greedy by sticking around with low life. If she falls behind, she doesn't offer much utility.\nIf you can keep her grounded she's loses a ton of her effectiveness, make sure someone on your team has something that can keep her out of the skies.",
+    "display_name": "Vindicta",
+    "hero_id": "hero:vindicta",
+    "mobalytics_overall_win_rate_pct": 49.0,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 25,
+    "mobility_tier": "medium",
+    "needs_manual_review": false,
+    "power_curve": "early_strong",
+    "primary_damage_type": "bullet",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "long",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/vindicta-guide",
+      "tracklock": "https://tracklock.gg/heroes/vindicta/overview"
+    },
+    "roles": [
+      "backline",
+      "ganker"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Strong laner",
+      "Snowball potential",
+      "Good roaming"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 27.2,
+    "tracklock_tier_label": "B",
+    "tracklock_win_rate": 48.76,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Mobility issues",
+      "Weak when behind",
+      "Limited CC"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 44.8
+      },
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 45.0
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 45.3
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 45.4
+      },
+      {
+        "opponent_hero_id": "hero:vyper",
+        "win_rate_pct": 46.5
+      }
+    ]
+  },
+  "hero:viscous": {
+    "archetype": "specialist",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 50.1
+      },
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 49.9
+      },
+      {
+        "opponent_hero_id": "hero:celeste",
+        "win_rate_pct": 49.8
+      },
+      {
+        "opponent_hero_id": "hero:shiv",
+        "win_rate_pct": 49.2
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 49.1
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "displacement"
+    ],
+    "counter_advice": "During laning phase, avoid standing by walls where you can be knocked toward the enemy with Puddle Punch . Try to stand where you'll be knocked sideways at worst.\nDon't be baited by Viscous ball form Goo Ball their goal is to wreak havoc and keep your attention. Keep your eyes on the priority targets before targeting the ball.\nWhen The Cube is used in a team fight, try to use it as a window where you might have favorable numbers. Just remember that the cubed enemy will be healing and will get back into the fray.",
+    "display_name": "Viscous",
+    "hero_id": "hero:viscous",
+    "mobalytics_overall_win_rate_pct": 45.8,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 38,
+    "mobility_tier": "high",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "spirit",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "medium",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/viscous-guide",
+      "tracklock": "https://tracklock.gg/heroes/viscous/overview"
+    },
+    "roles": [
+      "initiator",
+      "peeler",
+      "frontline"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Tanky",
+      "Can save allies",
+      "High skill-cap"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 17.23,
+    "tracklock_tier_label": "D",
+    "tracklock_win_rate": 45.58,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Difficult to learn",
+      "Need good map knowledge",
+      "Can accidently save enemies"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 39.4
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 41.4
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 42.6
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 42.8
+      },
+      {
+        "opponent_hero_id": "hero:vyper",
+        "win_rate_pct": 43.0
+      }
+    ]
+  },
+  "hero:vyper": {
+    "archetype": "marksman",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 57.0
+      },
+      {
+        "opponent_hero_id": "hero:the-magnificent-sinclair",
+        "win_rate_pct": 56.8
+      },
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 56.7
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 56.3
+      },
+      {
+        "opponent_hero_id": "hero:shiv",
+        "win_rate_pct": 56.0
+      }
+    ],
+    "cc_kinds": [
+      "slow"
+    ],
+    "counter_advice": "Vyper requires a lot of time and souls in order to scale her gun and her mobility, so kill and focus her during the early and mid game.\nVyper is super susceptible to Knock-ups or anything that slows her. If Vyper can't move, she cannot benefit from  and the infinite ammo that comes with it.\nVery low teamfight potential, so forcing large teamfights will really make it hard for Vyper to engage.",
+    "display_name": "Vyper",
+    "hero_id": "hero:vyper",
+    "mobalytics_overall_win_rate_pct": 52.4,
+    "mobalytics_tier_label": "A",
+    "mobalytics_tier_rank": 6,
+    "mobility_tier": "high",
+    "needs_manual_review": false,
+    "power_curve": "late_scaling",
+    "primary_damage_type": "bullet",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "short",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/vyper-guide",
+      "tracklock": "https://tracklock.gg/heroes/vyper/overview"
+    },
+    "roles": [
+      "ganker",
+      "duelist"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "High gun damage",
+      "Great Engage",
+      "High-stamina count"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 23.99,
+    "tracklock_tier_label": "S",
+    "tracklock_win_rate": 53.18,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Prone to CC and lockdown",
+      "Low range",
+      "Forced to take Slither at level 1"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 46.6
+      },
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 47.1
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 48.7
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 48.7
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 50.2
+      }
+    ]
+  },
+  "hero:warden": {
+    "archetype": "bruiser",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 56.9
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 56.1
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 55.3
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 55.3
+      },
+      {
+        "opponent_hero_id": "hero:celeste",
+        "win_rate_pct": 55.0
+      }
+    ],
+    "cc_kinds": [
+      "slow",
+      "immobilize"
+    ],
+    "counter_advice": "Keep calm against Warden because he excels against opponents that squander their Stamina. Try to always save some to escape his snare's range Binding Word .\nIf he misses his Alchemical Flask during laning phase, you should almost always look to fight while it's down.\nDuring team fights, Wardens will often duck out of battle to find time to ult Last Stand . If you're healthy and strong enough, stay on top of him to interrupt or kill him before he gets it off.",
+    "display_name": "Warden",
+    "hero_id": "hero:warden",
+    "mobalytics_overall_win_rate_pct": 51.6,
+    "mobalytics_tier_label": "A",
+    "mobalytics_tier_rank": 9,
+    "mobility_tier": "medium",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "hybrid",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "short",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/warden-guide",
+      "tracklock": "https://tracklock.gg/heroes/warden/overview"
+    },
+    "roles": [
+      "frontline",
+      "initiator",
+      "ganker"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Tanky",
+      "Good at chasing enemies",
+      "Wave clear"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 26.95,
+    "tracklock_tier_label": "B",
+    "tracklock_win_rate": 50.86,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Vulnerable against long ranged poke",
+      "Windup on Ultimate",
+      "Snare is situational"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 45.7
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 46.6
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 47.0
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 47.5
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 48.9
+      }
+    ]
+  },
+  "hero:wraith": {
+    "archetype": "marksman",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 55.7
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 55.6
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 55.3
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 55.2
+      },
+      {
+        "opponent_hero_id": "hero:shiv",
+        "win_rate_pct": 54.8
+      }
+    ],
+    "cc_kinds": [
+      "stun",
+      "silence",
+      "displacement"
+    ],
+    "counter_advice": "Wraith players will often save up their Card Trick for a big combo. If they have recently used their cards, it might be a good opportunity to fight them so be sure to track them floating above her head.\nNever underestimate Wraith's pushing power. If you see her split pushing, your team should likely send someone to slow her wave before she's in your base.\nIf Wraith casts her ult Telekinesis on you from a distance, you might have some time to create more distance between you before it lands. If you react quickly enough, you may be able to find cover or get to nearby allies.",
+    "display_name": "Wraith",
+    "hero_id": "hero:wraith",
+    "mobalytics_overall_win_rate_pct": 51.6,
+    "mobalytics_tier_label": "A",
+    "mobalytics_tier_rank": 10,
+    "mobility_tier": "medium",
+    "needs_manual_review": false,
+    "power_curve": "unspecified",
+    "primary_damage_type": "hybrid",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "long",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/wraith-guide",
+      "tracklock": "https://tracklock.gg/heroes/wraith/overview"
+    },
+    "roles": [
+      "splitpush",
+      "duelist",
+      "initiator"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "Point and click CC",
+      "Great at escaping",
+      "Strong pushing power"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 36.53,
+    "tracklock_tier_label": "A",
+    "tracklock_win_rate": 51.83,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Ult is easily countered",
+      "Weak when behind",
+      "Vulnerable to ganks"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 46.6
+      },
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 46.8
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 47.8
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 48.0
+      },
+      {
+        "opponent_hero_id": "hero:vyper",
+        "win_rate_pct": 48.8
+      }
+    ]
+  },
+  "hero:yamato": {
+    "archetype": "bruiser",
+    "best_vs": [
+      {
+        "opponent_hero_id": "hero:rem",
+        "win_rate_pct": 53.1
+      },
+      {
+        "opponent_hero_id": "hero:grey-talon",
+        "win_rate_pct": 53.0
+      },
+      {
+        "opponent_hero_id": "hero:holliday",
+        "win_rate_pct": 52.8
+      },
+      {
+        "opponent_hero_id": "hero:viscous",
+        "win_rate_pct": 52.8
+      },
+      {
+        "opponent_hero_id": "hero:bebop",
+        "win_rate_pct": 52.8
+      }
+    ],
+    "cc_kinds": [
+      "slow"
+    ],
+    "counter_advice": "During the early game, Power Slash does a ton of burst damage. Save Stamina for dodging it and then look to trade since that's where most of her laning power comes from.\nYamato is one of the best duelists in the game, think twice about engaging her if she's ahead and you don't have help nearby.\nUse her Shadow Transformation (ult) wind up time to give you space. Try to lose line of sight from her so she can't use Flying Strike to close distance.",
+    "display_name": "Yamato",
+    "hero_id": "hero:yamato",
+    "mobalytics_overall_win_rate_pct": 48.9,
+    "mobalytics_tier_label": "B",
+    "mobalytics_tier_rank": 26,
+    "mobility_tier": "high",
+    "needs_manual_review": false,
+    "power_curve": "late_scaling",
+    "primary_damage_type": "hybrid",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "range_band": "medium",
+    "reference_urls": {
+      "mobalytics": "https://mobalytics.gg/deadlock/yamato-guide",
+      "tracklock": "https://tracklock.gg/heroes/yamato/overview"
+    },
+    "roles": [
+      "splitpush",
+      "duelist",
+      "ganker"
+    ],
+    "seed_quality": "high",
+    "strengths": [
+      "High skill ceiling",
+      "Mobility",
+      "Strong duelist"
+    ],
+    "taxonomy_source": "manual_user_provided_2026-05-12",
+    "tracklock_pick_rate": 26.84,
+    "tracklock_tier_label": "B",
+    "tracklock_win_rate": 49.02,
+    "vitality_stats": null,
+    "weaknesses": [
+      "Squishy early",
+      "Needs time to come online",
+      "Weak without Ultimate"
+    ],
+    "weapon_stats": null,
+    "worst_vs": [
+      {
+        "opponent_hero_id": "hero:seven",
+        "win_rate_pct": 43.4
+      },
+      {
+        "opponent_hero_id": "hero:dynamo",
+        "win_rate_pct": 43.8
+      },
+      {
+        "opponent_hero_id": "hero:kelvin",
+        "win_rate_pct": 45.2
+      },
+      {
+        "opponent_hero_id": "hero:infernus",
+        "win_rate_pct": 46.0
+      },
+      {
+        "opponent_hero_id": "hero:ivy",
+        "win_rate_pct": 46.2
+      }
+    ]
+  }
+}

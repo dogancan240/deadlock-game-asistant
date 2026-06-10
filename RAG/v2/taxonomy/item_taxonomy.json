@@ -1,0 +1,6712 @@
+{
+  "item:active-reload": {
+    "active_summary": "+20% Max Ammo",
+    "categories": [
+      "ammo",
+      "fire_rate",
+      "mobility",
+      "sustain"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Active Reload",
+    "good_against_archetypes": [],
+    "item_id": "item:active-reload",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "While reloading, pressing [R] during the highlighted portion will instantly finish your reload and grant you Fire Rate and Bullet Lifesteal. +25% Fire Rate (Conditional) +18% Bullet Lifesteal (Conditional) +0.75m/s Movement Speed 7s Duration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 6.41,
+    "tracklock_win_rate": 50.74,
+    "typical_phase": [
+      "early_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "haze",
+      "warden"
+    ],
+    "weak_when": null
+  },
+  "item:alchemical-fire": {
+    "active_summary": "Throw a flask that explodes on contact, creating an area that does increasing Spirit Damage per second and reduces enemy Bullet Resist 50% less effective vs non-heroes. 46 DPS -7% Bullet Resist 97 Max DPS 10m Radius 5s Duration",
+    "categories": [
+      "defensive_bullet",
+      "spirit_damage"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Alchemical Fire",
+    "good_against_archetypes": [],
+    "item_id": "item:alchemical-fire",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 1.67,
+    "tracklock_win_rate": 49.06,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "billy",
+      "doorman",
+      "ivy",
+      "kelvin",
+      "paige",
+      "seven",
+      "vindicta"
+    ],
+    "weak_when": null
+  },
+  "item:ammo-scavenger": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": null,
+    "display_name": "Ammo Scavenger",
+    "good_against_archetypes": [],
+    "item_id": "item:ammo-scavenger",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": null,
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:arcane-surge": {
+    "active_summary": null,
+    "categories": [
+      "mobility",
+      "spirit_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Arcane Surge",
+    "good_against_archetypes": [],
+    "item_id": "item:arcane-surge",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "When you Dash-Jump, the next ability you use will have bonus Range, Duration and Spirit Power. Lasts up to 7s. +12% Ability Range (Conditional) +15% Ability Duration (Conditional) +20 Spirit Power (Conditional) 7s Duration Upgrades From: Extra Stamina",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 8.58,
+    "tracklock_win_rate": 50.68,
+    "typical_phase": [
+      "early_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "kelvin",
+      "paige",
+      "paradox",
+      "seven"
+    ],
+    "weak_when": null
+  },
+  "item:arctic-blast": {
+    "active_summary": "Release an expanding ice blast that deals Spirit Damage, Freezing and then Slowing targets it hits. Targets take increased damage while frozen. 175 Damage 0.75s Freeze Duration 15% Frozen Bonus Damage 12m End Radius Upgrades From: Cold Front",
+    "categories": [
+      "defensive_spirit",
+      "spirit_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Arctic Blast",
+    "good_against_archetypes": [],
+    "item_id": "item:arctic-blast",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 3.97,
+    "tracklock_win_rate": 54.6,
+    "typical_phase": [
+      "late_game"
+    ],
+    "used_by_heroes": [
+      "apollo"
+    ],
+    "weak_when": null
+  },
+  "item:armor-piercing-rounds": {
+    "active_summary": null,
+    "categories": [
+      "defensive_bullet"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Armor Piercing Rounds",
+    "good_against_archetypes": [],
+    "item_id": "item:armor-piercing-rounds",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Your Bullets have a chance to become unavoidable, piercing through enemies and ignoring their Bullet Resistance. 55% Proc Chance Upgrades From: High-Velocity Rounds",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 1.39,
+    "tracklock_win_rate": 57.85,
+    "typical_phase": [
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "venator"
+    ],
+    "weak_when": null
+  },
+  "item:backstabber": {
+    "active_summary": null,
+    "categories": [
+      "defensive_bullet",
+      "spirit_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Backstabber",
+    "good_against_archetypes": [],
+    "item_id": "item:backstabber",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Attacking enemies from behind with your weapon or melee opens a wound dealing spirit damage over time and reducing their bullet resist. During this time, if you or any allies are near the target, will see them through walls and be given  bonus move speed. 17 Damage Per Second -6 Bullet Resist 1.5m Move Speed 5s Debuff Duration 25m Bonus Radius",
+    "provenance_sources": [
+      "mobalytics"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [
+      "early_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "billy",
+      "calico",
+      "drifter",
+      "silver"
+    ],
+    "weak_when": null
+  },
+  "item:ballistic-enchantment": {
+    "active_summary": null,
+    "categories": [
+      "weapon_damage"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Ballistic Enchantment",
+    "good_against_archetypes": [],
+    "item_id": "item:ballistic-enchantment",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Imbue an ability with increased range. Dealing damage with that ability grants you increased weapon damage per unique hero hit. Has reduced effect on non-heroes. +20% Weapon Damage per Stack (Conditional) +20% Ability Range 14s Duration +5% Non-Hero Weapon Damage 8 Non-Hero Stack Limit",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 5.76,
+    "tracklock_win_rate": 51.31,
+    "typical_phase": [
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "lady-geist",
+      "lash",
+      "venator",
+      "viscous"
+    ],
+    "weak_when": null
+  },
+  "item:battle-vest": {
+    "active_summary": null,
+    "categories": [
+      "defensive_bullet",
+      "fire_rate",
+      "sustain",
+      "weapon_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Battle Vest",
+    "good_against_archetypes": [],
+    "item_id": "item:battle-vest",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "While you are above 65% health, gain weapon damage and bonus fire rate. +15% Weapon Damage (Conditional) +8% Fire Rate (Conditional)",
+    "provenance_sources": [
+      "mobalytics",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 8.94,
+    "tracklock_win_rate": 48.44,
+    "typical_phase": [
+      "early_game"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "venator",
+      "viscous",
+      "warden"
+    ],
+    "weak_when": null
+  },
+  "item:berserker": {
+    "active_summary": null,
+    "categories": [
+      "defensive_bullet",
+      "sustain",
+      "weapon_damage"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Berserker",
+    "good_against_archetypes": [],
+    "item_id": "item:berserker",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Your Weapon Damage increases as you take sustained damage. +7% Weapon Damage per Stack 120 Damage taken to Stack 10 Max Stacks 10s Duration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 4.5,
+    "tracklock_win_rate": 52.15,
+    "typical_phase": [
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "lady-geist",
+      "victor"
+    ],
+    "weak_when": null
+  },
+  "item:blood-tribute": {
+    "active_summary": "Toggle: Continually sacrifice Health to improve fire rate, Debuff Resistance and Move Speed. Healing received is reduced during the sacrifice. 50/s Health Drain +40% Fire Rate +40% Debuff Resist +2 m/s Move Speed -30% Healing Reduction",
+    "categories": [
+      "anti_heal",
+      "defensive_spirit",
+      "fire_rate",
+      "sustain"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Blood Tribute",
+    "good_against_archetypes": [],
+    "item_id": "item:blood-tribute",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 1.14,
+    "tracklock_win_rate": 54.51,
+    "typical_phase": [
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "silver",
+      "warden"
+    ],
+    "weak_when": null
+  },
+  "item:boundless-spirit": {
+    "active_summary": null,
+    "categories": [
+      "defensive_spirit",
+      "spirit_damage",
+      "sustain"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Boundless Spirit",
+    "good_against_archetypes": [],
+    "item_id": "item:boundless-spirit",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 36.2,
+    "tracklock_win_rate": 54.27,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "bebop",
+      "celeste",
+      "dynamo",
+      "graves",
+      "grey-talon",
+      "holliday",
+      "infernus",
+      "ivy",
+      "kelvin",
+      "krill",
+      "lash",
+      "mcginnis",
+      "mina",
+      "mirage",
+      "paige",
+      "pocket",
+      "shiv",
+      "sinclair",
+      "victor",
+      "vindicta",
+      "wraith",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:bullet-armor": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": null,
+    "display_name": "Bullet Armor",
+    "good_against_archetypes": [],
+    "item_id": "item:bullet-armor",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": null,
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:bullet-lifesteal": {
+    "active_summary": null,
+    "categories": [
+      "burst",
+      "sustain"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Bullet Lifesteal",
+    "good_against_archetypes": [],
+    "item_id": "item:bullet-lifesteal",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 19.8,
+    "tracklock_win_rate": 51.5,
+    "typical_phase": [
+      "early_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "drifter",
+      "graves",
+      "haze",
+      "lady-geist",
+      "venator",
+      "vyper",
+      "warden"
+    ],
+    "weak_when": null
+  },
+  "item:bullet-resilience": {
+    "active_summary": null,
+    "categories": [
+      "defensive_bullet"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Bullet Resilience",
+    "good_against_archetypes": [],
+    "item_id": "item:bullet-resilience",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "When below 50% health, gain additional Bullet Resist. +30% Bullet Resist (Conditional)",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 5.47,
+    "tracklock_win_rate": 45.67,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "celeste",
+      "dynamo",
+      "holliday",
+      "krill",
+      "lady-geist",
+      "mirage",
+      "shiv",
+      "venator"
+    ],
+    "weak_when": null
+  },
+  "item:bullet-resist-shredder": {
+    "active_summary": null,
+    "categories": [
+      "defensive_bullet",
+      "spirit_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Bullet Resist Shredder",
+    "good_against_archetypes": [],
+    "item_id": "item:bullet-resist-shredder",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "Reduces Bullet Resist on enemies when you deal Spirit Damage. -10% Bullet Resist (Conditional) 8s Duration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 5.4,
+    "tracklock_win_rate": 51.85,
+    "typical_phase": [
+      "early_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "billy",
+      "haze",
+      "lady-geist",
+      "silver",
+      "vyper",
+      "warden"
+    ],
+    "weak_when": null
+  },
+  "item:burst-fire": {
+    "active_summary": null,
+    "categories": [
+      "burst",
+      "fire_rate"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Burst Fire",
+    "good_against_archetypes": [],
+    "item_id": "item:burst-fire",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Briefly gain Fire Rate and Move Speed when one of your bullets hits an enemy hero. +35% Fire Rate (Conditional) +1.25 m/s Move Speed (Conditional) 4.5s Duration Upgrades From: Rapid Rounds",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 12.72,
+    "tracklock_win_rate": 51.88,
+    "typical_phase": [
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "vindicta",
+      "vyper"
+    ],
+    "weak_when": null
+  },
+  "item:capacitor": {
+    "active_summary": "Launch a projectile that deals damage, removes all their non-ultimate buffs and applies a strong slow that recovers over time. 100 Damage -75% Max Move Speed 3s Debuff Duration Upgrades From: Tesla Bullets",
+    "categories": [
+      "fire_rate"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Capacitor",
+    "good_against_archetypes": [],
+    "item_id": "item:capacitor",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Your bullets have a chance to shock your target. The shock will jump to a nearby enemy. 43 Shock Damage 20% Proc Chance 6 Max Jumps 10m jump Radius +5% Fire Rate",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 4.02,
+    "tracklock_win_rate": 53.54,
+    "typical_phase": [
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "bebop",
+      "haze",
+      "wraith"
+    ],
+    "weak_when": null
+  },
+  "item:celestial-blessing": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": null,
+    "display_name": "Celestial Blessing",
+    "good_against_archetypes": [],
+    "item_id": "item:celestial-blessing",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": null,
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:cheat-death": {
+    "active_summary": null,
+    "categories": [
+      "anti_heal",
+      "defensive_spirit",
+      "sustain"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Cheat Death",
+    "good_against_archetypes": [],
+    "item_id": "item:cheat-death",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "When you would take lethal damage, instead become temporarily death immune. While death immune, you deal reduce damage, have reduced healing and move slower. 4.5s Death Immunity Duration -60% Damage Reduction -60% Healing Reduction -2 m/s Move Speed",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 1.56,
+    "tracklock_win_rate": 57.16,
+    "typical_phase": [
+      "late_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "mina",
+      "paige",
+      "pocket",
+      "shiv",
+      "wraith"
+    ],
+    "weak_when": null
+  },
+  "item:cloak-of-opportunity": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": null,
+    "display_name": "Cloak of Opportunity",
+    "good_against_archetypes": [],
+    "item_id": "item:cloak-of-opportunity",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": null,
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:close-quarters": {
+    "active_summary": null,
+    "categories": [
+      "weapon_damage"
+    ],
+    "cost_souls": 800,
+    "display_name": "Close Quarters",
+    "good_against_archetypes": [],
+    "item_id": "item:close-quarters",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Deal additional Weapon Damage when in close range to your target. +20% Weapon Damage (Conditional) 15.0m Close Range Upgrades To: Point Blank",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 16.15,
+    "tracklock_win_rate": 48.93,
+    "typical_phase": [
+      "early_game"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "billy",
+      "calico",
+      "drifter",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:cold-front": {
+    "active_summary": "Release an expanding ice blast that deals Spirit Damage and Slows targets it hits. 95 Damage 60% Movement Slow (Conditional) 12m End Radius 4s Duration Upgrades To: Arctic Blast",
+    "categories": [
+      "defensive_spirit",
+      "spirit_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Cold Front",
+    "good_against_archetypes": [],
+    "item_id": "item:cold-front",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 13.42,
+    "tracklock_win_rate": 49.23,
+    "typical_phase": [
+      "early_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "billy",
+      "calico",
+      "pocket"
+    ],
+    "weak_when": null
+  },
+  "item:colossus": {
+    "active_summary": "Gain Bullet and Spirit Resist, and slow the movement and dash speed of enemies nearby. Your model size grows by 35%. +30% Bullet Resist (Conditional) +30% Spirit Resist (Conditional) -30% Movement Slow (Conditional) 14m Radius 7s Duration +30% Melee Damage Upgrades From: Extra Health",
+    "categories": [
+      "defensive_bullet",
+      "defensive_spirit",
+      "health_pool",
+      "weapon_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Colossus",
+    "good_against_archetypes": [],
+    "item_id": "item:colossus",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 1.97,
+    "tracklock_win_rate": 57.39,
+    "typical_phase": [
+      "late_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "calico",
+      "viscous",
+      "warden",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:combat-barrier": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": 1250,
+    "display_name": "Combat Barrier",
+    "good_against_archetypes": [],
+    "item_id": "item:combat-barrier",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "vyper"
+    ],
+    "weak_when": null
+  },
+  "item:compress-cooldown": {
+    "active_summary": null,
+    "categories": [
+      "cooldown"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Compress Cooldown",
+    "good_against_archetypes": [],
+    "item_id": "item:compress-cooldown",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "Imbue an ability to reduce its Cooldown +18% Cooldown Reduction Upgrades To: Superior Cooldown",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 37.62,
+    "tracklock_win_rate": 50.4,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "bebop",
+      "celeste",
+      "dynamo",
+      "grey-talon",
+      "holliday",
+      "ivy",
+      "kelvin",
+      "krill",
+      "lash",
+      "mcginnis",
+      "mirage",
+      "rem",
+      "sinclair",
+      "venator",
+      "viscous",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:counterspell": {
+    "active_summary": null,
+    "categories": [
+      "cc_counter",
+      "spirit_damage",
+      "sustain"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Counterspell",
+    "good_against_archetypes": [],
+    "item_id": "item:counterspell",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Your next parry protects you from the damage and effects of enemy abilities and items. On a successful spell parry gain Move Speed and Spirit Power. 150 Healing (Conditional) +20% Spirit Power (Conditional) +1.75m Move Speed (Conditional) +6s Buff Duration 0.8s Spell Parry Duration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 8.31,
+    "tracklock_win_rate": 49.3,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "apollo",
+      "bebop",
+      "billy",
+      "celeste",
+      "doorman",
+      "graves",
+      "grey-talon",
+      "infernus",
+      "ivy",
+      "lady-geist",
+      "lash",
+      "mcginnis",
+      "mina",
+      "mirage",
+      "paige",
+      "paradox",
+      "pocket",
+      "seven",
+      "shiv",
+      "silver",
+      "venator",
+      "victor",
+      "vindicta",
+      "viscous",
+      "warden",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:crippling-headshot": {
+    "active_summary": null,
+    "categories": [
+      "anti_heal",
+      "defensive_bullet",
+      "defensive_spirit",
+      "sustain",
+      "weapon_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Crippling Headshot",
+    "good_against_archetypes": [],
+    "item_id": "item:crippling-headshot",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Landing a Headshot will reduce the target's Bullet and Spirit Resist. Also applies Helaing Reduction on the target. -16% Bullet Resist -16% Spirit Resist -35% Healing Reduction (Conditional) 12s Debuff Duration Upgrades From: Weakening Headshot",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 4.17,
+    "tracklock_win_rate": 58.84,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "billy",
+      "drifter",
+      "grey-talon",
+      "lady-geist",
+      "mirage",
+      "paradox",
+      "wraith"
+    ],
+    "weak_when": null
+  },
+  "item:crushing-fists": {
+    "active_summary": null,
+    "categories": [
+      "ammo",
+      "cc_apply",
+      "defensive_bullet"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Crushing Fists",
+    "good_against_archetypes": [],
+    "item_id": "item:crushing-fists",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Your next Heavy Melee attack against an enemy deals increased damage. +25 Bonus Heavy Damage",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 3.74,
+    "tracklock_win_rate": 53.24,
+    "typical_phase": [
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "calico",
+      "silver",
+      "viscous"
+    ],
+    "weak_when": null
+  },
+  "item:cultist-sacrifice": {
+    "active_summary": "Target an enemy NPC and consume it for 150% Bonus Souls and grants a powerful long lasting buff. +8% Weapon Damage (Conditional) +75 Bonus Health (Conditional) +12% Ability Range 160s Duration Upgrades From: Monster Rounds",
+    "categories": [
+      "defensive_bullet",
+      "sustain",
+      "weapon_damage"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Cultist Sacrifice",
+    "good_against_archetypes": [],
+    "item_id": "item:cultist-sacrifice",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 8.29,
+    "tracklock_win_rate": 49.84,
+    "typical_phase": [
+      "early_game"
+    ],
+    "used_by_heroes": [
+      "holliday",
+      "lady-geist",
+      "venator",
+      "victor",
+      "viscous",
+      "warden"
+    ],
+    "weak_when": null
+  },
+  "item:curse": {
+    "active_summary": "Curses an enemy - interrupting, Silencing, Disarming, and preventing item usage. Silenced Status Effect 3.25s Duration 20m Cast Range",
+    "categories": [
+      "cc_apply"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Curse",
+    "good_against_archetypes": [],
+    "item_id": "item:curse",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "doorman",
+      "haze",
+      "holliday",
+      "rem",
+      "seven"
+    ],
+    "weak_when": null
+  },
+  "item:cursed-relic": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": 6400,
+    "display_name": "Cursed Relic",
+    "good_against_archetypes": [],
+    "item_id": "item:cursed-relic",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 2.16,
+    "tracklock_win_rate": 48.17,
+    "typical_phase": [
+      "late_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "ivy",
+      "paradox",
+      "warden"
+    ],
+    "weak_when": null
+  },
+  "item:debuff-reducer": {
+    "active_summary": null,
+    "categories": [
+      "cc_counter"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Debuff Reducer",
+    "good_against_archetypes": [],
+    "item_id": "item:debuff-reducer",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Reduces the duration of all negative effects applied to you. 25% Debuff Resist Upgrades To: Dispel Magic Unstoppable",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 6.56,
+    "tracklock_win_rate": 50.87,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "celeste",
+      "dynamo",
+      "graves",
+      "krill",
+      "lady-geist",
+      "lash",
+      "mcginnis",
+      "sinclair",
+      "viscous",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:debuff-remover": {
+    "active_summary": "Purge all non-ultimate negative effects currently applied to you. If any effects were removed, heal yourself and gain a move speed bonus. Cannot be used while Stunned or Slept. 250 HP Healed On Activate +2m/s Move Speed 3s Buff Duration",
+    "categories": [
+      "cc_apply",
+      "cc_counter",
+      "defensive_spirit"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Debuff Remover",
+    "good_against_archetypes": [],
+    "item_id": "item:debuff-remover",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "doorman",
+      "drifter",
+      "infernus",
+      "kelvin",
+      "mina",
+      "pocket",
+      "shiv",
+      "victor",
+      "vyper",
+      "wraith"
+    ],
+    "weak_when": null
+  },
+  "item:decay": {
+    "active_summary": "Inflict damage over time to a target, dealing damage based on their current health. 2.63%/sec Bleed Damage -50% Healing Reduction (Conditional) 21m Cast Range 10s Duration",
+    "categories": [
+      "anti_heal",
+      "spirit_damage",
+      "sustain"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Decay",
+    "good_against_archetypes": [],
+    "item_id": "item:decay",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 1.85,
+    "tracklock_win_rate": 46.49,
+    "typical_phase": [
+      "early_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "rem",
+      "seven",
+      "shiv",
+      "sinclair"
+    ],
+    "weak_when": null
+  },
+  "item:disarming-hex": {
+    "active_summary": "Disarms enemy target and reduces their Bullet Resist. Disarm Status Effect -13% Bullet Resist (Conditional) 32m Cast Range 4s Duration Upgrades From: Rusted Barrel",
+    "categories": [
+      "defensive_bullet",
+      "mobility"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Disarming Hex",
+    "good_against_archetypes": [],
+    "item_id": "item:disarming-hex",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 2.47,
+    "tracklock_win_rate": 39.19,
+    "typical_phase": [
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "kelvin",
+      "rem",
+      "seven"
+    ],
+    "weak_when": null
+  },
+  "item:dispel-magic": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": 3200,
+    "display_name": "Dispel Magic",
+    "good_against_archetypes": [],
+    "item_id": "item:dispel-magic",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 13.76,
+    "tracklock_win_rate": 50.41,
+    "typical_phase": [
+      "early_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "bebop",
+      "billy",
+      "celeste",
+      "graves",
+      "grey-talon",
+      "ivy",
+      "kelvin",
+      "krill",
+      "lady-geist",
+      "lash",
+      "mcginnis",
+      "mina",
+      "mirage",
+      "shiv",
+      "sinclair",
+      "vindicta",
+      "viscous",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:divine-barrier": {
+    "active_summary": "Remove all non-stun debuffs from the target and provide them with a Barrier and Move Speed. Can be self-cast. Cooldown is reduced by half when cast on someone else. 600 Barrier +2.75m/s Move Speed (Conditional) 6s Buff Duration 40m Cast Range Upgrades From: Guardian Ward",
+    "categories": [
+      "cc_apply",
+      "cooldown",
+      "objective",
+      "shield"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Divine Barrier",
+    "good_against_archetypes": [],
+    "item_id": "item:divine-barrier",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 3.17,
+    "tracklock_win_rate": 54.03,
+    "typical_phase": [
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "ivy",
+      "paige",
+      "paradox",
+      "rem",
+      "seven"
+    ],
+    "weak_when": null
+  },
+  "item:diviner-s-kevlar": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": 6400,
+    "display_name": "Diviner's Kevlar",
+    "good_against_archetypes": [],
+    "item_id": "item:diviner-s-kevlar",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 1.76,
+    "tracklock_win_rate": 57.77,
+    "typical_phase": [
+      "late_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "calico",
+      "ivy",
+      "krill",
+      "mcginnis",
+      "mina",
+      "paige",
+      "pocket",
+      "sinclair",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:diviners-kevlar": {
+    "active_summary": null,
+    "categories": [
+      "shield",
+      "spirit_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Diviner's Kevlar",
+    "good_against_archetypes": [],
+    "item_id": "item:diviners-kevlar",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Upon casting an ultimate ability gain temporary Bullet Shield, Spirit Shield, and Spirit Power. 1000 Barrier (Conditional) +35 Spirit Power (Conditional) 20s Buff Duration",
+    "provenance_sources": [
+      "mobalytics"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:duration-extender": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": 1600,
+    "display_name": "Duration Extender",
+    "good_against_archetypes": [],
+    "item_id": "item:duration-extender",
+    "item_tree": "spirit",
+    "needs_manual_review": true,
+    "passive_summary": "Imbue an ability to increase its Duration +22% Ability Duration Upgrades To: Superior Duration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "medium",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 19.95,
+    "tracklock_win_rate": 52.6,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "dynamo",
+      "graves",
+      "ivy",
+      "kelvin",
+      "krill",
+      "rem",
+      "sinclair",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:echo-shard": {
+    "active_summary": "Reset the cooldown of the imbued non-ultimate ability.",
+    "categories": [
+      "cooldown",
+      "defensive_bullet",
+      "defensive_spirit",
+      "fire_rate"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Echo Shard",
+    "good_against_archetypes": [],
+    "item_id": "item:echo-shard",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 4.83,
+    "tracklock_win_rate": 52.8,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "apollo",
+      "bebop",
+      "paige",
+      "seven"
+    ],
+    "weak_when": null
+  },
+  "item:electric-slippers": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": null,
+    "display_name": "Electric Slippers",
+    "good_against_archetypes": [],
+    "item_id": "item:electric-slippers",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": null,
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:enchanter-s-barrier": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": 1250,
+    "display_name": "Enchanter's Barrier",
+    "good_against_archetypes": [],
+    "item_id": "item:enchanter-s-barrier",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "vyper"
+    ],
+    "weak_when": null
+  },
+  "item:enchanter-s-emblem": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": 1600,
+    "display_name": "Enchanter's Emblem",
+    "good_against_archetypes": [],
+    "item_id": "item:enchanter-s-emblem",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 21.24,
+    "tracklock_win_rate": 50.7,
+    "typical_phase": [
+      "early_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "grey-talon",
+      "holliday",
+      "ivy",
+      "sinclair",
+      "vindicta",
+      "viscous"
+    ],
+    "weak_when": null
+  },
+  "item:enchanters-emblem": {
+    "active_summary": null,
+    "categories": [
+      "cooldown",
+      "spirit_damage",
+      "sustain"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Enchanter's Emblem",
+    "good_against_archetypes": [],
+    "item_id": "item:enchanters-emblem",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "While you are above 65% health, gain bonus Spirit and Cooldown Reduction. +15 Spirit Power (Conditional) +5% Cooldown Reduction (Conditional)",
+    "provenance_sources": [
+      "mobalytics"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:enduring-speed": {
+    "active_summary": null,
+    "categories": [
+      "mobility",
+      "sustain"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Enduring Speed",
+    "good_against_archetypes": [],
+    "item_id": "item:enduring-speed",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Reduce the effect of enemy Move Speed penalties. +25% Slow Resist Upgrades From: Sprint Boots Upgrades To: Juggernaut",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 36.79,
+    "tracklock_win_rate": 51.51,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "apollo",
+      "bebop",
+      "billy",
+      "doorman",
+      "drifter",
+      "dynamo",
+      "haze",
+      "infernus",
+      "krill",
+      "lady-geist",
+      "mcginnis",
+      "seven",
+      "shiv",
+      "silver",
+      "sinclair",
+      "venator",
+      "victor",
+      "vindicta",
+      "warden",
+      "wraith"
+    ],
+    "weak_when": null
+  },
+  "item:enduring-spirit": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": null,
+    "display_name": "Enduring Spirit",
+    "good_against_archetypes": [],
+    "item_id": "item:enduring-spirit",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": null,
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:escalating-exposure": {
+    "active_summary": null,
+    "categories": [
+      "defensive_spirit",
+      "spirit_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Escalating Exposure",
+    "good_against_archetypes": [],
+    "item_id": "item:escalating-exposure",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "Dealing Spirit Damage applies a stacking Spirit Amp that increases your Spirit Damage to the target. +4.5% Spirit Amp per Stack 12 Max Stacks 12s Duration Upgrades From: Mystic Vulnerability",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 17.42,
+    "tracklock_win_rate": 57.53,
+    "typical_phase": [
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "celeste",
+      "infernus",
+      "krill",
+      "mcginnis",
+      "mina",
+      "paige",
+      "paradox",
+      "shiv",
+      "victor",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:escalating-resilience": {
+    "active_summary": null,
+    "categories": [
+      "ammo",
+      "defensive_bullet",
+      "weapon_damage"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Escalating Resilience",
+    "good_against_archetypes": [],
+    "item_id": "item:escalating-resilience",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Grants Bullet Resist when your bullets hit an enemy hero. Each shot can only grant one stack. 30% Max Bullet Resist 2% Bullet Resist per Stack 24s Stack Duration Upgrades From: Extended Magazine",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 4.16,
+    "tracklock_win_rate": 49.46,
+    "typical_phase": [
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "graves",
+      "vyper"
+    ],
+    "weak_when": null
+  },
+  "item:ethereal-shift": {
+    "active_summary": "You enter a void state and become untargetable and invincible for a short duration, during which you float slowly and cannot perform actions. Afterwards, you gain Spirit Power, Move Speed, and Spirit Resist. Can be cancelled early. Activation cancels any active ability. 3.0 Duration +20 Spirit Power +30% Spirit Resist +2.5m/s Move Speed 5s Buff Duration",
+    "categories": [
+      "cc_counter",
+      "defensive_spirit",
+      "spirit_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Ethereal Shift",
+    "good_against_archetypes": [],
+    "item_id": "item:ethereal-shift",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 1.36,
+    "tracklock_win_rate": 59.08,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "calico",
+      "doorman",
+      "grey-talon",
+      "holliday",
+      "mcginnis",
+      "mina",
+      "pocket",
+      "shiv",
+      "victor",
+      "vyper",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:express-shot": {
+    "active_summary": null,
+    "categories": [
+      "ammo",
+      "fire_rate",
+      "weapon_damage"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Express Shot",
+    "good_against_archetypes": [],
+    "item_id": "item:express-shot",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "After not attacking for 3s, your next attack will fire twice in quick succession with increased damage and velocity. This attack consumes extra ammo. +170% Weapon Damage (Conditional) +40% Secondary Fire Weapon Damage (Conditional) +100% Bullet Velocity 40% Extra Ammo Consumed Upgrades From: High-Velocity Rounds",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 2.89,
+    "tracklock_win_rate": 48.79,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:extended-magazine": {
+    "active_summary": null,
+    "categories": [
+      "ammo",
+      "weapon_damage"
+    ],
+    "cost_souls": 800,
+    "display_name": "Extended Magazine",
+    "good_against_archetypes": [],
+    "item_id": "item:extended-magazine",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 12.02,
+    "tracklock_win_rate": 49.83,
+    "typical_phase": [
+      "early_game"
+    ],
+    "used_by_heroes": [
+      "graves",
+      "ivy"
+    ],
+    "weak_when": null
+  },
+  "item:extra-charge": {
+    "active_summary": null,
+    "categories": [
+      "cooldown",
+      "spirit_damage"
+    ],
+    "cost_souls": 800,
+    "display_name": "Extra Charge",
+    "good_against_archetypes": [],
+    "item_id": "item:extra-charge",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 37.63,
+    "tracklock_win_rate": 50.31,
+    "typical_phase": [
+      "early_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "celeste",
+      "doorman",
+      "dynamo",
+      "graves",
+      "grey-talon",
+      "holliday",
+      "ivy",
+      "kelvin",
+      "lash",
+      "mcginnis",
+      "paige",
+      "rem",
+      "shiv",
+      "sinclair",
+      "venator",
+      "victor",
+      "vindicta",
+      "viscous"
+    ],
+    "weak_when": null
+  },
+  "item:extra-health": {
+    "active_summary": null,
+    "categories": [
+      "defensive_bullet",
+      "health_pool"
+    ],
+    "cost_souls": 800,
+    "display_name": "Extra Health",
+    "good_against_archetypes": [],
+    "item_id": "item:extra-health",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 13.72,
+    "tracklock_win_rate": 49.55,
+    "typical_phase": [
+      "early_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "calico",
+      "infernus",
+      "mina",
+      "paradox",
+      "vyper",
+      "wraith",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:extra-regen": {
+    "active_summary": null,
+    "categories": [
+      "sustain"
+    ],
+    "cost_souls": 800,
+    "display_name": "Extra Regen",
+    "good_against_archetypes": [],
+    "item_id": "item:extra-regen",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 30.11,
+    "tracklock_win_rate": 49.98,
+    "typical_phase": [
+      "early_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "calico",
+      "dynamo",
+      "grey-talon",
+      "kelvin",
+      "krill",
+      "lady-geist",
+      "lash",
+      "rem",
+      "seven",
+      "shiv",
+      "venator",
+      "victor"
+    ],
+    "weak_when": null
+  },
+  "item:extra-spirit": {
+    "active_summary": null,
+    "categories": [
+      "defensive_spirit",
+      "spirit_damage"
+    ],
+    "cost_souls": 800,
+    "display_name": "Extra Spirit",
+    "good_against_archetypes": [],
+    "item_id": "item:extra-spirit",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 53.66,
+    "tracklock_win_rate": 50.31,
+    "typical_phase": [
+      "early_game"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "bebop",
+      "celeste",
+      "dynamo",
+      "graves",
+      "grey-talon",
+      "haze",
+      "holliday",
+      "infernus",
+      "kelvin",
+      "krill",
+      "lash",
+      "mcginnis",
+      "mina",
+      "mirage",
+      "pocket",
+      "sinclair",
+      "victor",
+      "vindicta",
+      "vyper",
+      "warden",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:extra-stamina": {
+    "active_summary": null,
+    "categories": [
+      "mobility"
+    ],
+    "cost_souls": 800,
+    "display_name": "Extra Stamina",
+    "good_against_archetypes": [],
+    "item_id": "item:extra-stamina",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 34.68,
+    "tracklock_win_rate": 49.47,
+    "typical_phase": [
+      "early_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "calico",
+      "celeste",
+      "graves",
+      "grey-talon",
+      "holliday",
+      "lady-geist",
+      "lash",
+      "mcginnis",
+      "mina",
+      "paige",
+      "paradox",
+      "pocket",
+      "shiv",
+      "silver",
+      "vyper",
+      "warden"
+    ],
+    "weak_when": null
+  },
+  "item:fleetfoot": {
+    "active_summary": "Gain bonus Move Speed and Slow Resistance. +3.25m/s Move Speed (Conditional) +35% Slow Resist 6s Duration",
+    "categories": [
+      "defensive_bullet"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Fleetfoot",
+    "good_against_archetypes": [],
+    "item_id": "item:fleetfoot",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Removes the Move Speed penalty while shooting.",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 6.48,
+    "tracklock_win_rate": 52.91,
+    "typical_phase": [
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "bebop",
+      "infernus"
+    ],
+    "weak_when": null
+  },
+  "item:focus-lens": {
+    "active_summary": "Target an enemy to silence them. A portion of all damage dealt during the silence gets applied to the target when the silence wears off. 4.25s Duration 30% Damage On Expire 20m Cast Range -9% Spirit Resist Reduction -30 Spirit Power Reduction 12s Resist Reduction Duration Upgrades From: Spirit Sap",
+    "categories": [
+      "defensive_spirit",
+      "fire_rate",
+      "spirit_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Focus Lens",
+    "good_against_archetypes": [],
+    "item_id": "item:focus-lens",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 0.94,
+    "tracklock_win_rate": 53.91,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "calico",
+      "infernus",
+      "mirage",
+      "seven"
+    ],
+    "weak_when": null
+  },
+  "item:fortitude": {
+    "active_summary": null,
+    "categories": [
+      "defensive_bullet",
+      "health_pool",
+      "sustain",
+      "weapon_damage"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Fortitude",
+    "good_against_archetypes": [],
+    "item_id": "item:fortitude",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "After not taking damage for 10s, gain 2% Max Health Regen.",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 10.15,
+    "tracklock_win_rate": 51.09,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "calico",
+      "infernus",
+      "paradox",
+      "vyper",
+      "wraith",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:frenzy": {
+    "active_summary": null,
+    "categories": [
+      "defensive_bullet",
+      "defensive_spirit",
+      "fire_rate"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Frenzy",
+    "good_against_archetypes": [],
+    "item_id": "item:frenzy",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "While you are below 50% health, you gain stat bonuses. 2.5 m/s Move Speed (Conditional) 25% Fire Rate (Conditional) 20% Spirit Resist (Conditional)",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 1.26,
+    "tracklock_win_rate": 60.74,
+    "typical_phase": [
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "billy",
+      "lady-geist",
+      "victor"
+    ],
+    "weak_when": null
+  },
+  "item:fury-trance": {
+    "active_summary": "Grants Fire Rate and Bullet Resistance but Silences and disables stamina usage and regeneration. 40% Fire Rate +40% Bullet Resist 6s Duration Upgrades From: Bullet Lifesteal",
+    "categories": [
+      "defensive_bullet",
+      "fire_rate",
+      "mobility",
+      "sustain"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Fury Trance",
+    "good_against_archetypes": [],
+    "item_id": "item:fury-trance",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 1.72,
+    "tracklock_win_rate": 50.87,
+    "typical_phase": [
+      "early_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "haze",
+      "warden"
+    ],
+    "weak_when": null
+  },
+  "item:glass-cannon": {
+    "active_summary": null,
+    "categories": [
+      "fire_rate",
+      "health_pool",
+      "weapon_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Glass Cannon",
+    "good_against_archetypes": [],
+    "item_id": "item:glass-cannon",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Each hero kill grants permanent Fire Rate (up to a max of 8 times). Death results in the loss of 1 stack. +8% Fire Rate per Kill (Conditional)",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 5.49,
+    "tracklock_win_rate": 57.25,
+    "typical_phase": [
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "drifter",
+      "venator",
+      "warden",
+      "wraith"
+    ],
+    "weak_when": null
+  },
+  "item:golden-goose-egg": {
+    "active_summary": null,
+    "categories": [
+      "mobility",
+      "sustain"
+    ],
+    "cost_souls": 800,
+    "display_name": "Golden Goose Egg",
+    "good_against_archetypes": [],
+    "item_id": "item:golden-goose-egg",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 7.14,
+    "tracklock_win_rate": 50.54,
+    "typical_phase": [
+      "early_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "paige",
+      "rem"
+    ],
+    "weak_when": null
+  },
+  "item:greater-expansion": {
+    "active_summary": null,
+    "categories": [
+      "defensive_spirit"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Greater Expansion",
+    "good_against_archetypes": [],
+    "item_id": "item:greater-expansion",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "Increases the range and effect radius of your abilities and items. +30% Ability Range Upgrades From: Mystic Expansion",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 29.59,
+    "tracklock_win_rate": 52.39,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "bebop",
+      "billy",
+      "celeste",
+      "doorman",
+      "dynamo",
+      "ivy",
+      "kelvin",
+      "krill",
+      "lash",
+      "mcginnis",
+      "paige",
+      "paradox",
+      "pocket",
+      "rem",
+      "seven",
+      "sinclair",
+      "viscous"
+    ],
+    "weak_when": null
+  },
+  "item:guardian-ward": {
+    "active_summary": "Provide the target with a Barrier and temporary Move Speed. Can be self-cast. Cooldown is reduced by half when cast on someone else. 200 Barrier (Conditional) +2.75 m/s Move Speed (Conditional) 6s Buff Duration 40m Cast Range Upgrades To: Divine Barrier",
+    "categories": [
+      "cooldown",
+      "objective",
+      "shield"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Guardian Ward",
+    "good_against_archetypes": [],
+    "item_id": "item:guardian-ward",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 5.48,
+    "tracklock_win_rate": 48.73,
+    "typical_phase": [
+      "early_game"
+    ],
+    "used_by_heroes": [
+      "ivy",
+      "paige",
+      "rem",
+      "seven"
+    ],
+    "weak_when": null
+  },
+  "item:headhunter": {
+    "active_summary": null,
+    "categories": [
+      "weapon_damage"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Headhunter",
+    "good_against_archetypes": [],
+    "item_id": "item:headhunter",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Landing a headshot deals bonus damage, heals you and briefly grants you bonus move speed. +75 Bonus Head Shot Damage 4% Heal per Headshot +1.75 m/s Move Speed (Conditional) 3s Move Speed Duration Upgrades From: Headshot Booster",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 8.88,
+    "tracklock_win_rate": 51.27,
+    "typical_phase": [
+      "early_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "calico",
+      "doorman",
+      "dynamo",
+      "lash",
+      "paradox",
+      "silver",
+      "sinclair"
+    ],
+    "weak_when": null
+  },
+  "item:headshot-booster": {
+    "active_summary": null,
+    "categories": [
+      "weapon_damage"
+    ],
+    "cost_souls": 800,
+    "display_name": "Headshot Booster",
+    "good_against_archetypes": [],
+    "item_id": "item:headshot-booster",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Deal bonus Weapon Damage with headshots. +5045 Head Shot Bonus Damage Upgrades To: Headhunter",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 11.32,
+    "tracklock_win_rate": 50.18,
+    "typical_phase": [
+      "early_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "calico",
+      "doorman",
+      "dynamo",
+      "lash",
+      "paradox",
+      "seven",
+      "silver",
+      "sinclair"
+    ],
+    "weak_when": null
+  },
+  "item:healbane": {
+    "active_summary": null,
+    "categories": [
+      "anti_heal",
+      "spirit_damage",
+      "sustain"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Healbane",
+    "good_against_archetypes": [],
+    "item_id": "item:healbane",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Your Spirit Damage applies Healing Reduction. If an enemy hero dies under this effect, you receive a large heal. -35% Healing Reduction (Conditional) 275 Heal on Hero Kill 8s Duration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 19.92,
+    "tracklock_win_rate": 50.62,
+    "typical_phase": [
+      "early_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "calico",
+      "celeste",
+      "drifter",
+      "lady-geist",
+      "lash",
+      "shiv",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:healing-booster": {
+    "active_summary": null,
+    "categories": [
+      "sustain"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Healing Booster",
+    "good_against_archetypes": [],
+    "item_id": "item:healing-booster",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Increases the effectiveness of your healing by 20% +1 Out of Combat Regen Upgrades From: Extra Regen Upgrades To: Healing Tempo",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 14.6,
+    "tracklock_win_rate": 50.26,
+    "typical_phase": [
+      "early_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "dynamo",
+      "ivy",
+      "kelvin",
+      "krill",
+      "lash",
+      "rem",
+      "seven",
+      "shiv",
+      "victor"
+    ],
+    "weak_when": null
+  },
+  "item:healing-nova": {
+    "active_summary": "Heal yourself and nearby allies. 325 Total HP Regen 2s Regen Duration 18m Radius Upgrades From: Healing Rite",
+    "categories": [
+      "spirit_damage",
+      "sustain"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Healing Nova",
+    "good_against_archetypes": [],
+    "item_id": "item:healing-nova",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 2.9,
+    "tracklock_win_rate": 49.7,
+    "typical_phase": [
+      "early_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "ivy",
+      "kelvin",
+      "rem",
+      "seven"
+    ],
+    "weak_when": null
+  },
+  "item:healing-rite": {
+    "active_summary": "Grant Regen and Sprint Speed to the target. Gets dispelled if you take damage from enemy players or objectives. Can be self-cast. 300 Total Heal Regen +2m/s Sprint Speed (Conditional) 20s Regen Duration 30m Cast Range",
+    "categories": [
+      "mobility",
+      "sustain"
+    ],
+    "cost_souls": 800,
+    "display_name": "Healing Rite",
+    "good_against_archetypes": [],
+    "item_id": "item:healing-rite",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 16.59,
+    "tracklock_win_rate": 49.1,
+    "typical_phase": [
+      "early_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "billy",
+      "drifter",
+      "graves",
+      "grey-talon",
+      "haze",
+      "infernus",
+      "ivy",
+      "kelvin",
+      "lash",
+      "mina",
+      "mirage",
+      "paige",
+      "pocket",
+      "rem",
+      "shiv",
+      "silver",
+      "sinclair",
+      "venator",
+      "victor",
+      "vindicta",
+      "vyper",
+      "warden",
+      "wraith"
+    ],
+    "weak_when": null
+  },
+  "item:healing-tempo": {
+    "active_summary": null,
+    "categories": [
+      "defensive_spirit",
+      "fire_rate",
+      "sustain"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Healing Tempo",
+    "good_against_archetypes": [],
+    "item_id": "item:healing-tempo",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Applying heal to yourself or an ally grants the target bonus fire rate and bonus move speed. Does not apply on innate Regen or innate Bullet/Spirit Lifesteal. +40% Fire Rate +1.25 m/s Move Speed 7s Buff Duration Upgrades From: Healing Booster",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 4.29,
+    "tracklock_win_rate": 56.76,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "dynamo",
+      "ivy",
+      "kelvin",
+      "rem",
+      "seven",
+      "victor"
+    ],
+    "weak_when": null
+  },
+  "item:heroic-aura": {
+    "active_summary": "Provides bonus Move Speed and Fire Rate to you and nearby allies. +2.25m/s Move Speed (Conditional) +30% Fire Rate (Conditional) 30m Active Radius 7s Duration",
+    "categories": [
+      "defensive_bullet",
+      "fire_rate"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Heroic Aura",
+    "good_against_archetypes": [],
+    "item_id": "item:heroic-aura",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Provides Fire Rate to nearby player minions. +15% Bullet Resist 30m Radius",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 1.83,
+    "tracklock_win_rate": 52.36,
+    "typical_phase": [
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "billy",
+      "graves",
+      "ivy",
+      "kelvin",
+      "rem",
+      "seven"
+    ],
+    "weak_when": null
+  },
+  "item:high-velocity-rounds": {
+    "active_summary": null,
+    "categories": [
+      "weapon_damage"
+    ],
+    "cost_souls": 800,
+    "display_name": "High-Velocity Rounds",
+    "good_against_archetypes": [],
+    "item_id": "item:high-velocity-rounds",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 9.31,
+    "tracklock_win_rate": 49.29,
+    "typical_phase": [
+      "early_game"
+    ],
+    "used_by_heroes": [
+      "celeste",
+      "infernus",
+      "paige"
+    ],
+    "weak_when": null
+  },
+  "item:hollow-point": {
+    "active_summary": null,
+    "categories": [
+      "defensive_bullet",
+      "sustain",
+      "weapon_damage"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Hollow Point",
+    "good_against_archetypes": [],
+    "item_id": "item:hollow-point",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "When you are above 65% health, deal additional Weapon Damage and your bullets reduce enemy Bullet Resist. +35% Weapon Damage (Conditional) -9% Bullet Resist (Conditional) 8s Debuff Duration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 5.65,
+    "tracklock_win_rate": 51.01,
+    "typical_phase": [
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "venator",
+      "viscous",
+      "warden"
+    ],
+    "weak_when": null
+  },
+  "item:hunter-s-aura": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": 3200,
+    "display_name": "Hunter's Aura",
+    "good_against_archetypes": [],
+    "item_id": "item:hunter-s-aura",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 6.01,
+    "tracklock_win_rate": 51.86,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "billy",
+      "calico",
+      "drifter",
+      "kelvin",
+      "silver"
+    ],
+    "weak_when": null
+  },
+  "item:hunters-aura": {
+    "active_summary": null,
+    "categories": [
+      "defensive_bullet",
+      "fire_rate",
+      "mobility"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Hunter's Aura",
+    "good_against_archetypes": [],
+    "item_id": "item:hunters-aura",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Reduces nearby enemies' Bullet Resist and Fire Rate. If there is only one enemy hero nearby, this effect is tripled. -10% Bullet Resist (Conditional) -12% Fire Rate Slow (Conditional) 15.0m Radius",
+    "provenance_sources": [
+      "mobalytics"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:improved-spirit": {
+    "active_summary": null,
+    "categories": [
+      "defensive_spirit",
+      "spirit_damage",
+      "sustain"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Improved Spirit",
+    "good_against_archetypes": [],
+    "item_id": "item:improved-spirit",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 51.51,
+    "tracklock_win_rate": 50.33,
+    "typical_phase": [
+      "early_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "bebop",
+      "celeste",
+      "dynamo",
+      "graves",
+      "grey-talon",
+      "infernus",
+      "kelvin",
+      "krill",
+      "lash",
+      "mcginnis",
+      "mina",
+      "mirage",
+      "pocket",
+      "sinclair",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:infinite-rounds": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": null,
+    "display_name": "Infinite Rounds",
+    "good_against_archetypes": [],
+    "item_id": "item:infinite-rounds",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": null,
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:infuser": {
+    "active_summary": "+80% Spirit Lifesteal (Conditional) +35 Spirit Power (Conditional) 6s Duration Upgrades From: Spirit Lifesteal",
+    "categories": [
+      "defensive_spirit",
+      "spirit_damage",
+      "sustain"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Infuser",
+    "good_against_archetypes": [],
+    "item_id": "item:infuser",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 3.91,
+    "tracklock_win_rate": 57.64,
+    "typical_phase": [
+      "late_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "celeste",
+      "mcginnis",
+      "mina"
+    ],
+    "weak_when": null
+  },
+  "item:inhibitor": {
+    "active_summary": null,
+    "categories": [
+      "anti_heal",
+      "sustain",
+      "weapon_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Inhibitor",
+    "good_against_archetypes": [],
+    "item_id": "item:inhibitor",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Your bullets reduce the target's outgoing damage and apply healing reduction. -30% Damage Penalty (Conditional) -40% Healing Reduction (Conditional) 5s Debuff Duration 23% Buildup Per Shot",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 5.57,
+    "tracklock_win_rate": 58.19,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "graves",
+      "mirage",
+      "silver",
+      "wraith"
+    ],
+    "weak_when": null
+  },
+  "item:intensifying-magazine": {
+    "active_summary": null,
+    "categories": [
+      "ammo",
+      "weapon_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Intensifying Magazine",
+    "good_against_archetypes": [],
+    "item_id": "item:intensifying-magazine",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Increases Weapon Damage as you continuously fire your weapon. 45% Max Weapon Damage (Conditional) 2.5s Time for Max Damage",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 6.12,
+    "tracklock_win_rate": 51.68,
+    "typical_phase": [
+      "early_game",
+      "late_game"
+    ],
+    "used_by_heroes": [
+      "venator",
+      "vyper"
+    ],
+    "weak_when": null
+  },
+  "item:juggernaut": {
+    "active_summary": null,
+    "categories": [
+      "fire_rate",
+      "mobility",
+      "sustain"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Juggernaut",
+    "good_against_archetypes": [],
+    "item_id": "item:juggernaut",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Enemies that shoot you have their Fire Rate slowed. -40% Fire Rate (Conditional) 4s Duration Upgrades From: Enduring Speed",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 7.35,
+    "tracklock_win_rate": 54.34,
+    "typical_phase": [
+      "late_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "bebop",
+      "billy",
+      "drifter",
+      "dynamo",
+      "infernus",
+      "krill",
+      "lady-geist",
+      "shiv",
+      "silver",
+      "venator",
+      "victor",
+      "warden"
+    ],
+    "weak_when": null
+  },
+  "item:kinetic-dash": {
+    "active_summary": null,
+    "categories": [
+      "ammo",
+      "fire_rate",
+      "mobility"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Kinetic Dash",
+    "good_against_archetypes": [],
+    "item_id": "item:kinetic-dash",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "When you Dash-Jump you gain Fire Rate and bonus Ammo until your next reload. Lasts up to 7s. +30% Fire Rate (Conditional) +6 Temporary Ammo (Conditional) 7s Duration Upgrades To: Extra Stamina",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 9.64,
+    "tracklock_win_rate": 49.94,
+    "typical_phase": [
+      "early_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "celeste",
+      "drifter",
+      "haze",
+      "lady-geist",
+      "mina",
+      "shiv",
+      "silver",
+      "warden",
+      "wraith"
+    ],
+    "weak_when": null
+  },
+  "item:knockdown": {
+    "active_summary": "Apply a Stun after 2s. Stun duration is increased against airborne targets. Stun Status Effect: 0.5s Stun Duration 48m Cast Range",
+    "categories": [
+      "cc_apply"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Knockdown",
+    "good_against_archetypes": [],
+    "item_id": "item:knockdown",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 5.68,
+    "tracklock_win_rate": 47.03,
+    "typical_phase": [
+      "early_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "bebop",
+      "doorman",
+      "holliday",
+      "ivy",
+      "paige",
+      "sinclair"
+    ],
+    "weak_when": null
+  },
+  "item:leech": {
+    "active_summary": null,
+    "categories": [
+      "spirit_damage",
+      "sustain",
+      "weapon_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Leech",
+    "good_against_archetypes": [],
+    "item_id": "item:leech",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 14.17,
+    "tracklock_win_rate": 55.76,
+    "typical_phase": [
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "graves",
+      "infernus",
+      "lady-geist",
+      "mirage",
+      "shiv",
+      "victor",
+      "vindicta",
+      "wraith"
+    ],
+    "weak_when": null
+  },
+  "item:lifestrike": {
+    "active_summary": null,
+    "categories": [
+      "cooldown",
+      "sustain"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Lifestrike",
+    "good_against_archetypes": [],
+    "item_id": "item:lifestrike",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Your Melee Attack applies Movement Slow and heals you for 30% of the Melee Damage dealt plus 110. This heal is 40% effective vs non-heroes. Cooldown is 1.5x as long for Light Melee hits. 60% Movement Slow (Conditional) 2.5s Slow Duration Upgrades From: Melee Lifesteal",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 7.07,
+    "tracklock_win_rate": 48.12,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "calico",
+      "silver",
+      "viscous"
+    ],
+    "weak_when": null
+  },
+  "item:lightning-scroll": {
+    "active_summary": null,
+    "categories": [
+      "cc_apply",
+      "mobility",
+      "spirit_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Lightning Scroll",
+    "good_against_archetypes": [],
+    "item_id": "item:lightning-scroll",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 3.3,
+    "tracklock_win_rate": 55.84,
+    "typical_phase": [
+      "late_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "ivy",
+      "paige",
+      "seven"
+    ],
+    "weak_when": null
+  },
+  "item:long-range": {
+    "active_summary": null,
+    "categories": [
+      "mobility",
+      "poke",
+      "weapon_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Long Range",
+    "good_against_archetypes": [],
+    "item_id": "item:long-range",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Deal additional Weapon Damage when beyond a minimum distance from your target. +40% Weapon Damage (Conditional) 15.0m Min. Distance Upgrades To: Sharpshooter",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 2.76,
+    "tracklock_win_rate": 48.56,
+    "typical_phase": [
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "grey-talon",
+      "vindicta"
+    ],
+    "weak_when": null
+  },
+  "item:lucky-shot": {
+    "active_summary": null,
+    "categories": [
+      "ammo",
+      "weapon_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Lucky Shot",
+    "good_against_archetypes": [],
+    "item_id": "item:lucky-shot",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Your bullets have a chance to be empowered, causing them to deal bonus weapon damage on hit. Bonus damage cannot Crit. +100% Bonus Weapon Damage 25% Proc Chance",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 4.2,
+    "tracklock_win_rate": 60.84,
+    "typical_phase": [
+      "late_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "haze",
+      "vyper",
+      "warden",
+      "wraith"
+    ],
+    "weak_when": null
+  },
+  "item:magic-carpet": {
+    "active_summary": "Summon a Magic Carpet that will fly you away. While flying you are immune to slows and doing any actions will dismiss the carpet. Cannot use abilities while the carpet is being summoned. 12s Duration +7m/s Bonus Fly Speed 1.3s Summon Duration",
+    "categories": [
+      "spirit_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Magic Carpet",
+    "good_against_archetypes": [],
+    "item_id": "item:magic-carpet",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 0.31,
+    "tracklock_win_rate": 56.88,
+    "typical_phase": [
+      "late_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "krill",
+      "seven"
+    ],
+    "weak_when": null
+  },
+  "item:majestic-leap": {
+    "active_summary": "Launch yourself high into the air and grant yourself a Barrier. While in the air, you can use the active again to drop down faster. Cannot be used for 5s if attacked by enemy Hero. 200 Barrier (Conditional) 8s Barrier Duration",
+    "categories": [
+      "shield"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Majestic Leap",
+    "good_against_archetypes": [],
+    "item_id": "item:majestic-leap",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 2.1,
+    "tracklock_win_rate": 49.13,
+    "typical_phase": [
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "doorman",
+      "lash",
+      "pocket",
+      "victor"
+    ],
+    "weak_when": null
+  },
+  "item:melee-charge": {
+    "active_summary": null,
+    "categories": [
+      "defensive_bullet"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Melee Charge",
+    "good_against_archetypes": [],
+    "item_id": "item:melee-charge",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Your next Heavy Melee attack against an enemy deals increased damage. +25% Bonus Heavy Damage Upgrades To: Crushing Fists",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 5.96,
+    "tracklock_win_rate": 48.42,
+    "typical_phase": [
+      "early_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "viscous"
+    ],
+    "weak_when": null
+  },
+  "item:melee-lifesteal": {
+    "active_summary": null,
+    "categories": [
+      "cooldown",
+      "sustain"
+    ],
+    "cost_souls": 800,
+    "display_name": "Melee Lifesteal",
+    "good_against_archetypes": [],
+    "item_id": "item:melee-lifesteal",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Your next Melee attacks heals you. This heal is 30% effective vs non-heroes. Cooldown is 1.5x as long for Light Melee Hits. 100 Heal on Melee Hit Upgrades To: Lifestrike",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 11.26,
+    "tracklock_win_rate": 47.95,
+    "typical_phase": [
+      "early_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "billy",
+      "calico",
+      "viscous",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:mercurial-magnum": {
+    "active_summary": null,
+    "categories": [
+      "ammo",
+      "fire_rate",
+      "spirit_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Mercurial Magnum",
+    "good_against_archetypes": [],
+    "item_id": "item:mercurial-magnum",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "Your imbued ability charges up over time with bonus spirit damage, bonus fire rate, and bonus bullets on use. Until your next reload, your bullets deal bonus Spirit Damage based on your Spirit Power. +28% Base Bullet Damage 60 Damage +25% Fire Rate 100% Bullets Reloaded Upgrades From: Quicksilver Reload",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 10.39,
+    "tracklock_win_rate": 55.78,
+    "typical_phase": [
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "holliday",
+      "infernus",
+      "lash",
+      "mirage",
+      "vindicta",
+      "wraith"
+    ],
+    "weak_when": null
+  },
+  "item:metal-skin": {
+    "active_summary": "Become immune to bullets. -1.5m/s Active Movespeed Penalty -20% Dash Distance 5s Duration",
+    "categories": [
+      "defensive_bullet",
+      "defensive_spirit"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Metal Skin",
+    "good_against_archetypes": [],
+    "item_id": "item:metal-skin",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 4.43,
+    "tracklock_win_rate": 39.25,
+    "typical_phase": [
+      "late_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "bebop",
+      "drifter",
+      "krill",
+      "mcginnis",
+      "warden",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:monster-rounds": {
+    "active_summary": null,
+    "categories": [
+      "defensive_bullet",
+      "sustain",
+      "weapon_damage"
+    ],
+    "cost_souls": 800,
+    "display_name": "Monster Rounds",
+    "good_against_archetypes": [],
+    "item_id": "item:monster-rounds",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 24.04,
+    "tracklock_win_rate": 49.86,
+    "typical_phase": [
+      "early_game"
+    ],
+    "used_by_heroes": [
+      "holliday",
+      "lady-geist",
+      "mcginnis",
+      "mirage",
+      "seven",
+      "venator",
+      "victor",
+      "viscous",
+      "vyper",
+      "warden",
+      "wraith"
+    ],
+    "weak_when": null
+  },
+  "item:mystic-burst": {
+    "active_summary": null,
+    "categories": [
+      "burst",
+      "spirit_damage"
+    ],
+    "cost_souls": 800,
+    "display_name": "Mystic Burst",
+    "good_against_archetypes": [],
+    "item_id": "item:mystic-burst",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "Charges up over time with bonus spirit damage, causing abilities dealing more than 80 damage to deal additional damage. 40 Bonus Damage Upgrades To: Tankbuster",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 31.65,
+    "tracklock_win_rate": 48.94,
+    "typical_phase": [
+      "early_game"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "bebop",
+      "doorman",
+      "dynamo",
+      "grey-talon",
+      "holliday",
+      "krill",
+      "lash",
+      "mina",
+      "pocket",
+      "shiv",
+      "viscous",
+      "vyper",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:mystic-expansion": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": 800,
+    "display_name": "Mystic Expansion",
+    "good_against_archetypes": [],
+    "item_id": "item:mystic-expansion",
+    "item_tree": "spirit",
+    "needs_manual_review": true,
+    "passive_summary": "Imbue an ability to increase its range and effect radius. +20% Ability Range Upgrades To: Greater Expansion",
+    "provenance_sources": [
+      "mobalytics",
+      "tracklock"
+    ],
+    "seed_quality": "medium",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 35.54,
+    "tracklock_win_rate": 50.8,
+    "typical_phase": [
+      "early_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "bebop",
+      "celeste",
+      "dynamo",
+      "ivy",
+      "kelvin",
+      "krill",
+      "lash",
+      "mcginnis",
+      "pocket",
+      "rem",
+      "sinclair",
+      "victor",
+      "viscous"
+    ],
+    "weak_when": null
+  },
+  "item:mystic-regeneration": {
+    "active_summary": null,
+    "categories": [
+      "spirit_damage",
+      "sustain"
+    ],
+    "cost_souls": 800,
+    "display_name": "Mystic Regeneration",
+    "good_against_archetypes": [],
+    "item_id": "item:mystic-regeneration",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "Dealing Spirit Damage to enemy Heroes grants you Bonus Health Regen. Stacks when dealing damage to different heroes. 4 HP/s Regeneration 6s Regeneration Duration Upgrades To: Radiant Regeneration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 7.59,
+    "tracklock_win_rate": 49.77,
+    "typical_phase": [
+      "early_game"
+    ],
+    "used_by_heroes": [
+      "lady-geist"
+    ],
+    "weak_when": null
+  },
+  "item:mystic-reverb": {
+    "active_summary": null,
+    "categories": [
+      "sustain"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Mystic Reverb",
+    "good_against_archetypes": [],
+    "item_id": "item:mystic-reverb",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "Imbue an ability to apply slow on a hit target and deal an additional percentage of the damage dealt to enemies around the target after a short delay. 50% Damage (Conditional) 40% Movement Slow (Conditional) 16m Radius 3s Delay Duration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 9.64,
+    "tracklock_win_rate": 57.94,
+    "typical_phase": [
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "bebop",
+      "dynamo",
+      "grey-talon",
+      "sinclair"
+    ],
+    "weak_when": null
+  },
+  "item:mystic-shot": {
+    "active_summary": null,
+    "categories": [
+      "spirit_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Mystic Shot",
+    "good_against_archetypes": [],
+    "item_id": "item:mystic-shot",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Your next bullet deals bonus Spirit Damage +40 Spirit Damage",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 7.41,
+    "tracklock_win_rate": 49.15,
+    "typical_phase": [
+      "early_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "holliday",
+      "mina",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:mystic-slow": {
+    "active_summary": null,
+    "categories": [
+      "mobility",
+      "spirit_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Mystic Slow",
+    "good_against_archetypes": [],
+    "item_id": "item:mystic-slow",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "When the target takes Spirit Damage, they have their Move Speed reduced. 30% Movement Slow (Conditional) 2s Duration Upgrades To: Lightning Scroll",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 6.13,
+    "tracklock_win_rate": 51.86,
+    "typical_phase": [
+      "early_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "ivy",
+      "mcginnis",
+      "seven"
+    ],
+    "weak_when": null
+  },
+  "item:mystic-vulnerability": {
+    "active_summary": null,
+    "categories": [
+      "defensive_spirit",
+      "spirit_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Mystic Vulnerability",
+    "good_against_archetypes": [],
+    "item_id": "item:mystic-vulnerability",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "When the target takes Spirit Damage, they have their Spirit Resist reduced. -8% Spirit Resist (Conditional) 7s Duration Upgrades To: Escalating Exposure",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 21.7,
+    "tracklock_win_rate": 52.87,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "celeste",
+      "ivy",
+      "krill",
+      "mina",
+      "paradox",
+      "seven",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:mystical-piano": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": null,
+    "display_name": "Mystical Piano",
+    "good_against_archetypes": [],
+    "item_id": "item:mystical-piano",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": null,
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:nullification-burst": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": null,
+    "display_name": "Nullification Burst",
+    "good_against_archetypes": [],
+    "item_id": "item:nullification-burst",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": null,
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:opening-rounds": {
+    "active_summary": null,
+    "categories": [
+      "spirit_damage",
+      "weapon_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Opening Rounds",
+    "good_against_archetypes": [],
+    "item_id": "item:opening-rounds",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Your attacks have additional Weapon Damage against enemies above 50% health. +45% Weapon Damage (Conditional)",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 8.88,
+    "tracklock_win_rate": 49.72,
+    "typical_phase": [
+      "early_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "paradox",
+      "vindicta"
+    ],
+    "weak_when": null
+  },
+  "item:phantom-strike": {
+    "active_summary": "Teleport to an enemy target and pull them to the ground. Dealing damage, Move speed reduction and Disarm. Disarm Status Effect -50% Movement Slow (Conditional) 82 Damage 25m Cast Range 3s Disarm & Slow Duration",
+    "categories": [
+      "mobility",
+      "spirit_damage",
+      "weapon_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Phantom Strike",
+    "good_against_archetypes": [],
+    "item_id": "item:phantom-strike",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 1.5,
+    "tracklock_win_rate": 58.04,
+    "typical_phase": [
+      "late_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "billy",
+      "krill",
+      "shiv",
+      "silver"
+    ],
+    "weak_when": null
+  },
+  "item:plated-armor": {
+    "active_summary": null,
+    "categories": [
+      "weapon_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Plated Armor",
+    "good_against_archetypes": [],
+    "item_id": "item:plated-armor",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Gain a chance to either deflect incoming bullets, preventing all weapon damage or prevent all on-hit effects from bullets. 30% Deflection Percent 50% On-Hit Prevention Percent",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 2.95,
+    "tracklock_win_rate": 51.21,
+    "typical_phase": [
+      "late_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "billy",
+      "celeste",
+      "drifter",
+      "graves",
+      "holliday",
+      "krill",
+      "lady-geist",
+      "shiv",
+      "silver",
+      "venator",
+      "warden",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:point-blank": {
+    "active_summary": null,
+    "categories": [
+      "weapon_damage"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Point Blank",
+    "good_against_archetypes": [],
+    "item_id": "item:point-blank",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "When in close range to your target, gain Weapon Damage and your bullets apply a Movement Slow. +50% Weapon Damage -25% Movement Slow (Conditional) 2s Debuff Duration 15.0m Close Range Upgrades From: Close Quarters",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 13.37,
+    "tracklock_win_rate": 49.63,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "billy",
+      "calico",
+      "drifter",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:prism-blast": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": null,
+    "display_name": "Prism Blast",
+    "good_against_archetypes": [],
+    "item_id": "item:prism-blast",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": null,
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:quicksilver-reload": {
+    "active_summary": null,
+    "categories": [
+      "ammo",
+      "fire_rate",
+      "spirit_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Quicksilver Reload",
+    "good_against_archetypes": [],
+    "item_id": "item:quicksilver-reload",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "Your Imbued ability charges up over time with bonus spirit damage, bonus fire rate and bonus bullets on use. 44Damage +10% Fire Rate 100% Bullets Reloaded Upgrades To: Mercurial Magnum",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 21.11,
+    "tracklock_win_rate": 50.33,
+    "typical_phase": [
+      "early_game",
+      "late_game"
+    ],
+    "used_by_heroes": [
+      "infernus",
+      "krill",
+      "lash",
+      "mina",
+      "mirage",
+      "vyper",
+      "wraith"
+    ],
+    "weak_when": null
+  },
+  "item:radiant-regeneration": {
+    "active_summary": null,
+    "categories": [
+      "mobility",
+      "spirit_damage",
+      "sustain"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Radiant Regeneration",
+    "good_against_archetypes": [],
+    "item_id": "item:radiant-regeneration",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "Dealing Spirit Damage to enemy Heroes grants you Bonus Health Regen. Stacks when dealing damage to different heroes. 4HP/s Regeneration 5s Regeneration Duration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 7.42,
+    "tracklock_win_rate": 50.55,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "bebop",
+      "lady-geist",
+      "shiv",
+      "victor"
+    ],
+    "weak_when": null
+  },
+  "item:rapid-recharge": {
+    "active_summary": null,
+    "categories": [
+      "cooldown",
+      "spirit_damage"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Rapid Recharge",
+    "good_against_archetypes": [],
+    "item_id": "item:rapid-recharge",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 30.91,
+    "tracklock_win_rate": 51.15,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "celeste",
+      "doorman",
+      "dynamo",
+      "graves",
+      "grey-talon",
+      "holliday",
+      "ivy",
+      "kelvin",
+      "lash",
+      "mcginnis",
+      "paige",
+      "rem",
+      "shiv",
+      "sinclair",
+      "venator",
+      "victor",
+      "vindicta",
+      "viscous"
+    ],
+    "weak_when": null
+  },
+  "item:rapid-rounds": {
+    "active_summary": null,
+    "categories": [
+      "burst",
+      "fire_rate"
+    ],
+    "cost_souls": 800,
+    "display_name": "Rapid Rounds",
+    "good_against_archetypes": [],
+    "item_id": "item:rapid-rounds",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 19.5,
+    "tracklock_win_rate": 50.12,
+    "typical_phase": [
+      "early_game"
+    ],
+    "used_by_heroes": [
+      "vindicta",
+      "vyper"
+    ],
+    "weak_when": null
+  },
+  "item:reactive-barrier": {
+    "active_summary": null,
+    "categories": [
+      "cc_apply",
+      "defensive_spirit",
+      "mobility",
+      "shield"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Reactive Barrier",
+    "good_against_archetypes": [],
+    "item_id": "item:reactive-barrier",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Automatically restores one stamina and gain a Barrier when you are movement locked, Stunned, Chained, Immobilized, or Slept. 325 Bullet Shield Health (Conditional) 10s Duration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 5.11,
+    "tracklock_win_rate": 48.31,
+    "typical_phase": [
+      "early_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "calico",
+      "celeste",
+      "infernus",
+      "lady-geist",
+      "mina",
+      "pocket",
+      "rem",
+      "seven",
+      "sinclair",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:rebuttal": {
+    "active_summary": null,
+    "categories": [
+      "cooldown",
+      "objective"
+    ],
+    "cost_souls": 800,
+    "display_name": "Rebuttal",
+    "good_against_archetypes": [],
+    "item_id": "item:rebuttal",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "On a sucessful Parry against an enemy Hero, Heal yourself for the damage parried and returns that damage to the target, and temporarily gain increased melee damage. +30% Bonus Damage on successful parry +18% Melee Resistance 6s Buff Duration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 2.23,
+    "tracklock_win_rate": 47.49,
+    "typical_phase": [
+      "early_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "billy",
+      "sinclair"
+    ],
+    "weak_when": null
+  },
+  "item:recharging-rush": {
+    "active_summary": null,
+    "categories": [
+      "ammo",
+      "weapon_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Recharging Rush",
+    "good_against_archetypes": [],
+    "item_id": "item:recharging-rush",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Dealing significant weapon damage replenishes a charge for each of your charged abilities. 200 Damage Threshold 3.5s Time Frame",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 14.02,
+    "tracklock_win_rate": 50.78,
+    "typical_phase": [
+      "early_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "grey-talon",
+      "kelvin",
+      "lash",
+      "sinclair",
+      "venator",
+      "vindicta",
+      "viscous"
+    ],
+    "weak_when": null
+  },
+  "item:refresher": {
+    "active_summary": "Reset the cooldown of all your abilities and restore all your charges.",
+    "categories": [
+      "cooldown"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Refresher",
+    "good_against_archetypes": [],
+    "item_id": "item:refresher",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 3.7,
+    "tracklock_win_rate": 55.83,
+    "typical_phase": [
+      "late_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "dynamo",
+      "kelvin",
+      "lash",
+      "paige",
+      "pocket",
+      "victor",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:rescue-beam": {
+    "active_summary": "Heals a target allied hero and yourself for a percentage of Max Health. Once while healing, you can Pull the target towards you. Can be self-cast. 20% Heal Amount 2.5s Channel Duration 32m Cast Range Upgrades From: Healing Rite",
+    "categories": [
+      "health_pool",
+      "mobility",
+      "sustain"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Rescue Beam",
+    "good_against_archetypes": [],
+    "item_id": "item:rescue-beam",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 2.85,
+    "tracklock_win_rate": 50.08,
+    "typical_phase": [
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "ivy",
+      "kelvin",
+      "rem",
+      "seven"
+    ],
+    "weak_when": null
+  },
+  "item:restorative-locket": {
+    "active_summary": "When an enemy uses an ability within 35m range from you, store one Restoration Stack. Consume all stacks to heal target ally and replenish 4 stamina points. Can be self-cast. 20 Heal per Stack 20 Max Stacks",
+    "categories": [
+      "defensive_spirit",
+      "mobility",
+      "sustain"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Restorative Locket",
+    "good_against_archetypes": [],
+    "item_id": "item:restorative-locket",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 4.47,
+    "tracklock_win_rate": 50.9,
+    "typical_phase": [
+      "early_game",
+      "late_game"
+    ],
+    "used_by_heroes": [
+      "billy",
+      "lash",
+      "mina",
+      "mirage",
+      "shiv",
+      "vyper"
+    ],
+    "weak_when": null
+  },
+  "item:restorative-shot": {
+    "active_summary": null,
+    "categories": [
+      "sustain",
+      "weapon_damage"
+    ],
+    "cost_souls": 800,
+    "display_name": "Restorative Shot",
+    "good_against_archetypes": [],
+    "item_id": "item:restorative-shot",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Your next bullet will heal you based on what target you hit. 50 Healing from Heroes 15 Healing from NPCs / Orbs",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 9.27,
+    "tracklock_win_rate": 48.39,
+    "typical_phase": [
+      "early_game"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "doorman",
+      "graves",
+      "shiv",
+      "silver",
+      "venator",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:return-fire": {
+    "active_summary": "Automatically fire a bullet towards any attacker who damages you with their abilities or weapon. 60% Bullet Damage Returned 25% Spirit Damage Returned 6s Duration",
+    "categories": [
+      "defensive_bullet",
+      "objective",
+      "spirit_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Return Fire",
+    "good_against_archetypes": [],
+    "item_id": "item:return-fire",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 0.67,
+    "tracklock_win_rate": 40.96,
+    "typical_phase": [
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "krill",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:ricochet": {
+    "active_summary": null,
+    "categories": [
+      "fire_rate"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Ricochet",
+    "good_against_archetypes": [],
+    "item_id": "item:ricochet",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Your bullets will ricochet on enemies near your target, applying any bullet procs and dealing a percentage of the original damage. 65% Ricochet Damage 2 Ricochet Targets 13m Ricochet Range",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 11.91,
+    "tracklock_win_rate": 55.13,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "graves",
+      "haze",
+      "mina",
+      "mirage",
+      "wraith"
+    ],
+    "weak_when": null
+  },
+  "item:rusted-barrel": {
+    "active_summary": "Target an enemy to reduce their Fire Rate. -35% Fire Rate (Conditional) Bullet Resistance by 8% 32m Cast Range 5s Duration Upgrades To: Disarming Hex",
+    "categories": [
+      "defensive_bullet",
+      "fire_rate"
+    ],
+    "cost_souls": 800,
+    "display_name": "Rusted Barrel",
+    "good_against_archetypes": [],
+    "item_id": "item:rusted-barrel",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 2.43,
+    "tracklock_win_rate": 42.88,
+    "typical_phase": [
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "kelvin",
+      "rem"
+    ],
+    "weak_when": null
+  },
+  "item:scourge": {
+    "active_summary": "Apply Spirit Resistance and an aura on a friendly target that deals damage to enemies proportional to their max health. Can be self-cast. 3.5% Max Health per second +40% Spirit Resist (Conditional) 10s Duration 35m Cast Range 10m Radius",
+    "categories": [
+      "cooldown",
+      "defensive_spirit",
+      "health_pool"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Scourge",
+    "good_against_archetypes": [],
+    "item_id": "item:scourge",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 1.23,
+    "tracklock_win_rate": 59.48,
+    "typical_phase": [
+      "late_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "billy",
+      "ivy",
+      "krill",
+      "paradox",
+      "rem",
+      "seven",
+      "shiv"
+    ],
+    "weak_when": null
+  },
+  "item:seraphim-wings": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": null,
+    "display_name": "Seraphim Wings",
+    "good_against_archetypes": [],
+    "item_id": "item:seraphim-wings",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": null,
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:shadow-strike": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": null,
+    "display_name": "Shadow Strike",
+    "good_against_archetypes": [],
+    "item_id": "item:shadow-strike",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": null,
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:shadow-weave": {
+    "active_summary": "Become Stealthed. Whenever you take damage while Stealthed you get briefly revealed. Invisible Status Effect 18s Stealth Duration 18m Spot Radius Attacking or using an ability will end your stealth and start an ambush, temporarily granting you bonus Fire Rate and Spirit Power. +35% Ambush Fire Rate (Conditional) +35 Ambush Spirit Power (Conditional) 8s Ambush Duration +25% Melee Damage on Ambush reveal",
+    "categories": [
+      "fire_rate",
+      "mobility",
+      "spirit_damage",
+      "sustain"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Shadow Weave",
+    "good_against_archetypes": [],
+    "item_id": "item:shadow-weave",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 0.27,
+    "tracklock_win_rate": 60.69,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:sharpshooter": {
+    "active_summary": null,
+    "categories": [
+      "mobility",
+      "poke",
+      "weapon_damage"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Sharpshooter",
+    "good_against_archetypes": [],
+    "item_id": "item:sharpshooter",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Deal additional Weapon Damage when beyond a minimum distance from your target. +70% Weapon Damage (Conditional) 15m Min. Distance Upgrades From: Long Range",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 2.83,
+    "tracklock_win_rate": 48.87,
+    "typical_phase": [
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "grey-talon",
+      "vindicta"
+    ],
+    "weak_when": null
+  },
+  "item:shrink-ray": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": null,
+    "display_name": "Shrink Ray",
+    "good_against_archetypes": [],
+    "item_id": "item:shrink-ray",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": null,
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:silence-wave": {
+    "active_summary": "Launch an expanding projectile which Silences enemies for a short duration. Affected enemies also have their Spirit Resist and Spirit Power reduced for a longer duration. Silence does not interrupt channelling abilities. 100 Impact Damage 3s Silence Duration 40m Cast Range",
+    "categories": [
+      "defensive_spirit",
+      "spirit_damage"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Silence Wave",
+    "good_against_archetypes": [],
+    "item_id": "item:silence-wave",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 4.24,
+    "tracklock_win_rate": 47.11,
+    "typical_phase": [
+      "late_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "ivy",
+      "kelvin",
+      "krill",
+      "lash",
+      "pocket",
+      "rem",
+      "seven",
+      "sinclair"
+    ],
+    "weak_when": null
+  },
+  "item:silencer": {
+    "active_summary": null,
+    "categories": [
+      "defensive_spirit",
+      "spirit_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Silencer",
+    "good_against_archetypes": [],
+    "item_id": "item:silencer",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Your bullets reduce the target's outgoing spirit damage. -25% Spirit Damage Reduction (Conditional) 6s Debuff Duration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 4.57,
+    "tracklock_win_rate": 61.63,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "graves",
+      "haze",
+      "mirage",
+      "vyper",
+      "wraith"
+    ],
+    "weak_when": null
+  },
+  "item:siphon-bullets": {
+    "active_summary": null,
+    "categories": [
+      "defensive_bullet",
+      "weapon_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Siphon Bullets",
+    "good_against_archetypes": [],
+    "item_id": "item:siphon-bullets",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Your bullets temporarily steal Max HP from enemies. Enemies regain their stolen health when the debuff expires. Permanently steal 1 stacks of health if a siphoned target dies and lose 2 stacks if you die. 35 Max HP Steal Per Bullet 17s Steal Duration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 5.12,
+    "tracklock_win_rate": 59.2,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "billy",
+      "calico",
+      "mina",
+      "victor"
+    ],
+    "weak_when": null
+  },
+  "item:slowing-bullets": {
+    "active_summary": null,
+    "categories": [
+      "weapon_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Slowing Bullets",
+    "good_against_archetypes": [],
+    "item_id": "item:slowing-bullets",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Your bullets build up a Movement Slow on enemies. -30% Move Speed (Conditional) -25% Dash Distance +3.5s Debuff Duration +27% Buildup Per Shot",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 13.57,
+    "tracklock_win_rate": 50.79,
+    "typical_phase": [
+      "early_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "graves",
+      "haze"
+    ],
+    "weak_when": null
+  },
+  "item:slowing-hex": {
+    "active_summary": "Slows movement of enemy target. Also Silences their movement-based items and abilities. Does not affect target's stamina usage. -20% Move Speed (Conditional) -30% Dash Distance (Conditional) 25m Cast Range 3.5s Duration Upgrades To: Vortex Web",
+    "categories": [
+      "cc_apply",
+      "mobility"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Slowing Hex",
+    "good_against_archetypes": [],
+    "item_id": "item:slowing-hex",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 9.66,
+    "tracklock_win_rate": 49.06,
+    "typical_phase": [
+      "early_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "bebop",
+      "billy",
+      "doorman",
+      "drifter",
+      "haze",
+      "holliday",
+      "ivy",
+      "paige",
+      "paradox",
+      "rem",
+      "silver",
+      "sinclair",
+      "warden"
+    ],
+    "weak_when": null
+  },
+  "item:soul-rebirth": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": null,
+    "display_name": "Soul Rebirth",
+    "good_against_archetypes": [],
+    "item_id": "item:soul-rebirth",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": null,
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:spellbreaker": {
+    "active_summary": null,
+    "categories": [
+      "cc_counter",
+      "defensive_spirit",
+      "spirit_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Spellbreaker",
+    "good_against_archetypes": [],
+    "item_id": "item:spellbreaker",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "The next instance of high spirit damage you take is significantly reduced. 65% Spirit Damage Reduction 175 Damage Threshold Upgrades From: Debuff Reducer",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 4.18,
+    "tracklock_win_rate": 54.13,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "apollo",
+      "bebop",
+      "billy",
+      "celeste",
+      "drifter",
+      "graves",
+      "grey-talon",
+      "haze",
+      "holliday",
+      "infernus",
+      "krill",
+      "lady-geist",
+      "mina",
+      "mirage",
+      "paradox",
+      "pocket",
+      "shiv",
+      "silver",
+      "venator",
+      "vindicta",
+      "viscous",
+      "warden",
+      "wraith",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:spellslinger": {
+    "active_summary": null,
+    "categories": [
+      "ammo",
+      "cooldown",
+      "fire_rate"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Spellslinger",
+    "good_against_archetypes": [],
+    "item_id": "item:spellslinger",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Whenever you cast an ability or item, gain a stacking buff that improves fire rate and reload speed. Each stack refreshes the duration. +12% Fire Rate (Conditional) -10% Reload Time (Conditional) 6 Max Stacks 18s Buff Duration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 4.02,
+    "tracklock_win_rate": 57.58,
+    "typical_phase": [
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "celeste",
+      "lady-geist"
+    ],
+    "weak_when": null
+  },
+  "item:spirit-armor": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": null,
+    "display_name": "Spirit Armor",
+    "good_against_archetypes": [],
+    "item_id": "item:spirit-armor",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": null,
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:spirit-burn": {
+    "active_summary": null,
+    "categories": [
+      "anti_heal",
+      "cooldown",
+      "objective",
+      "spirit_damage",
+      "sustain"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Spirit Burn",
+    "good_against_archetypes": [],
+    "item_id": "item:spirit-burn",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "Dealing significant Spirit Damage to an enemy within 5s causes an explosion dealing damage and a burn to nearby enemies. While burning, enemies take damage over time and receive reduced healing. Deals half-damage to non-heroes and does not expend its cooldown unless a hero is hit. 500 Damage Threshold 110 Explosion Damage 24 Damage Per Second 13.2m Explosion Radius 8s Debuff Duration -70% Healing Reduction",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 12.81,
+    "tracklock_win_rate": 58.57,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "bebop",
+      "dynamo",
+      "grey-talon",
+      "holliday",
+      "ivy",
+      "lash",
+      "mcginnis",
+      "mina",
+      "paradox",
+      "sinclair",
+      "vindicta",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:spirit-lifesteal": {
+    "active_summary": null,
+    "categories": [
+      "spirit_damage",
+      "sustain"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Spirit Lifesteal",
+    "good_against_archetypes": [],
+    "item_id": "item:spirit-lifesteal",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 23.75,
+    "tracklock_win_rate": 52.63,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "celeste",
+      "graves",
+      "infernus",
+      "lady-geist",
+      "mina",
+      "shiv",
+      "victor"
+    ],
+    "weak_when": null
+  },
+  "item:spirit-rend": {
+    "active_summary": null,
+    "categories": [
+      "defensive_spirit",
+      "sustain"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Spirit Rend",
+    "good_against_archetypes": [],
+    "item_id": "item:spirit-rend",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Your bullets apply a debuff that reduces the Spirit Resist of the target and grants you and your allies Spirit Lifesteal against them. -8% Spirit Resist (Conditional) +12% Spirit Lifesteal (Conditional)",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 4.67,
+    "tracklock_win_rate": 51.17,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:spirit-resilience": {
+    "active_summary": null,
+    "categories": [
+      "defensive_spirit"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Spirit Resilience",
+    "good_against_archetypes": [],
+    "item_id": "item:spirit-resilience",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "When below 50% health, gain additional Spirit Resist. +30% Spirit Resist (Conditional)",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 22.39,
+    "tracklock_win_rate": 49.87,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "billy",
+      "celeste",
+      "doorman",
+      "dynamo",
+      "graves",
+      "holliday",
+      "krill",
+      "lady-geist",
+      "mcginnis",
+      "mirage",
+      "paradox",
+      "shiv",
+      "venator",
+      "victor",
+      "warden"
+    ],
+    "weak_when": null
+  },
+  "item:spirit-sap": {
+    "active_summary": "Target an enemy to reduce their Spirit Resist and Spirit Power. -12% Spirit Resist (Conditional) -30 Spirit Power 12s Duration 40m Cast Range Upgrades To: Silence Wave",
+    "categories": [
+      "defensive_spirit",
+      "spirit_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Spirit Sap",
+    "good_against_archetypes": [],
+    "item_id": "item:spirit-sap",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 1.41,
+    "tracklock_win_rate": 48.22,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "infernus",
+      "kelvin",
+      "mina",
+      "pocket"
+    ],
+    "weak_when": null
+  },
+  "item:spirit-shielding": {
+    "active_summary": null,
+    "categories": [
+      "shield",
+      "spirit_damage",
+      "sustain"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Spirit Shielding",
+    "good_against_archetypes": [],
+    "item_id": "item:spirit-shielding",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Gain a Barrier whenever you take significant spirit damage from enemy Heroes in a small time frame. 300 Barrier (Conditional) +1.75m/s Move Speed 225 Damage Threshold 3.5s Time Frame 8s Barrier Duration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 2.67,
+    "tracklock_win_rate": 45.9,
+    "typical_phase": [
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "infernus",
+      "pocket",
+      "sinclair",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:spirit-shredder-bullets": {
+    "active_summary": null,
+    "categories": [
+      "defensive_spirit",
+      "sustain"
+    ],
+    "cost_souls": null,
+    "display_name": "Spirit Shredder Bullets",
+    "good_against_archetypes": [],
+    "item_id": "item:spirit-shredder-bullets",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Your Bullets apply a debuff that reduces the Spirit Resist of the target and grants you and your allies Spirit Lifesteal against them. -8% Spirit Amp (Conditional) +12% Spirit Lifesteal (Conditional) 8s Debuff Duration Upgrades To: Spirit Rend",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 6.92,
+    "tracklock_win_rate": 51.13,
+    "typical_phase": [
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "bebop",
+      "mina",
+      "shiv"
+    ],
+    "weak_when": null
+  },
+  "item:spirit-snatch": {
+    "active_summary": null,
+    "categories": [
+      "defensive_spirit",
+      "spirit_damage"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Spirit Snatch",
+    "good_against_archetypes": [],
+    "item_id": "item:spirit-snatch",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "When you perfrom a Light or Heavy Melee attack against a hero, the attack deals extra Spirit Damage and steals Spirit Resist and Spirit Power. 50 Spirit Damage 12% Spirit Resist Steal (Conditional) 15 Spirit Power Steal (Conditional) 10s Duration Upgrades From: Spirit Strike",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 6.31,
+    "tracklock_win_rate": 49.46,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "billy",
+      "calico",
+      "viscous",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:spirit-strike": {
+    "active_summary": null,
+    "categories": [
+      "defensive_spirit",
+      "spirit_damage"
+    ],
+    "cost_souls": 800,
+    "display_name": "Spirit Strike",
+    "good_against_archetypes": [],
+    "item_id": "item:spirit-strike",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "When you perform a Light or Heavy Melee attack against a hero, deal extra Spirit Damage with the attack and reduce the target's Spirit Resist. 40 Spirit Damage -6% Spirit Resist (Conditional) 6s Duration Upgrades To: Spirit Snatch",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 7.95,
+    "tracklock_win_rate": 47.65,
+    "typical_phase": [
+      "early_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "calico",
+      "shiv",
+      "viscous",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:spiritual-overflow": {
+    "active_summary": null,
+    "categories": [
+      "fire_rate",
+      "spirit_damage",
+      "sustain"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Spiritual Overflow",
+    "good_against_archetypes": [],
+    "item_id": "item:spiritual-overflow",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Gain bonus Fire Rate and Spirit Power by charging up with your bullets on enemy heroes. +35% Fire Rate (Conditional) +40 Spirit Power (Conditional) +20 Duration 28% Buildup Per Shot 15s Duration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 3.56,
+    "tracklock_win_rate": 60.56,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "celeste",
+      "graves",
+      "haze",
+      "mina",
+      "mirage",
+      "vindicta"
+    ],
+    "weak_when": null
+  },
+  "item:split-shot": {
+    "active_summary": "Make your weapon fire multishot. Hitting more than one Hero per attack will grant a stacking weapon damage bonus. Targets can only be hit once per multishot. 5 Weapon Multishot (Conditional) +10% Weapon Damage per Stack 5s Buff Duration 6 Max Stacks 12s Stack Duration",
+    "categories": [
+      "weapon_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Split Shot",
+    "good_against_archetypes": [],
+    "item_id": "item:split-shot",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 2.99,
+    "tracklock_win_rate": 50.76,
+    "typical_phase": [
+      "early_game"
+    ],
+    "used_by_heroes": [
+      "graves"
+    ],
+    "weak_when": null
+  },
+  "item:sprint-boots": {
+    "active_summary": null,
+    "categories": [
+      "mobility",
+      "sustain"
+    ],
+    "cost_souls": 800,
+    "display_name": "Sprint Boots",
+    "good_against_archetypes": [],
+    "item_id": "item:sprint-boots",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t1",
+    "tier_roman": "I",
+    "tracklock_usage": 28.19,
+    "tracklock_win_rate": 51.06,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "bebop",
+      "calico",
+      "dynamo",
+      "krill",
+      "lady-geist",
+      "mcginnis",
+      "seven",
+      "sinclair",
+      "venator",
+      "vindicta",
+      "warden"
+    ],
+    "weak_when": null
+  },
+  "item:stalker": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": 1600,
+    "display_name": "Stalker",
+    "good_against_archetypes": [],
+    "item_id": "item:stalker",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 5.66,
+    "tracklock_win_rate": 49.83,
+    "typical_phase": [
+      "early_game"
+    ],
+    "used_by_heroes": [
+      "billy"
+    ],
+    "weak_when": null
+  },
+  "item:stamina-mastery": {
+    "active_summary": null,
+    "categories": [
+      "mobility"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Stamina Mastery",
+    "good_against_archetypes": [],
+    "item_id": "item:stamina-mastery",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Allows an additional use of Air Jump or Air Dash before landing. Upgrades From: Extra Stamina",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 24.01,
+    "tracklock_win_rate": 50.15,
+    "typical_phase": [
+      "early_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "apollo",
+      "celeste",
+      "graves",
+      "grey-talon",
+      "lash",
+      "mcginnis",
+      "mina",
+      "paige",
+      "paradox",
+      "shiv",
+      "silver"
+    ],
+    "weak_when": null
+  },
+  "item:superior-cooldown": {
+    "active_summary": null,
+    "categories": [
+      "cooldown",
+      "sustain"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Superior Cooldown",
+    "good_against_archetypes": [],
+    "item_id": "item:superior-cooldown",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "Reduces the Cooldown of your abilities and items. +20 Cooldown Reduction Upgrades From: Compress Cooldown Upgrades To: Transcendent Cooldown",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 41.27,
+    "tracklock_win_rate": 50.99,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "bebop",
+      "celeste",
+      "doorman",
+      "dynamo",
+      "grey-talon",
+      "holliday",
+      "kelvin",
+      "krill",
+      "lash",
+      "mcginnis",
+      "mina",
+      "paige",
+      "paradox",
+      "pocket",
+      "rem",
+      "seven",
+      "silver",
+      "sinclair",
+      "viscous",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:superior-duration": {
+    "active_summary": null,
+    "categories": [
+      "defensive_bullet"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Superior Duration",
+    "good_against_archetypes": [],
+    "item_id": "item:superior-duration",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "Increases the duration of your abilities and items. +28% Ability Duration Upgrades From: Duration Extender",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 23.12,
+    "tracklock_win_rate": 53.55,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "dynamo",
+      "graves",
+      "haze",
+      "holliday",
+      "infernus",
+      "ivy",
+      "kelvin",
+      "krill",
+      "mcginnis",
+      "paradox",
+      "rem",
+      "seven",
+      "sinclair",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:superior-stamina": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": 3500,
+    "display_name": "Superior Stamina",
+    "good_against_archetypes": [],
+    "item_id": "item:superior-stamina",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": null,
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [
+      "late_game"
+    ],
+    "used_by_heroes": [
+      "vyper"
+    ],
+    "weak_when": null
+  },
+  "item:suppressor": {
+    "active_summary": null,
+    "categories": [
+      "fire_rate",
+      "spirit_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Suppressor",
+    "good_against_archetypes": [],
+    "item_id": "item:suppressor",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "When you deal Spirit Damage to enemies, you also reduce their Fire Rate. -30% Fire Rate (Conditional) 5s Duration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 3.31,
+    "tracklock_win_rate": 50.44,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "paradox",
+      "seven",
+      "victor"
+    ],
+    "weak_when": null
+  },
+  "item:surge-of-power": {
+    "active_summary": null,
+    "categories": [
+      "fire_rate",
+      "spirit_damage"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Surge of Power",
+    "good_against_archetypes": [],
+    "item_id": "item:surge-of-power",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "Imbue an ability with permanent Spirit Power. When that ability is used, gain bonus Move Speed and maintain full speed while attacking. +24 Imbued Ability Spirit Power 22% Fire Rate Bonus (Conditional) +1.75m/s Move Speed (Conditional) 8s Move Speed Duration Upgrades From: Extra Spirit",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 15.16,
+    "tracklock_win_rate": 50.83,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "bebop",
+      "grey-talon",
+      "haze",
+      "holliday",
+      "sinclair",
+      "victor",
+      "vindicta",
+      "warden",
+      "wraith"
+    ],
+    "weak_when": null
+  },
+  "item:swift-striker": {
+    "active_summary": null,
+    "categories": [
+      "fire_rate",
+      "mobility"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Swift Striker",
+    "good_against_archetypes": [],
+    "item_id": "item:swift-striker",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 18.91,
+    "tracklock_win_rate": 50.27,
+    "typical_phase": [
+      "early_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "infernus",
+      "vindicta",
+      "vyper"
+    ],
+    "weak_when": null
+  },
+  "item:tankbuster": {
+    "active_summary": null,
+    "categories": [
+      "burst",
+      "spirit_damage"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Tankbuster",
+    "good_against_archetypes": [],
+    "item_id": "item:tankbuster",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "Charges up over time with bonus spirit damage, causing abilities dealing more than 165 damage to deal additional damage. 40 Damage 8% Current Health Bonus Damage Upgrades From: Mystic Burst",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 25.93,
+    "tracklock_win_rate": 49.71,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "bebop",
+      "billy",
+      "doorman",
+      "dynamo",
+      "grey-talon",
+      "holliday",
+      "krill",
+      "lash",
+      "mina",
+      "pocket",
+      "vindicta",
+      "viscous",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:tesla-bullets": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": 3200,
+    "display_name": "Tesla Bullets",
+    "good_against_archetypes": [],
+    "item_id": "item:tesla-bullets",
+    "item_tree": "weapon",
+    "needs_manual_review": true,
+    "passive_summary": "Your bullets have a chance to shock your target. The shock will jump to a nearby enemy. +33 Shock Damage 15% Proc Chance 8m Jump Radius 4 Max Jumps Upgrades To: Capacitor",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "medium",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 6.57,
+    "tracklock_win_rate": 51.13,
+    "typical_phase": [
+      "early_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "bebop",
+      "haze",
+      "vyper",
+      "wraith"
+    ],
+    "weak_when": null
+  },
+  "item:titanic-magazine": {
+    "active_summary": null,
+    "categories": [
+      "ammo",
+      "weapon_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Titanic Magazine",
+    "good_against_archetypes": [],
+    "item_id": "item:titanic-magazine",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 11.59,
+    "tracklock_win_rate": 50.32,
+    "typical_phase": [
+      "early_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "ivy",
+      "mirage"
+    ],
+    "weak_when": null
+  },
+  "item:torment-pulse": {
+    "active_summary": null,
+    "categories": [
+      "spirit_damage"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Torment Pulse",
+    "good_against_archetypes": [],
+    "item_id": "item:torment-pulse",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "Periodically deals Spirit Damage to the closest two enemies nearby. 27 Pulse Damage 9m Pulse Radius",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 15.84,
+    "tracklock_win_rate": 50.96,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "billy",
+      "calico",
+      "celeste",
+      "krill",
+      "rem",
+      "shiv",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:toxic-bullets": {
+    "active_summary": null,
+    "categories": [
+      "anti_heal",
+      "health_pool",
+      "sustain"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Toxic Bullets",
+    "good_against_archetypes": [],
+    "item_id": "item:toxic-bullets",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Your bullets build up a Bleed on enemies, causing them to lose a percentage of their Max Health over time. Also applies Healing Reduction on the bleeding target. 1.7%/sec Bleed Damage -35% Healing Reduction (Conditional) 4s Duration 19.7 Buildup Per Shot",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 18.45,
+    "tracklock_win_rate": 51.07,
+    "typical_phase": [
+      "early_game",
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "drifter",
+      "graves",
+      "infernus",
+      "mina",
+      "mirage",
+      "silver",
+      "wraith"
+    ],
+    "weak_when": null
+  },
+  "item:transcendent-cooldown": {
+    "active_summary": null,
+    "categories": [
+      "cooldown",
+      "sustain"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Transcendent Cooldown",
+    "good_against_archetypes": [],
+    "item_id": "item:transcendent-cooldown",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": "Reduce the Cooldown of your abilities and items. +25% Ability Cooldown Reduction +25% Item Cooldown Reduction Upgrades From: Superior Cooldown",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 22.68,
+    "tracklock_win_rate": 53.48,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "bebop",
+      "celeste",
+      "doorman",
+      "dynamo",
+      "grey-talon",
+      "holliday",
+      "ivy",
+      "kelvin",
+      "krill",
+      "lash",
+      "mina",
+      "paige",
+      "paradox",
+      "pocket",
+      "rem",
+      "silver",
+      "venator",
+      "vindicta",
+      "viscous",
+      "yamato"
+    ],
+    "weak_when": null
+  },
+  "item:trophy-collector": {
+    "active_summary": null,
+    "categories": [
+      "health_pool",
+      "mobility",
+      "sustain"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Trophy Collector",
+    "good_against_archetypes": [],
+    "item_id": "item:trophy-collector",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Whenever you score an assist or kill, gain extra health, sprint, ability range and passive soul generation. This effect stacks and persists through death. +20 Bonus Health +0.2m/s Sprint Speed +1% Ability Range 25 Souls per Minute 16 Max Stacks Upgrades From: Sprint Boots",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 5.31,
+    "tracklock_win_rate": 51.15,
+    "typical_phase": [
+      "early_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "bebop",
+      "paige",
+      "seven"
+    ],
+    "weak_when": null
+  },
+  "item:unstable-concoction": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": null,
+    "display_name": "Unstable Concoction",
+    "good_against_archetypes": [],
+    "item_id": "item:unstable-concoction",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "deadlockpatchnotes"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": null,
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:unstoppable": {
+    "active_summary": "Temporarily suppress negative status effects and become immune to Stun, Silence, Sleep, Root, and Disarm. Cannot be used while Stunned or Slept. 5.5s Duration Upgrades From: Debuff Reducer",
+    "categories": [
+      "cc_apply",
+      "cc_counter"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Unstoppable",
+    "good_against_archetypes": [],
+    "item_id": "item:unstoppable",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 4.71,
+    "tracklock_win_rate": 57.12,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "bebop",
+      "celeste",
+      "dynamo",
+      "haze",
+      "krill",
+      "lash",
+      "mcginnis",
+      "pocket",
+      "sinclair",
+      "venator",
+      "vindicta",
+      "vyper",
+      "warden"
+    ],
+    "weak_when": null
+  },
+  "item:vampiric-burst": {
+    "active_summary": "Grants Lifesteal, Fire Rate, and Ammo. This added Ammo is not limited by your max magazine size. 80% Bullet Lifesteal 40% Fire Rate +75% Ammo 4.5s Duration Upgrades From: Bullet Lifesteal",
+    "categories": [
+      "ammo",
+      "burst",
+      "defensive_bullet",
+      "fire_rate",
+      "sustain"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Vampiric Burst",
+    "good_against_archetypes": [],
+    "item_id": "item:vampiric-burst",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 8.77,
+    "tracklock_win_rate": 54.44,
+    "typical_phase": [
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "drifter",
+      "venator",
+      "warden"
+    ],
+    "weak_when": null
+  },
+  "item:veil-walker": {
+    "active_summary": null,
+    "categories": [
+      "objective",
+      "spirit_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Veil Walker",
+    "good_against_archetypes": [],
+    "item_id": "item:veil-walker",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Walking through a cosmic veil grants you Stealth, increased Move Speed Invisible (Status Effect) 3.5m/s Invis Move Speed (Conditional) 85 Heal 7s Invisibility Duration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 0.86,
+    "tracklock_win_rate": 49.71,
+    "typical_phase": [
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "doorman",
+      "drifter",
+      "holliday",
+      "krill",
+      "shiv"
+    ],
+    "weak_when": null
+  },
+  "item:vortex-web": {
+    "active_summary": "Throw a vacuum grenade, pulling all enemies into a small area and applying Slowing Hex. 11m Capture Radius -35% Move Speed (Conditional) 4s Duration -40% Dash Distance Upgrades From: Slowing Hex",
+    "categories": [
+      "cc_apply"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Vortex Web",
+    "good_against_archetypes": [],
+    "item_id": "item:vortex-web",
+    "item_tree": "spirit",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 2.98,
+    "tracklock_win_rate": 52.98,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "doorman",
+      "ivy",
+      "paige",
+      "rem",
+      "seven",
+      "sinclair"
+    ],
+    "weak_when": null
+  },
+  "item:warp-stone": {
+    "active_summary": "Teleport straight ahead, gaining Bullet Resist. 11m Teleport Range +30% Bullet Resist (Conditional) 6s Buff Duration",
+    "categories": [
+      "defensive_bullet",
+      "mobility"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Warp Stone",
+    "good_against_archetypes": [],
+    "item_id": "item:warp-stone",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 8.92,
+    "tracklock_win_rate": 52.42,
+    "typical_phase": [
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "apollo",
+      "billy",
+      "doorman",
+      "dynamo",
+      "grey-talon",
+      "holliday",
+      "infernus",
+      "kelvin",
+      "krill",
+      "lady-geist",
+      "lash",
+      "pocket",
+      "seven",
+      "shiv",
+      "venator",
+      "victor",
+      "vindicta",
+      "viscous"
+    ],
+    "weak_when": null
+  },
+  "item:weakening-headshot": {
+    "active_summary": null,
+    "categories": [
+      "defensive_bullet",
+      "weapon_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Weakening Headshot",
+    "good_against_archetypes": [],
+    "item_id": "item:weakening-headshot",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": "Upon landing a Headshot reduce target's Bullet Resist. -13% Bullet Resist 12s Debuff Duration Upgrades To: Crippling Headshot",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 3.61,
+    "tracklock_win_rate": 52.83,
+    "typical_phase": [
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "lady-geist"
+    ],
+    "weak_when": null
+  },
+  "item:weapon-shielding": {
+    "active_summary": null,
+    "categories": [
+      "shield",
+      "sustain",
+      "weapon_damage"
+    ],
+    "cost_souls": 1600,
+    "display_name": "Weapon Shielding",
+    "good_against_archetypes": [],
+    "item_id": "item:weapon-shielding",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Gain a Barrier whenever you take significant weapon damage from enemy Heroes in a small time frame. 300 Barrier (Conditional) +1.75m/s Move Speed 250 Damage Threshold 4s Time Frame 8s Barrier Duration",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": "II",
+    "tracklock_usage": 0.47,
+    "tracklock_win_rate": 40.25,
+    "typical_phase": [],
+    "used_by_heroes": [],
+    "weak_when": null
+  },
+  "item:weighted-shots": {
+    "active_summary": null,
+    "categories": [
+      "mobility",
+      "weapon_damage"
+    ],
+    "cost_souls": 3200,
+    "display_name": "Weighted Shots",
+    "good_against_archetypes": [],
+    "item_id": "item:weighted-shots",
+    "item_tree": "weapon",
+    "needs_manual_review": false,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t3",
+    "tier_roman": "III",
+    "tracklock_usage": 10.78,
+    "tracklock_win_rate": 50.73,
+    "typical_phase": [
+      "late_game",
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "shiv",
+      "venator",
+      "victor"
+    ],
+    "weak_when": null
+  },
+  "item:witchmail": {
+    "active_summary": null,
+    "categories": [
+      "cooldown",
+      "defensive_spirit",
+      "spirit_damage"
+    ],
+    "cost_souls": 6400,
+    "display_name": "Witchmail",
+    "good_against_archetypes": [],
+    "item_id": "item:witchmail",
+    "item_tree": "vitality",
+    "needs_manual_review": false,
+    "passive_summary": "Taking heavy hits of spirit damage from an enemy reduces a random ability cooldown. 4s Cooldown Reduction per Hit 75 Damage Threshold",
+    "provenance_sources": [
+      "mobalytics",
+      "deadlockpatchnotes",
+      "tracklock"
+    ],
+    "seed_quality": "high",
+    "synergy_with_items": [],
+    "tier": "t4",
+    "tier_roman": "IV",
+    "tracklock_usage": 3.86,
+    "tracklock_win_rate": 58.28,
+    "typical_phase": [
+      "late_game",
+      "mid_game",
+      "situational_luxury"
+    ],
+    "used_by_heroes": [
+      "abrams",
+      "apollo",
+      "bebop",
+      "celeste",
+      "dynamo",
+      "krill",
+      "lash",
+      "shiv"
+    ],
+    "weak_when": null
+  },
+  "item:withering-whip": {
+    "active_summary": null,
+    "categories": [],
+    "cost_souls": 1250,
+    "display_name": "Withering Whip",
+    "good_against_archetypes": [],
+    "item_id": "item:withering-whip",
+    "item_tree": null,
+    "needs_manual_review": true,
+    "passive_summary": null,
+    "provenance_sources": [
+      "mobalytics"
+    ],
+    "seed_quality": "low_no_effect_text",
+    "synergy_with_items": [],
+    "tier": "t2",
+    "tier_roman": null,
+    "tracklock_usage": null,
+    "tracklock_win_rate": null,
+    "typical_phase": [
+      "mid_game"
+    ],
+    "used_by_heroes": [
+      "vyper"
+    ],
+    "weak_when": null
+  }
+}

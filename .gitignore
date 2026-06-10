@@ -1,0 +1,81 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.sqlite
+*.sqlite3
+*.db
+
+# Backend runtime secrets and state
+backend/.env
+backend/app_data/
+backend/benchmark/
+backend/benchmark/logs/
+backend/benchmark/results/
+
+# Frontend generated files
+frontend/.git/
+frontend/.git.backup-before-deploy/
+frontend/node_modules/
+frontend/build/
+frontend/coverage/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/.codex-dev-server.*.log
+
+# Local/editor state
+.cursor/
+.codex/
+.agents/
+*.log
+
+# Planning, extraction, and generated project history
+plan/
+update-code/
+data-extraction/
+
+# RAG runtime code only. Rebuild/enrichment/benchmark assets stay out of deploy Git.
+RAG/*
+!RAG/v2/
+RAG/v2/*
+!RAG/v2/__init__.py
+!RAG/v2/entity_resolver.py
+!RAG/v2/query_analysis.py
+!RAG/v2/query_v2.py
+!RAG/v2/structured_executor.py
+!RAG/v2/synonym_dict.py
+!RAG/v2/retrieval/
+RAG/v2/retrieval/*
+!RAG/v2/retrieval/__init__.py
+!RAG/v2/retrieval/bm25_index_builder.py
+!RAG/v2/retrieval/decision_rules.py
+!RAG/v2/retrieval/hybrid_search.py
+!RAG/v2/retrieval/reranker.py
+!RAG/v2/rules/
+RAG/v2/rules/*
+!RAG/v2/rules/decision_rules.json
+!RAG/v2/taxonomy/
+RAG/v2/taxonomy/*
+!RAG/v2/taxonomy/ability_taxonomy.json
+!RAG/v2/taxonomy/hero_taxonomy.json
+!RAG/v2/taxonomy/item_taxonomy.json
+!RAG/v2/taxonomy/synonyms.json
+
+# RAG runtime data: commit only the small runtime index/chunk files listed below.
+data-source/rag/*
+!data-source/rag/chunks_v2/
+data-source/rag/chunks_v2/*
+!data-source/rag/chunks_v2/all_chunks_v2.jsonl
+!data-source/rag/bm25-indexes/
+data-source/rag/bm25-indexes/*
+!data-source/rag/bm25-indexes/bge_m3_v2/
+data-source/rag/bm25-indexes/bge_m3_v2/*
+!data-source/rag/bm25-indexes/bge_m3_v2/index.pkl
+!data-source/rag/bm25-indexes/bge_m3_v2/manifest.json
+
+# Large/generated artifacts for GitHub Releases, not normal Git.
+dist/
+*.zip
